@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jeril Joy Joseph</h1>
-<h3 align="center">Assistant Manager | AI/ML Engineer | Agentic AI Enthusiast</h3>
+<h3 align="center">Senior Manager | AI/ML Engineer | Agentic AI Enthusiast</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" /></a>
@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 - B.Tech (Honours) in Electronics & Communication | Minor in Machine Learning  
-- Assistant Manager – Tech & Operations @ CareerTiQ  
+- Senior Manager – Tech & Operations @ CareerTiQ  
 - Passionate about AI, DevOps, Agentic AI, and solving real-world problems  
 - Focused on building intelligent applications in education, healthcare, travel, and finance  
 - Kerala, India | [Portfolio](https://jeriljoyjoseph.com)
@@ -68,7 +68,8 @@ Smart trip planner using OpenAI, live maps, hotel/flight APIs, budget visualizat
 
 ### 🏆 Achievements
 
-- 🏅 2× Best Employee of the Month – CareerTiQ  
+- 🏅 2× Best Employee of the Month – CareerTiQ
+- 🚀 Promoted to Senior Manager - TechOps, Clients Handling - Google & Microsoft  
 - 🚀 Promoted to Assistant Manager in under 8 months  
 - 👨‍🏫 Trained 5000+ students in AI, ML, AR/VR across India  
 - 🛠️ Designed 10+ dashboards, IoT devices, and LLM apps  
