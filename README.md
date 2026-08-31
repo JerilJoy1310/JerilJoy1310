@@ -11,7 +11,7 @@
 
 ### 🚀 About Me
 - B.Tech (Honours) in Electronics & Communication | Minor in Machine Learning  
-- Senior Manager – Tech & Operations @ CareerTiQ  
+- Senior Manager – Tech & Operations @ Quest |CareerTiQ  
 - Passionate about AI, DevOps, Agentic AI, and solving real-world problems  
 - Focused on building intelligent applications in education, healthcare, travel, and finance  
 - Kerala, India | [Portfolio](https://jeriljoyjoseph.com)
