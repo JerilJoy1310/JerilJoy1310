@@ -1,0 +1,265 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 464" width="1200" height="464" role="img" aria-labelledby="title desc">
+  <title id="title">Placement Automation Tool: an agent run</title>
+  <desc id="desc">An animated terminal runs a 20-day pan-India placement sprint in seven steps: spot companies hiring freshers, look up the right recruiters, draft outreach with free LLMs (Groq, then Gemini, then NVIDIA), ask a human to approve, sort the replies, match students to job descriptions and put interviews on the calendar. A robot narrates each step and cheers when a human stamps APPROVED. Humans decide. Agents do the busywork.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081227"/>
+      <stop offset=".6" stop-color="#0D2142"/>
+      <stop offset="1" stop-color="#132E57"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="464" rx="26"/></clipPath>
+    <clipPath id="term"><rect x="36" y="36" width="788" height="392" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .ink { stroke: #0B1B35; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin .8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .blink { animation: blink 1s steps(1, end) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { animation: pulse 1.1s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .45; } }
+    .bob { animation: bob 2.4s ease-in-out infinite alternate; }
+    @keyframes bob { to { transform: translateY(-6px); } }
+    .eye { transform-box: fill-box; transform-origin: center; animation: eye 4.2s infinite; }
+    @keyframes eye { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    .bulb { animation: bulb 1.6s ease-in-out infinite; }
+    @keyframes bulb { 50% { opacity: .5; } }
+    .float { animation: float 3s ease-in-out infinite alternate; }
+    .f2 { animation-delay: -1.5s; }
+    @keyframes float { to { transform: translateY(-10px); } }
+    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.2s ease-in-out infinite; }
+    .tw2 { animation-delay: -1.1s; }
+    @keyframes tw { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1); } }
+    @keyframes ty0 { 0%, 1.50% { transform: scaleX(1); animation-timing-function: steps(33, end); } 5.50%, 100% { transform: scaleX(0); } }
+    @keyframes ty1 { 0%, 6.50% { transform: scaleX(1); animation-timing-function: steps(44, end); } 9.50%, 100% { transform: scaleX(0); } }
+    @keyframes sp1 { 0%, 9.50% { opacity: 0; } 10.00%, 13.50% { opacity: 1; } 14.00%, 100% { opacity: 0; } }
+    @keyframes ck1 { 0%, 14.00% { opacity: 0; transform: scale(.3); } 14.90% { opacity: 1; transform: scale(1.22); } 15.70%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn1 { 0%, 14.00% { opacity: 0; } 14.75%, 100% { opacity: 1; } }
+    @keyframes ty2 { 0%, 16.50% { transform: scaleX(1); animation-timing-function: steps(44, end); } 19.50%, 100% { transform: scaleX(0); } }
+    @keyframes sp2 { 0%, 19.50% { opacity: 0; } 20.00%, 23.50% { opacity: 1; } 24.00%, 100% { opacity: 0; } }
+    @keyframes ck2 { 0%, 24.00% { opacity: 0; transform: scale(.3); } 24.90% { opacity: 1; transform: scale(1.22); } 25.70%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn2 { 0%, 24.00% { opacity: 0; } 24.75%, 100% { opacity: 1; } }
+    @keyframes ty3 { 0%, 26.50% { transform: scaleX(1); animation-timing-function: steps(44, end); } 29.50%, 100% { transform: scaleX(0); } }
+    @keyframes sp3 { 0%, 29.50% { opacity: 0; } 30.00%, 33.50% { opacity: 1; } 34.00%, 100% { opacity: 0; } }
+    @keyframes ck3 { 0%, 34.00% { opacity: 0; transform: scale(.3); } 34.90% { opacity: 1; transform: scale(1.22); } 35.70%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn3 { 0%, 34.00% { opacity: 0; } 34.75%, 100% { opacity: 1; } }
+    @keyframes ty4 { 0%, 36.50% { transform: scaleX(1); animation-timing-function: steps(44, end); } 39.50%, 100% { transform: scaleX(0); } }
+    @keyframes sp4 { 0%, 39.50% { opacity: 0; } 40.00%, 50.00% { opacity: 1; } 50.50%, 100% { opacity: 0; } }
+    @keyframes ck4 { 0%, 50.50% { opacity: 0; transform: scale(.3); } 51.40% { opacity: 1; transform: scale(1.22); } 52.20%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes wt { 0%, 39.50% { opacity: 0; } 40.00%, 50.25% { opacity: 1; } 50.75%, 100% { opacity: 0; } }
+    @keyframes stamp { 0%, 50.75% { opacity: 0; transform: scale(.3); } 51.65% { opacity: 1; transform: scale(1.22); } 52.45%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes ty5 { 0%, 53.00% { transform: scaleX(1); animation-timing-function: steps(44, end); } 56.00%, 100% { transform: scaleX(0); } }
+    @keyframes sp5 { 0%, 56.00% { opacity: 0; } 56.50%, 60.00% { opacity: 1; } 60.50%, 100% { opacity: 0; } }
+    @keyframes ck5 { 0%, 60.50% { opacity: 0; transform: scale(.3); } 61.40% { opacity: 1; transform: scale(1.22); } 62.20%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn5 { 0%, 60.50% { opacity: 0; } 61.25%, 100% { opacity: 1; } }
+    @keyframes ty6 { 0%, 63.00% { transform: scaleX(1); animation-timing-function: steps(44, end); } 66.00%, 100% { transform: scaleX(0); } }
+    @keyframes sp6 { 0%, 66.00% { opacity: 0; } 66.50%, 70.00% { opacity: 1; } 70.50%, 100% { opacity: 0; } }
+    @keyframes ck6 { 0%, 70.50% { opacity: 0; transform: scale(.3); } 71.40% { opacity: 1; transform: scale(1.22); } 72.20%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn6 { 0%, 70.50% { opacity: 0; } 71.25%, 100% { opacity: 1; } }
+    @keyframes ty7 { 0%, 73.00% { transform: scaleX(1); animation-timing-function: steps(44, end); } 76.00%, 100% { transform: scaleX(0); } }
+    @keyframes sp7 { 0%, 76.00% { opacity: 0; } 76.50%, 80.00% { opacity: 1; } 80.50%, 100% { opacity: 0; } }
+    @keyframes ck7 { 0%, 80.50% { opacity: 0; transform: scale(.3); } 81.40% { opacity: 1; transform: scale(1.22); } 82.20%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes dn7 { 0%, 80.50% { opacity: 0; } 81.25%, 100% { opacity: 1; } }
+    @keyframes ckEnd { 0%, 82.50% { opacity: 0; transform: scale(.3); } 83.40% { opacity: 1; transform: scale(1.22); } 84.20%, 100% { opacity: 1; transform: scale(1); } }
+    @keyframes tyEnd { 0%, 83.00% { transform: scaleX(1); animation-timing-function: steps(38, end); } 87.50%, 100% { transform: scaleX(0); } }
+    @keyframes cur { 0%, 87.50% { opacity: 0; } 88.25%, 100% { opacity: 1; } }
+    @keyframes run { 0% { opacity: 0; } 1.25%, 96.00% { opacity: 1; } 98.50%, 100% { opacity: 0; } }
+    @keyframes b0 { 0%, 1.60% { opacity: 0; } 2.20%, 6.40% { opacity: 1; } 7.00%, 100% { opacity: 0; } }
+    @keyframes b1 { 0%, 7.10% { opacity: 0; } 7.70%, 16.40% { opacity: 1; } 17.00%, 100% { opacity: 0; } }
+    @keyframes b2 { 0%, 17.10% { opacity: 0; } 17.70%, 26.40% { opacity: 1; } 27.00%, 100% { opacity: 0; } }
+    @keyframes b3 { 0%, 27.10% { opacity: 0; } 27.70%, 36.40% { opacity: 1; } 37.00%, 100% { opacity: 0; } }
+    @keyframes b4 { 0%, 37.10% { opacity: 0; } 37.70%, 50.40% { opacity: 1; } 51.00%, 100% { opacity: 0; } }
+    @keyframes b5 { 0%, 51.10% { opacity: 0; } 51.70%, 56.90% { opacity: 1; } 57.50%, 100% { opacity: 0; } }
+    @keyframes b6 { 0%, 57.60% { opacity: 0; } 58.20%, 62.90% { opacity: 1; } 63.50%, 100% { opacity: 0; } }
+    @keyframes b7 { 0%, 63.60% { opacity: 0; } 64.20%, 72.90% { opacity: 1; } 73.50%, 100% { opacity: 0; } }
+    @keyframes b8 { 0%, 73.60% { opacity: 0; } 74.20%, 82.40% { opacity: 1; } 83.00%, 100% { opacity: 0; } }
+    @keyframes b9 { 0%, 83.10% { opacity: 0; } 83.70%, 96.90% { opacity: 1; } 97.50%, 100% { opacity: 0; } }
+    @keyframes jump { 0%, 50.50% { transform: translateY(0); } 51.60% { transform: translateY(-16px); } 52.75% { transform: translateY(0); } 53.50% { transform: translateY(-5px); } 54.25%, 100% { transform: translateY(0); } }
+    @keyframes arm { 0%, 50.25% { transform: rotate(0deg); } 51.75%, 56.00% { transform: rotate(-112deg); } 57.50%, 100% { transform: rotate(0deg); } }
+    .ty0 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty0 20s linear infinite; }
+    .ty1 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty1 20s linear infinite; }
+    .sp1 { animation: sp1 20s linear infinite; }
+    .ck1 { transform-box: fill-box; transform-origin: center; animation: ck1 20s linear infinite; }
+    .dn1 { animation: dn1 20s linear infinite; }
+    .ty2 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty2 20s linear infinite; }
+    .sp2 { animation: sp2 20s linear infinite; }
+    .ck2 { transform-box: fill-box; transform-origin: center; animation: ck2 20s linear infinite; }
+    .dn2 { animation: dn2 20s linear infinite; }
+    .ty3 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty3 20s linear infinite; }
+    .sp3 { animation: sp3 20s linear infinite; }
+    .ck3 { transform-box: fill-box; transform-origin: center; animation: ck3 20s linear infinite; }
+    .dn3 { animation: dn3 20s linear infinite; }
+    .ty4 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty4 20s linear infinite; }
+    .sp4 { animation: sp4 20s linear infinite; }
+    .ck4 { transform-box: fill-box; transform-origin: center; animation: ck4 20s linear infinite; }
+    .wt { animation: wt 20s linear infinite; }
+    .stamp { transform-box: fill-box; transform-origin: center; animation: stamp 20s linear infinite; }
+    .ty5 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty5 20s linear infinite; }
+    .sp5 { animation: sp5 20s linear infinite; }
+    .ck5 { transform-box: fill-box; transform-origin: center; animation: ck5 20s linear infinite; }
+    .dn5 { animation: dn5 20s linear infinite; }
+    .ty6 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty6 20s linear infinite; }
+    .sp6 { animation: sp6 20s linear infinite; }
+    .ck6 { transform-box: fill-box; transform-origin: center; animation: ck6 20s linear infinite; }
+    .dn6 { animation: dn6 20s linear infinite; }
+    .ty7 { transform-box: fill-box; transform-origin: 100% 50%; animation: ty7 20s linear infinite; }
+    .sp7 { animation: sp7 20s linear infinite; }
+    .ck7 { transform-box: fill-box; transform-origin: center; animation: ck7 20s linear infinite; }
+    .dn7 { animation: dn7 20s linear infinite; }
+    .ckEnd { transform-box: fill-box; transform-origin: center; animation: ckEnd 20s linear infinite; }
+    .tyEnd { transform-box: fill-box; transform-origin: 100% 50%; animation: tyEnd 20s linear infinite; }
+    .cur { animation: cur 20s linear infinite; }
+    .run { animation: run 20s linear infinite; }
+    .b0 { animation: b0 20s linear infinite; }
+    .b1 { animation: b1 20s linear infinite; }
+    .b2 { animation: b2 20s linear infinite; }
+    .b3 { animation: b3 20s linear infinite; }
+    .b4 { animation: b4 20s linear infinite; }
+    .b5 { animation: b5 20s linear infinite; }
+    .b6 { animation: b6 20s linear infinite; }
+    .b7 { animation: b7 20s linear infinite; }
+    .b8 { animation: b8 20s linear infinite; }
+    .b9 { animation: b9 20s linear infinite; }
+    .jump { animation: jump 20s linear infinite; }
+    .arm { transform-origin: 1044px 270px; animation: arm 20s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before { animation: none !important; }
+      .cv, .sp, .wt, .bub, .cur { display: none; }
+      .bubEnd { display: inline; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="464" fill="url(#bg)"/>
+    <rect width="1200" height="464" fill="url(#dots)"/>
+    <circle cx="1000" cy="270" r="230" fill="url(#glow)"/>
+
+    <!-- terminal -->
+    <rect x="36" y="36" width="788" height="392" rx="16" fill="#070E1D" stroke="#23426F" stroke-width="1.5"/>
+    <g clip-path="url(#term)">
+      <rect x="36" y="36" width="788" height="40" fill="#0E1A33"/>
+      <line x1="36" y1="76" x2="824" y2="76" stroke="#23426F" stroke-width="1.5"/>
+    </g>
+    <circle cx="62" cy="56" r="6" fill="#FF5F57"/>
+    <circle cx="84" cy="56" r="6" fill="#FEBC2E"/>
+    <circle cx="106" cy="56" r="6" fill="#28C840"/>
+    <text class="mono" x="430" y="61" text-anchor="middle" font-size="13" fill="#6E8AB3">placement-automation-tool · agent run</text>
+
+    <g class="run">
+      <path d="M66 92 L79 99 L66 106 Z" fill="#FF9A3D"/>
+      <text class="mono" x="88" y="104" font-size="16" font-weight="700" fill="#FF9A3D" textLength="316.8" lengthAdjust="spacing">20-day pan-India placement sprint</text>
+      <rect class="cv ty0" x="86" y="86" width="324" height="26" fill="#070E1D"/>
+      <line x1="66" y1="124" x2="796" y2="124" stroke="#1E3354" stroke-width="1.5" stroke-dasharray="3 6"/>
+      <text class="mono" x="66" y="158" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[1/7] Spot companies hiring freshers</tspan><tspan fill="#36537E"> .......</tspan></text>
+      <rect class="cv ty1" x="64" y="141" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp1"><circle class="spin" cx="486" cy="153" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck1"><circle cx="486" cy="153" r="8.5" fill="#34D399"/><path d="M481.5 153 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn1" x="503" y="158" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <text class="mono" x="66" y="190" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[2/7] Look up the right recruiters</tspan><tspan fill="#36537E"> .........</tspan></text>
+      <rect class="cv ty2" x="64" y="173" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp2"><circle class="spin" cx="486" cy="185" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck2"><circle cx="486" cy="185" r="8.5" fill="#34D399"/><path d="M481.5 185 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn2" x="503" y="190" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <text class="mono" x="66" y="222" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[3/7] Draft outreach with free LLMs</tspan><tspan fill="#36537E"> ........</tspan></text>
+      <rect class="cv ty3" x="64" y="205" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp3"><circle class="spin" cx="486" cy="217" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck3"><circle cx="486" cy="217" r="8.5" fill="#34D399"/><path d="M481.5 217 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn3" x="503" y="222" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <text class="mono dn3" x="550" y="222" font-size="13" fill="#6E8AB3">Groq &gt; Gemini &gt; NVIDIA</text>
+      <text class="mono" x="66" y="254" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[4/7] Ask a human to approve</tspan><tspan fill="#36537E"> ...............</tspan></text>
+      <rect class="cv ty4" x="64" y="237" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp4"><circle class="spin" cx="486" cy="249" r="7" fill="none" stroke="#FFC56E" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck4"><circle cx="486" cy="249" r="8.5" fill="#34D399"/><path d="M481.5 249 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <g class="wt"><text class="mono pulse" x="503" y="254" font-size="14" font-weight="700" fill="#FFC56E">waiting for you</text></g>
+      <g class="stamp"><g transform="rotate(-5 563 249)"><rect x="502" y="235" width="122" height="27" rx="6" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-width="2.2"/><text class="mono" x="563" y="254" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="2" fill="#34D399">APPROVED</text></g></g>
+      <text class="mono" x="66" y="286" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[5/7] Sort the replies</tspan><tspan fill="#36537E"> .....................</tspan></text>
+      <rect class="cv ty5" x="64" y="269" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp5"><circle class="spin" cx="486" cy="281" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck5"><circle cx="486" cy="281" r="8.5" fill="#34D399"/><path d="M481.5 281 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn5" x="503" y="286" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <text class="mono" x="66" y="318" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[6/7] Match students to job descriptions</tspan><tspan fill="#36537E"> ...</tspan></text>
+      <rect class="cv ty6" x="64" y="301" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp6"><circle class="spin" cx="486" cy="313" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck6"><circle cx="486" cy="313" r="8.5" fill="#34D399"/><path d="M481.5 313 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn6" x="503" y="318" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <text class="mono" x="66" y="350" font-size="15" textLength="396" lengthAdjust="spacing"><tspan fill="#D6E4F7">[7/7] Put interviews on the calendar</tspan><tspan fill="#36537E"> .......</tspan></text>
+      <rect class="cv ty7" x="64" y="333" width="400" height="24" fill="#070E1D"/>
+      <g class="sp sp7"><circle class="spin" cx="486" cy="345" r="7" fill="none" stroke="#FF9A3D" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="26 18"/></g>
+      <g class="ck7"><circle cx="486" cy="345" r="8.5" fill="#34D399"/><path d="M481.5 345 l3.2 3.2 l6 -6.4" fill="none" stroke="#06281B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono dn7" x="503" y="350" font-size="14" font-weight="700" fill="#34D399">done</text>
+      <g class="ckEnd"><circle cx="75" cy="387" r="9" fill="#5EEAD4"/><path d="M70.5 387 l3.2 3.2 l6 -6.4" fill="none" stroke="#062A26" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+      <text class="mono" x="92" y="392" font-size="16" font-weight="700" fill="#5EEAD4" textLength="364.8" lengthAdjust="spacing">Humans decide. Agents do the busywork.</text>
+      <rect class="cv tyEnd" x="90" y="374" width="370" height="26" fill="#070E1D"/>
+      <g class="cur"><rect class="blink" x="464" y="377" width="10" height="18" fill="#5EEAD4"/></g>
+    </g>
+
+    <!-- robot narrator -->
+    <g class="float"><g transform="translate(1104 176)">
+      <rect x="0" y="4" width="34" height="24" rx="4" fill="#EAF1FB" stroke="#0B1B35" stroke-width="2.5"/>
+      <path d="M1 6 L17 18 L33 6" fill="none" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+    </g></g>
+    <g class="float f2"><g transform="translate(860 360)">
+      <rect x="0" y="4" width="34" height="30" rx="5" fill="#EAF1FB" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="0" y="4" width="34" height="9" rx="4" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5"/>
+      <path d="M9 0 v8 M25 0 v8" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M10 23 l4 4 l9 -9" fill="none" stroke="#16A34A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g></g>
+    <path class="tw" d="M1150 300 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z" fill="#FFC56E"/>
+    <path class="tw tw2" d="M872 200 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#5EEAD4"/>
+
+    <ellipse cx="1000" cy="388" rx="62" ry="9" fill="#000000" fill-opacity=".25"/>
+    <g class="jump"><g class="bob">
+      <line x1="1000" y1="150" x2="1000" y2="170" stroke="#CBD9EE" stroke-width="4" stroke-linecap="round"/>
+      <circle class="bulb" cx="1000" cy="146" r="8" fill="#FF8A2A" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="938" y="192" width="14" height="28" rx="6" fill="#FF8A2A" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="1048" y="192" width="14" height="28" rx="6" fill="#FF8A2A" stroke="#0B1B35" stroke-width="3"/>
+      <rect class="ink" x="948" y="168" width="104" height="76" rx="24" fill="#EAF1FB"/>
+      <rect x="962" y="182" width="76" height="48" rx="14" fill="#0B1B35"/>
+      <ellipse class="eye" cx="986" cy="203" rx="6" ry="8" fill="#5EEAD4"/>
+      <ellipse class="eye" cx="1014" cy="203" rx="6" ry="8" fill="#5EEAD4"/>
+      <path d="M990 217 q10 8 20 0" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round"/>
+      <rect x="990" y="244" width="20" height="10" fill="#CBD9EE" stroke="#0B1B35" stroke-width="3"/>
+      <!-- clipboard arm -->
+      <path d="M958 272 L930 300" stroke="#0B1B35" stroke-width="16" stroke-linecap="round"/>
+      <path d="M958 272 L930 300" stroke="#EAF1FB" stroke-width="9" stroke-linecap="round"/>
+      <rect class="ink" x="954" y="252" width="92" height="80" rx="22" fill="#EAF1FB"/>
+      <rect x="972" y="268" width="56" height="28" rx="9" fill="#0B1B35"/>
+      <circle cx="986" cy="282" r="4" fill="#FF8A2A"/><circle cx="1000" cy="282" r="4" fill="#5EEAD4"/><circle cx="1014" cy="282" r="4" fill="#FFC56E"/>
+      <rect x="900" y="284" width="46" height="58" rx="7" fill="#FFC56E" stroke="#0B1B35" stroke-width="3.5"/>
+      <rect x="914" y="279" width="18" height="10" rx="3" fill="#0B1B35"/>
+      <path d="M910 304 h26 M910 316 h26 M910 328 h16" stroke="#0B1B35" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="931" cy="300" r="8" fill="#EAF1FB" stroke="#0B1B35" stroke-width="3"/>
+      <!-- cheering arm -->
+      <g class="arm">
+        <path d="M1044 270 L1072 298" stroke="#0B1B35" stroke-width="16" stroke-linecap="round"/>
+        <path d="M1044 270 L1072 298" stroke="#EAF1FB" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="1074" cy="300" r="8.5" fill="#EAF1FB" stroke="#0B1B35" stroke-width="3"/>
+      </g>
+      <rect x="966" y="332" width="68" height="18" rx="9" fill="#0B1B35"/>
+      <circle cx="978" cy="360" r="12" fill="#0B1B35" stroke="#6E8AB3" stroke-width="3"/>
+      <circle cx="1022" cy="360" r="12" fill="#0B1B35" stroke="#6E8AB3" stroke-width="3"/>
+    </g></g>
+
+    <!-- speech bubble -->
+    <path d="M880 40 h256 a22 22 0 0 1 22 22 v20 a22 22 0 0 1 -22 22 h-160 l-28 22 l4 -22 h-72 a22 22 0 0 1 -22 -22 v-20 a22 22 0 0 1 22 -22 z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+    <text class="sans bub b0" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Morning! Let's go.</text>
+    <text class="sans bub b1" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Scanning job posts...</text>
+    <text class="sans bub b2" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Finding recruiters...</text>
+    <text class="sans bub b3" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Writing the drafts...</text>
+    <text class="sans bub b4" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Your call, boss!</text>
+    <text class="sans bub b5" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Approved! Sending.</text>
+    <text class="sans bub b6" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Sorting replies...</text>
+    <text class="sans bub b7" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Matching students...</text>
+    <text class="sans bub b8" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">Booking interviews...</text>
+    <text class="sans bub b9 bubEnd" x="1008" y="79" text-anchor="middle" font-size="19" font-weight="800" fill="#0B1B35">All done. Coffee?</text>
+  </g>
+</svg>

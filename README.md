@@ -31,6 +31,8 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 
 **🎯 [Placement Automation Tool](https://github.com/JerilJoy1310/Placement-Automation-Tool)**: the engine behind CareerTiQ's 20-day, pan-India placement sprint. Google Sheets, Gmail and free LLMs (Groq, with Gemini and NVIDIA as fallbacks) find companies hiring freshers, look up recruiters, draft outreach for a person to approve, sort the replies, match students to job descriptions and put interviews on the calendar. Written in Apps Script with clasp, unit-tested in Node on GitHub Actions.
 
+<img src="assets/agent.svg" width="100%" alt="An animated run of the Placement Automation Tool: seven steps type out and tick off, from spotting companies hiring freshers to booking interviews, and a human stamps APPROVED before any outreach goes out.">
+
 **🌐 [GenAI Nexus Fellowship – Cohort 2](https://genainexusfellowship.careertiq.com/)**: the admissions site for CareerTiQ's GCC-led GenAI fellowship, anchored by IIIT Hyderabad. Lead capture, GA4 event tracking, search and social previews, and smooth scrolling on phones.
 
 **🤝 [BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)**: an AI talent-discovery platform where students build proof of work and get discovered by industry experts, with a Gemini resume checker, a career chatbot grounded in Google Search, and multimodal media analysis.
@@ -43,6 +45,8 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/JerilJoy1310/Placement-Automation-Tool"><img src="assets/projects/placement.svg" width="100%" alt="An envelope flies from a spreadsheet to a calendar, pausing for a person to approve it."></a>
+
 ### [🎯 Placement Automation](https://github.com/JerilJoy1310/Placement-Automation-Tool)
 
 Hiring signals, recruiter lookup, AI-drafted outreach, reply triage and interview scheduling, all run from one Google Sheet.
@@ -51,6 +55,8 @@ Hiring signals, recruiter lookup, AI-drafted outreach, reply triage and intervie
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/JerilJoy1310/BridgeLyn"><img src="assets/projects/bridgelyn.svg" width="100%" alt="Cards of a student's work cross a rope bridge to an industry expert."></a>
 
 ### [🤝 BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)
 
@@ -63,6 +69,8 @@ Students show proof of work and AI helps experts find them: resume checker, grou
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/JerilJoy1310/Personal-Portfolio-V2"><img src="assets/projects/island.svg" width="100%" alt="A car drives laps around a small island with a palm tree, a house and a lighthouse."></a>
+
 ### [🏝️ 3D Island Portfolio](https://github.com/JerilJoy1310/Personal-Portfolio-V2)
 
 Drive a car around a small 3D island to explore my work, projects and certifications.
@@ -71,6 +79,8 @@ Drive a car around a small 3D island to explore my work, projects and certificat
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/JerilJoy1310/CiteMate"><img src="assets/projects/citemate.svg" width="100%" alt="A magnifying glass highlights the answer in an open book and a citation tag pops up."></a>
 
 ### [📚 CiteMate](https://github.com/JerilJoy1310/CiteMate)
 
@@ -83,6 +93,8 @@ Ask a research question and get the answer with the paragraph it came from.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://github.com/JerilJoy1310/WanderMate-Version-2"><img src="assets/projects/wandermate.svg" width="100%" alt="A plane flies from a spinning globe to a map pin, next to flipping currency coins and a budget chart."></a>
+
 ### [🌍 WanderMate v2](https://github.com/JerilJoy1310/WanderMate-Version-2)
 
 AI travel planner with OpenAI itineraries, interactive maps, live currency conversion and budget charts.
@@ -91,6 +103,8 @@ AI travel planner with OpenAI itineraries, interactive maps, live currency conve
 
 </td>
 <td width="50%" valign="top">
+
+<a href="https://github.com/JerilJoy1310/MultipleLanguageDetectionTool"><img src="assets/projects/language.svg" width="100%" alt="Speech bubbles say hello in six languages while a detector names each one."></a>
 
 ### [🗣️ Language Detection](https://github.com/JerilJoy1310/MultipleLanguageDetectionTool)
 
@@ -207,5 +221,10 @@ Working on agentic AI, automation or ed-tech? I'd love to hear about it.
 <a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-FF7A1A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://komarev.com/ghpvc/?username=JerilJoy1310&label=Profile%20views&color=FF7A1A&style=flat-square" alt="Profile views">
 
 </div>
+
+<br>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by! See you in the next commit. A robot waves goodbye from a houseboat on the Kerala backwaters at sunset.">

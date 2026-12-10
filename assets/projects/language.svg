@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">Multiple Language Detection Tool</title>
+  <desc id="d">Six speech bubbles say hello in English, Spanish, French, Italian, German and Portuguese. One lights up at a time, and a detector panel names its language.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#F472B6" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <path id="bub" d="M16 0 h80 a16 16 0 0 1 16 16 v14 a16 16 0 0 1 -16 16 h-60 l-14 12 l2 -12 h-8 a16 16 0 0 1 -16 -16 v-14 a16 16 0 0 1 16 -16 z"/>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .ov { transform-box: fill-box; transform-origin: center; animation: ov 12s ease-out infinite both; }
+    .nm { animation: nm 12s ease-out infinite both; }
+    .s1 { animation-delay: 2s; } .s2 { animation-delay: 4s; } .s3 { animation-delay: 6s; } .s4 { animation-delay: 8s; } .s5 { animation-delay: 10s; }
+    @keyframes ov { 0% { opacity: 0; transform: scale(.9); } 2% { opacity: 1; transform: scale(1.08); } 4%, 15% { opacity: 1; transform: scale(1); } 16.5%, 100% { opacity: 0; transform: scale(1); } }
+    @keyframes nm { 0% { opacity: 0; } 2%, 15% { opacity: 1; } 16.5%, 100% { opacity: 0; } }
+    .conf { transform-box: fill-box; transform-origin: 0% 50%; animation: conf 2s ease-out infinite; }
+    @keyframes conf { 0% { transform: scaleX(0); } 70%, 100% { transform: scaleX(1); } }
+    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.2s ease-in-out infinite; }
+    .tw2 { animation-delay: -1.1s; }
+    @keyframes tw { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .ov, .nm, .conf, .tw { animation: none; }
+      .ov, .nm { opacity: 0; }
+      .first { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#bg)"/>
+    <rect width="600" height="220" fill="url(#dots)"/>
+    <circle cx="250" cy="110" r="190" fill="url(#glow)"/>
+
+    <!-- bubbles at rest -->
+    <g fill="#13294D" stroke="#3B5A85" stroke-width="2.5" stroke-linejoin="round">
+      <use href="#bub" x="34" y="34"/><use href="#bub" x="164" y="24"/><use href="#bub" x="294" y="38"/>
+      <use href="#bub" x="56" y="118"/><use href="#bub" x="186" y="128"/><use href="#bub" x="316" y="114"/>
+    </g>
+    <g class="sans" font-size="19" font-weight="800" fill="#9FB3CF" text-anchor="middle">
+      <text x="90" y="64">Hello</text><text x="220" y="54">Hola</text><text x="350" y="68">Bonjour</text>
+      <text x="112" y="148">Ciao</text><text x="242" y="158">Hallo</text><text x="372" y="144">Olá</text>
+    </g>
+
+    <!-- the bubble being read lights up -->
+    <g class="sans" font-size="19" font-weight="800" text-anchor="middle">
+      <g class="ov first"><use href="#bub" x="34" y="34" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="90" y="64" fill="#0B1B35">Hello</text></g>
+      <g class="ov s1"><use href="#bub" x="164" y="24" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="220" y="54" fill="#0B1B35">Hola</text></g>
+      <g class="ov s2"><use href="#bub" x="294" y="38" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="350" y="68" fill="#0B1B35">Bonjour</text></g>
+      <g class="ov s3"><use href="#bub" x="56" y="118" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="112" y="148" fill="#0B1B35">Ciao</text></g>
+      <g class="ov s4"><use href="#bub" x="186" y="128" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="242" y="158" fill="#0B1B35">Hallo</text></g>
+      <g class="ov s5"><use href="#bub" x="316" y="114" fill="#FFFFFF" stroke="#F472B6" stroke-width="3.5"/><text x="372" y="144" fill="#0B1B35">Olá</text></g>
+    </g>
+
+    <!-- detector panel -->
+    <rect x="450" y="30" width="128" height="160" rx="16" fill="#0B1B35" stroke="#F472B6" stroke-opacity=".7" stroke-width="2"/>
+    <circle cx="470" cy="50" r="4" fill="#F472B6"/>
+    <text class="mono" x="514" y="78" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#F9A8D4">DETECTED</text>
+    <g class="sans" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">
+      <text class="nm first" x="514" y="112">English</text>
+      <text class="nm s1" x="514" y="112">Spanish</text>
+      <text class="nm s2" x="514" y="112">French</text>
+      <text class="nm s3" x="514" y="112">Italian</text>
+      <text class="nm s4" x="514" y="112">German</text>
+      <text class="nm s5" x="514" y="112">Portuguese</text>
+    </g>
+    <rect x="468" y="128" width="92" height="8" rx="4" fill="#1E3354"/>
+    <rect class="conf" x="468" y="128" width="92" height="8" rx="4" fill="#F472B6"/>
+    <text class="mono" x="514" y="168" text-anchor="middle" font-size="11" fill="#6E8AB3">SVM · Naive Bayes</text>
+
+    <path class="tw" d="M262 98 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z" fill="#FFC56E"/>
+    <path class="tw tw2" d="M30 186 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#F9A8D4"/>
+  </g>
+</svg>

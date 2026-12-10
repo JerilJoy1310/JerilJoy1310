@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">BridgeLyn</title>
+  <desc id="d">A student and an industry expert stand on two cliffs joined by a rope bridge. Cards of the student's work travel across the bridge, and a star lights up over the expert each time one arrives.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#24497A"/>
+      <stop offset="1" stop-color="#132A4C"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <path id="ride" d="M152 137 Q300 79 448 137"/>
+  </defs>
+  <style>
+    .ink { stroke: #0B1B35; stroke-width: 3.5; stroke-linejoin: round; stroke-linecap: round; }
+    .cf { animation: cf 4.5s linear infinite; }
+    .cf2 { animation-delay: -1.5s; } .cf3 { animation-delay: -3s; }
+    @keyframes cf { 0% { opacity: 0; } 7%, 90% { opacity: 1; } 98%, 100% { opacity: 0; } }
+    .star { transform-box: fill-box; transform-origin: center; animation: star 1.5s ease-out infinite; }
+    @keyframes star { 0% { opacity: 1; transform: scale(1.1) rotate(0deg); } 40% { opacity: 0; transform: scale(1.7) rotate(40deg); } 100% { opacity: 0; transform: scale(1.7) rotate(40deg); } }
+    .hop { animation: hop 1.5s ease-out infinite; }
+    @keyframes hop { 0% { transform: translateY(-5px); } 25%, 100% { transform: translateY(0); } }
+    .river { animation: river 3s linear infinite; }
+    @keyframes river { to { transform: translateX(-40px); } }
+    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.2s ease-in-out infinite; }
+    .tw2 { animation-delay: -1.1s; }
+    @keyframes tw { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .cf, .star, .hop, .river, .tw { animation: none; }
+      .star { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#bg)"/>
+    <rect width="600" height="220" fill="url(#dots)"/>
+    <circle cx="300" cy="110" r="190" fill="url(#glow)"/>
+
+    <!-- river far below -->
+    <rect x="150" y="192" width="300" height="30" fill="#0E3A66"/>
+    <g class="river" stroke="#5FA8E8" stroke-opacity=".5" stroke-width="2" fill="none" stroke-linecap="round">
+      <path d="M170 204 q10 -5 20 0 t20 0 M250 210 q10 -5 20 0 t20 0 M330 203 q10 -5 20 0 t20 0 M410 209 q10 -5 20 0 t20 0 M490 205 q10 -5 20 0 t20 0"/>
+    </g>
+
+    <!-- cliffs -->
+    <path class="ink" d="M-10 150 H150 Q158 150 160 160 L172 230 H-10 Z" fill="url(#rock)"/>
+    <path class="ink" d="M610 150 H450 Q442 150 440 160 L428 230 H610 Z" fill="url(#rock)"/>
+    <path d="M0 151 H150 M450 151 H600" stroke="#2DD4BF" stroke-width="7" stroke-linecap="round"/>
+
+    <!-- rope bridge -->
+    <path d="M190 98 V136 M230 88 V127 M270 83 V122 M300 82 V121 M330 83 V122 M370 88 V127 M410 98 V136" stroke="#CBD9EE" stroke-width="2" stroke-opacity=".7"/>
+    <path d="M150 112 Q300 52 450 112" fill="none" stroke="#CBD9EE" stroke-width="3"/>
+    <path d="M150 150 Q300 92 450 150" fill="none" stroke="#0B1B35" stroke-width="15" stroke-linecap="round"/>
+    <path d="M150 150 Q300 92 450 150" fill="none" stroke="#C98A3E" stroke-width="9" stroke-linecap="round"/>
+    <path d="M150 150 Q300 92 450 150" fill="none" stroke="#8B5A2B" stroke-width="9" stroke-dasharray="3 9"/>
+    <rect x="145" y="106" width="10" height="46" rx="3" fill="#8B5A2B" stroke="#0B1B35" stroke-width="3"/>
+    <rect x="445" y="106" width="10" height="46" rx="3" fill="#8B5A2B" stroke="#0B1B35" stroke-width="3"/>
+
+    <!-- student -->
+    <path class="ink" d="M56 150 v-16 a22 20 0 0 1 44 0 v16 z" fill="#3B82F6"/>
+    <circle class="ink" cx="78" cy="104" r="16" fill="#F2C6A0"/>
+    <circle cx="72" cy="107" r="2.2" fill="#0B1B35"/><circle cx="84" cy="107" r="2.2" fill="#0B1B35"/>
+    <path d="M73 113 q5 4 10 0" fill="none" stroke="#0B1B35" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="67" y="90" width="22" height="8" fill="#0B1B35"/>
+    <path d="M54 91 L78 81 L102 91 L78 101 Z" fill="#0B1B35"/>
+    <path d="M100 92 v13" stroke="#FFC56E" stroke-width="2.5"/><circle cx="100" cy="107" r="3" fill="#FFC56E"/>
+
+    <!-- industry expert -->
+    <g class="hop">
+      <path class="ink" d="M500 150 v-16 a22 20 0 0 1 44 0 v16 z" fill="#A78BFA"/>
+      <path d="M516 116 l6 5 l6 -5 z" fill="#FFFFFF"/>
+      <path d="M522 121 l-4 5 l4 16 l4 -16 z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2"/>
+      <circle class="ink" cx="522" cy="104" r="16" fill="#E8B48A"/>
+      <path d="M506.5 101 a15.5 15.5 0 0 1 31 0 q-12 -8 -24 -3 z" fill="#3F2A1D"/>
+      <circle cx="516" cy="106" r="5" fill="none" stroke="#0B1B35" stroke-width="2"/>
+      <circle cx="528" cy="106" r="5" fill="none" stroke="#0B1B35" stroke-width="2"/>
+      <path d="M521 106 h2" stroke="#0B1B35" stroke-width="2"/>
+      <path d="M517 113 q5 4 10 0" fill="none" stroke="#0B1B35" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <path class="star" d="M522 50 l5 11 l11 5 l-11 5 l-5 11 l-5 -11 l-11 -5 l11 -5 z" fill="#FFC56E"/>
+
+    <!-- proof-of-work cards crossing the bridge -->
+    <g>
+      <g class="cf">
+        <rect x="-14" y="-11" width="28" height="22" rx="4" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5"/>
+        <path d="M-12.5 -6 v-1 a2.5 2.5 0 0 1 2.5 -2.5 h20 a2.5 2.5 0 0 1 2.5 2.5 v1 z" fill="#FF8A2A"/>
+        <path d="M-8 1 h16 M-8 5.5 h10" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <animateMotion dur="4.5s" repeatCount="indefinite" rotate="auto"><mpath href="#ride"/></animateMotion>
+    </g>
+    <g>
+      <g class="cf cf2">
+        <rect x="-14" y="-11" width="28" height="22" rx="4" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5"/>
+        <path d="M-12.5 -6 v-1 a2.5 2.5 0 0 1 2.5 -2.5 h20 a2.5 2.5 0 0 1 2.5 2.5 v1 z" fill="#2DD4BF"/>
+        <path d="M-8 1 h16 M-8 5.5 h10" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <animateMotion dur="4.5s" begin="-1.5s" repeatCount="indefinite" rotate="auto"><mpath href="#ride"/></animateMotion>
+    </g>
+    <g>
+      <g class="cf cf3">
+        <rect x="-14" y="-11" width="28" height="22" rx="4" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5"/>
+        <path d="M-12.5 -6 v-1 a2.5 2.5 0 0 1 2.5 -2.5 h20 a2.5 2.5 0 0 1 2.5 2.5 v1 z" fill="#A78BFA"/>
+        <path d="M-8 1 h16 M-8 5.5 h10" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+      </g>
+      <animateMotion dur="4.5s" begin="-3s" repeatCount="indefinite" rotate="auto"><mpath href="#ride"/></animateMotion>
+    </g>
+
+    <path class="tw" d="M300 26 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z" fill="#5EEAD4"/>
+    <path class="tw tw2" d="M120 40 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFC56E"/>
+  </g>
+</svg>

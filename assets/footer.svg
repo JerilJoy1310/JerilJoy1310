@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by! See you in the next commit, from Kerala, India.</title>
+  <desc id="desc">Sunset over the Kerala backwaters. A houseboat with a thatched roof bobs on the water while the robot waves goodbye from its deck, birds fly past the setting sun, and coconut palms line both banks.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1533"/>
+      <stop offset=".38" stop-color="#2A2257"/>
+      <stop offset=".68" stop-color="#8E3F6E"/>
+      <stop offset=".88" stop-color="#E0644F"/>
+      <stop offset="1" stop-color="#FFA24C"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="206" x2="0" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6A3A6A"/>
+      <stop offset=".35" stop-color="#2B2A55"/>
+      <stop offset="1" stop-color="#0B1530"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".4" r=".6">
+      <stop offset="0" stop-color="#FFF1B8"/>
+      <stop offset="1" stop-color="#FF9A3D"/>
+    </radialGradient>
+    <radialGradient id="sunglow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFB15E" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFB15E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="300" rx="26"/></clipPath>
+    <symbol id="palm" overflow="visible">
+      <path d="M-3 0 Q-7 -44 5 -92 L10 -91 Q1 -44 4 0 Z"/>
+      <path d="M7 -92 Q-20 -104 -44 -84 Q-20 -94 7 -88 Z"/>
+      <path d="M7 -92 Q34 -106 58 -86 Q32 -96 7 -88 Z"/>
+      <path d="M7 -92 Q-8 -118 -30 -120 Q-8 -110 7 -88 Z"/>
+      <path d="M7 -92 Q24 -120 46 -118 Q20 -108 7 -88 Z"/>
+      <path d="M7 -92 Q-16 -86 -30 -62 Q-14 -80 7 -88 Z"/>
+      <path d="M7 -92 Q30 -86 42 -60 Q24 -80 7 -88 Z"/>
+    </symbol>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .bob { transform-origin: 538px 246px; animation: bob 3.2s ease-in-out infinite alternate; }
+    @keyframes bob { from { transform: translateY(0) rotate(-.8deg); } to { transform: translateY(4px) rotate(.8deg); } }
+    .wave { transform-origin: 678px 220px; animation: wave 1.2s ease-in-out infinite; }
+    @keyframes wave { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-38deg); } }
+    .birds { animation: fly 24s linear infinite; }
+    @keyframes fly { from { transform: translateX(-140px); } to { transform: translateX(1340px); } }
+    .flap { transform-box: fill-box; transform-origin: center; animation: flap .5s ease-in-out infinite alternate; }
+    .flap2 { animation-delay: -.25s; }
+    @keyframes flap { to { transform: scaleY(.35); } }
+    .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 4s ease-in-out infinite alternate; }
+    .sway2 { animation-delay: -2s; }
+    @keyframes sway { from { transform: rotate(-2deg); } to { transform: rotate(2deg); } }
+    .shimmer { animation: shimmer 1.6s ease-in-out infinite alternate; }
+    .sh2 { animation-delay: -.8s; }
+    @keyframes shimmer { from { opacity: .25; } to { opacity: .85; } }
+    .ripple { animation: ripple 5s ease-in-out infinite alternate; }
+    .rp2 { animation-delay: -2.5s; }
+    @keyframes ripple { to { transform: translateX(24px); } }
+    .drift { animation: drift 30s ease-in-out infinite alternate; }
+    @keyframes drift { to { transform: translateX(60px); } }
+    .glow { animation: glow 3s ease-in-out infinite alternate; }
+    @keyframes glow { to { opacity: .7; } }
+    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.4s ease-in-out infinite; }
+    .tw2 { animation-delay: -.8s; } .tw3 { animation-delay: -1.6s; }
+    @keyframes tw { 0%, 100% { opacity: .15; transform: scale(.6); } 50% { opacity: 1; transform: scale(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .bob, .wave, .birds, .flap, .sway, .shimmer, .ripple, .drift, .glow, .tw { animation: none; }
+      .birds { transform: translateX(760px); }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="206" fill="url(#sky)"/>
+
+    <!-- stars -->
+    <g fill="#FFFFFF">
+      <circle class="tw" cx="120" cy="30" r="1.8"/><circle class="tw tw2" cx="262" cy="52" r="1.5"/><circle class="tw tw3" cx="420" cy="20" r="1.6"/>
+      <circle class="tw tw2" cx="790" cy="26" r="1.5"/><circle class="tw" cx="980" cy="40" r="1.8"/><circle class="tw tw3" cx="1100" cy="62" r="1.5"/>
+      <circle class="tw tw2" cx="1162" cy="22" r="1.6"/><circle class="tw" cx="58" cy="84" r="1.5"/>
+    </g>
+
+    <!-- clouds -->
+    <g class="drift" fill="#FFB3A0" fill-opacity=".22">
+      <rect x="960" y="96" width="170" height="10" rx="5"/><rect x="1010" y="114" width="120" height="8" rx="4"/>
+      <rect x="120" y="128" width="190" height="10" rx="5"/><rect x="70" y="146" width="130" height="8" rx="4"/>
+    </g>
+
+    <!-- setting sun -->
+    <circle class="glow" cx="870" cy="200" r="190" fill="url(#sunglow)"/>
+    <circle cx="870" cy="206" r="62" fill="url(#sun)"/>
+
+    <!-- birds flying past the sun -->
+    <g class="birds" fill="none" stroke="#2A1B3D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path class="flap" d="M0 150 q7 -7 14 0 q7 -7 14 0"/>
+      <path class="flap flap2" d="M34 138 q6 -6 12 0 q6 -6 12 0"/>
+      <path class="flap" d="M-26 132 q5 -5 10 0 q5 -5 10 0"/>
+    </g>
+
+    <!-- far banks with coconut palms -->
+    <g fill="#1B1030">
+      <path d="M-10 206 L-10 186 Q40 176 90 182 Q150 188 200 184 Q250 180 300 192 L330 206 Z"/>
+      <path d="M1210 206 L1210 180 Q1160 172 1110 178 Q1050 184 1000 190 Q962 196 944 206 Z"/>
+      <g transform="translate(30 184) scale(.9)"><use class="sway" href="#palm"/></g>
+      <g transform="translate(94 182) scale(1.1)"><use class="sway sway2" href="#palm"/></g>
+      <g transform="translate(162 186) scale(.75)"><use class="sway" href="#palm"/></g>
+      <g transform="translate(232 184) scale(.95)"><use class="sway sway2" href="#palm"/></g>
+      <g transform="translate(292 192) scale(.6)"><use class="sway" href="#palm"/></g>
+      <g transform="translate(1004 190) scale(.7)"><use class="sway sway2" href="#palm"/></g>
+      <g transform="translate(1064 182) scale(1.05)"><use class="sway" href="#palm"/></g>
+      <g transform="translate(1130 178) scale(.85)"><use class="sway sway2" href="#palm"/></g>
+      <g transform="translate(1184 180) scale(1)"><use class="sway" href="#palm"/></g>
+    </g>
+    <g fill="#FDE68A">
+      <circle class="tw" cx="128" cy="168" r="2"/><circle class="tw tw2" cx="206" cy="160" r="1.8"/><circle class="tw tw3" cx="268" cy="176" r="2"/>
+      <circle class="tw tw3" cx="1046" cy="164" r="1.8"/><circle class="tw" cx="1150" cy="168" r="2"/>
+    </g>
+
+    <!-- backwaters -->
+    <rect y="206" width="1200" height="94" fill="url(#water)"/>
+    <g stroke="#FFC56E" stroke-linecap="round">
+      <path class="shimmer" d="M824 216 H916 M836 230 H904 M846 246 H894 M856 262 H884" stroke-width="4"/>
+      <path class="shimmer sh2" d="M830 223 H910 M842 238 H898 M851 254 H889 M862 272 H878" stroke-width="3" stroke-opacity=".7"/>
+    </g>
+    <g class="ripple" stroke="#9D8FD0" stroke-opacity=".45" stroke-width="2" stroke-linecap="round">
+      <path d="M60 228 h40 M180 252 h30 M300 236 h44 M760 282 h36 M1000 232 h40 M1110 258 h34 M120 284 h30"/>
+    </g>
+    <g class="ripple rp2" stroke="#9D8FD0" stroke-opacity=".35" stroke-width="2" stroke-linecap="round">
+      <path d="M20 262 h30 M230 222 h28 M960 270 h44 M1080 224 h26 M1150 286 h30 M310 288 h40"/>
+    </g>
+
+    <!-- houseboat with the robot waving from the deck -->
+    <ellipse cx="540" cy="272" rx="176" ry="9" fill="#000000" fill-opacity=".28"/>
+    <g stroke="#FFC56E" stroke-linecap="round" stroke-opacity=".4" stroke-width="3">
+      <path class="shimmer" d="M446 278 h16 M510 280 h16 M574 278 h16"/>
+    </g>
+    <g class="bob">
+      <path d="M372 232 Q376 258 424 262 L636 262 Q690 258 704 226 Q688 242 640 244 L426 244 Q392 244 372 232 Z" fill="#5C3317" stroke="#1E0F06" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M380 238 Q400 248 428 249 L638 249 Q682 247 698 236" fill="none" stroke="#8B5A2B" stroke-width="3.5" stroke-linecap="round"/>
+      <rect x="430" y="212" width="202" height="32" fill="#C99A57" stroke="#1E0F06" stroke-width="3"/>
+      <g fill="#FFC56E">
+        <rect class="shimmer" x="442" y="220" width="20" height="14" rx="2"/><rect x="474" y="220" width="20" height="14" rx="2"/>
+        <rect class="shimmer sh2" x="506" y="220" width="20" height="14" rx="2"/><rect x="538" y="220" width="20" height="14" rx="2"/>
+        <rect class="shimmer" x="570" y="220" width="20" height="14" rx="2"/><rect x="602" y="220" width="20" height="14" rx="2"/>
+      </g>
+      <path d="M468 214 V242 M500 214 V242 M532 214 V242 M564 214 V242 M596 214 V242" stroke="#9C6A2C" stroke-width="2"/>
+      <path d="M420 214 Q432 176 531 172 Q630 176 642 214 Z" fill="#D9A651" stroke="#1E0F06" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M436 210 Q446 186 531 182 Q616 186 626 210 M454 207 Q466 193 531 191 Q596 193 608 207" fill="none" stroke="#A8742E" stroke-width="2"/>
+      <path d="M484 182 V211 M531 173 V212 M578 182 V211" stroke="#A8742E" stroke-width="2"/>
+      <path d="M696 228 V196" stroke="#1E0F06" stroke-width="3" stroke-linecap="round"/>
+      <path d="M697 196 L716 202 L697 208 Z" fill="#FF8A2A" stroke="#1E0F06" stroke-width="2" stroke-linejoin="round"/>
+
+      <!-- robot -->
+      <path d="M650 222 L641 234" stroke="#0B1B35" stroke-width="8" stroke-linecap="round"/>
+      <path d="M650 222 L641 234" stroke="#EAF1FB" stroke-width="4" stroke-linecap="round"/>
+      <rect x="652" y="236" width="24" height="9" rx="4" fill="#0B1B35"/>
+      <rect x="650" y="213" width="28" height="25" rx="8" fill="#EAF1FB" stroke="#0B1B35" stroke-width="2.5"/>
+      <circle cx="664" cy="225" r="3" fill="#FF8A2A"/>
+      <line x1="664" y1="188" x2="664" y2="180" stroke="#CBD9EE" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="664" cy="178" r="3.6" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2"/>
+      <rect x="646" y="188" width="36" height="26" rx="10" fill="#EAF1FB" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="651" y="193" width="26" height="16" rx="5" fill="#0B1B35"/>
+      <circle cx="659" cy="200" r="2.4" fill="#5EEAD4"/><circle cx="669" cy="200" r="2.4" fill="#5EEAD4"/>
+      <path d="M660 204.5 q4 3 8 0" fill="none" stroke="#5EEAD4" stroke-width="1.8" stroke-linecap="round"/>
+      <g class="wave">
+        <path d="M678 220 L692 204" stroke="#0B1B35" stroke-width="8" stroke-linecap="round"/>
+        <path d="M678 220 L692 204" stroke="#EAF1FB" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="693" cy="203" r="4.6" fill="#EAF1FB" stroke="#0B1B35" stroke-width="2"/>
+      </g>
+    </g>
+
+    <!-- message -->
+    <text class="sans" x="600" y="74" text-anchor="middle" font-size="40" font-weight="800" letter-spacing="-.5" fill="#FFFFFF">Thanks for stopping by!</text>
+    <text class="sans" x="600" y="110" text-anchor="middle" font-size="18" fill="#FFE1C2">See you in the next commit · from Kerala, India</text>
+  </g>
+</svg>
