@@ -9,6 +9,19 @@
 <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-Jeril%20Joy%20Joseph-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Jeril Joy Joseph"></a>
 <a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jeriljoyjoseph2000@gmail.com"></a>
 
+<br><br>
+
+<a href="#-about-me"><img src="assets/nav/about.svg" height="38" alt="About"></a>
+<a href="#-career-tower"><img src="assets/nav/career.svg" height="38" alt="Career"></a>
+<a href="#-what-im-building-now"><img src="assets/nav/now.svg" height="38" alt="Now"></a>
+<a href="#-how-i-build-agents"><img src="assets/nav/agents.svg" height="38" alt="Agents"></a>
+<a href="#-featured-projects"><img src="assets/nav/projects.svg" height="38" alt="Projects"></a>
+<a href="#-community--leadership"><img src="assets/nav/community.svg" height="38" alt="Community"></a>
+<a href="#-honors--certifications"><img src="assets/nav/honors.svg" height="38" alt="Honors"></a>
+<a href="#-tech-stack"><img src="assets/nav/stack.svg" height="38" alt="Stack"></a>
+<a href="#-from-circuits-to-ai-agents"><img src="assets/nav/journey.svg" height="38" alt="Journey"></a>
+<a href="#-lets-build-something"><img src="assets/nav/contact.svg" height="38" alt="Contact"></a>
+
 </div>
 
 <br>
@@ -28,6 +41,58 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 - 📍 Kottayam, Kerala, India
 
 <img src="assets/impact.svg" width="100%" alt="5,000+ students trained in AI, ML and AR/VR. 2× Best Employee of the Month at CareerTiQ. Assistant Manager in under 8 months, now Senior Manager. 10+ dashboards, IoT devices and LLM apps built.">
+
+## 🚪 Pick a door
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<img src="assets/doors/hiring.svg" width="100%" alt="Door 1, for recruiters and partners: an orange door with a briefcase that keeps creaking open.">
+
+<details>
+<summary><b>🔑 I'm hiring or partnering</b></summary>
+
+- I lead AI/ML programs and Google Cloud training and certification at CareerTiQ.
+- I build agentic AI and LLM and RAG apps end to end: see the agent run and the factory below.
+- 5,000+ learners trained, 26 certifications, Software Engineer Intern at Amazon.
+- 👉 [LinkedIn](https://www.linkedin.com/in/jeril-joy-joseph/) · [Email](mailto:jeriljoyjoseph2000@gmail.com)
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/doors/student.svg" width="100%" alt="Door 2, for students: a teal door with a graduation cap that keeps creaking open.">
+
+<details>
+<summary><b>🔑 I'm a student</b></summary>
+
+- Apply to the [GenAI Nexus Fellowship – Cohort 2](https://genainexusfellowship.careertiq.com/).
+- I mentor at Rewriting the Code and have trained 5,000+ students in AI, ML and AR/VR.
+- Starter projects to explore: [Language Detection](https://github.com/JerilJoy1310/MultipleLanguageDetectionTool), [CiteMate](https://github.com/JerilJoy1310/CiteMate) and [WanderMate v2](https://github.com/JerilJoy1310/WanderMate-Version-2).
+- 👉 Say hi on [LinkedIn](https://www.linkedin.com/in/jeril-joy-joseph/).
+
+</details>
+
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/doors/founder.svg" width="100%" alt="Door 3, for founders: a violet door with a rocket that keeps creaking open.">
+
+<details>
+<summary><b>🔑 I'm a founder</b></summary>
+
+- Explore [World Startup Atlas](https://www.worldstartupatlas.com/): startups, investors, accelerators and GCCs on one map.
+- On DST's Science Excursion program I've helped startups with proofs of concept, prototypes, and grant and funding applications.
+- I'm a GrowthX member, and I'm building something new in stealth.
+- 👉 [Email me](mailto:jeriljoyjoseph2000@gmail.com) and let's talk.
+
+</details>
+
+</td>
+</tr>
+</table>
 
 ## 🏢 Career tower
 
@@ -60,6 +125,12 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 **🤝 [BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)**: an AI talent-discovery platform where students build proof of work and get discovered by industry experts, with a Gemini resume checker, a career chatbot grounded in Google Search, and multimodal media analysis.
 
 **🌍 [World Startup Atlas](https://www.worldstartupatlas.com/)**: a global map of startups, founders, investors, accelerators and GCCs, by country, city, industry and funding stage, in map, list and wall views.
+
+## 🏭 How I build agents
+
+<img src="assets/factory.svg" width="100%" alt="The Agent Factory: emails, spreadsheets, chats and documents drop into a hopper and ride a conveyor belt past four stations. 1, plan, with LLM orchestration; 2, retrieve, with RAG over your documents; 3, act, with tools, APIs and Sheets; 4, review, where a human decides and stamps each item OK. Finished work drops into a crate marked SHIPPED.">
+
+Every agent I ship runs the same line: **plan** the job with an LLM, **retrieve** the facts it needs from your documents, **act** through real tools and APIs, and let a **human review** it before anything leaves the building.
 
 <img src="assets/repos.svg" width="100%" alt="Achievement unlocked: 65 repositories and counting, including 40+ product repositories, from circuits to AI agents. 21 public and 44 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.">
 
@@ -321,7 +392,7 @@ Batch top in KTU university exams (Rank 1 in semesters 4 and 5, Rank 3 in semest
 
 </details>
 
-## 🗺️ From circuits to AI agents
+## 🧭 From circuits to AI agents
 
 <img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 5,000+ learners trained; Assistant Manager in under 8 months; Senior Manager, AI/ML and Program Lead.">
 
@@ -329,11 +400,13 @@ Batch top in KTU university exams (Rank 1 in semesters 4 and 5, Rank 3 in semest
 
 Where it started, in electronics:
 
-- **Arduino robots**: line-following robots at a 2017 workshop, my first build.
+- **Arduino robots**: line-following robots at a 2017 Arduino workshop, back in school.
 - **LED chaser PCB**: a 555-timer circuit laid out in Altium Designer.
 - **[Smart meter](https://github.com/JerilJoy1310/MultiparameterVoltageSensingDevice)**: IoT multiparameter voltage monitoring on an ESP8266.
 - **Glucose, creatinine and urea biosensor (G.Cr Meter)**: an Arduino device that reads all three in under 60 seconds, supported by SCTIMST and IIST Trivandrum (my B.Tech main project).
 - **[velvetvueevents.com](https://github.com/JerilJoy1310/velvetvueevents.com)**: the front end for an event-ticketing site.
+
+<img src="assets/funfacts.svg" width="100%" alt="A retro loading screen, LOADING JERIL, cycling fun facts while a pixel robot runs along the progress bar: I built line-following robots at a 2017 Arduino workshop. I topped my batch in two KTU university exams. I wrote 100 Verilog modules in 100 days. I speak Malayalam, English, Hindi and a little Arabic. I chaired a tech fest for 1,000+ participants. I have trained 5,000+ students in AI, ML and AR/VR. I interned as a software engineer at Amazon in 2021. I am an HPAIR 2026 delegate and speaker.">
 
 ## 📈 Contributions
 
