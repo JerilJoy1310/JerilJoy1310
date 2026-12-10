@@ -423,3 +423,5 @@ Working on agentic AI, automation or ed-tech? I'd love to hear about it.
 <br>
 
 <img src="assets/footer.svg" width="100%" alt="Thanks for stopping by! See you in the next commit. A robot waves goodbye from a houseboat on the Kerala backwaters at sunset.">
+
+<p align="center"><sub>© 2026 Jeril Joy Joseph · All rights reserved. The text, illustrations and animations in this profile are my original work; please don't copy or reuse them. See <a href="LICENSE">LICENSE</a>.</sub></p>

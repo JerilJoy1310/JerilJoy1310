@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="t">Auto Irrigation System</title>
   <desc id="d">Under the daytime sun, a soil moisture sensor wired to an Arduino board reads dry soil, and a drip nozzle fed from a water tank waters a potted plant until the moisture meter turns from red to blue.</desc>
   <defs>

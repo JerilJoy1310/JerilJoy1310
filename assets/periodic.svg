@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="title desc">
+  <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">The Periodic Table of My Stack</title>
   <desc id="desc">My tech stack drawn as a periodic table of 45 elements in six groups. AI and GenAI: Agentic AI (my focus), Python, OpenAI, Gemini, LangChain, Hugging Face, scikit-learn, TensorFlow, FAISS. Web and APIs: JavaScript, TypeScript, React, Node.js, Express, FastAPI, Flask, WebGL, Streamlit, HTML5, CSS. Data and BI: PySpark, Airflow, Snowflake, MySQL, Power BI, Tableau, Plotly. Cloud and DevOps: Google Cloud, Azure, AWS, Firebase, Docker, GitHub Actions, Vercel, Jenkins, MLflow. Automation: Apps Script, Microsoft Graph, Gmail API, Git. Hardware: C++, Arduino, ESP8266, MATLAB. Element 45 is a question mark: your idea.</desc>
   <defs>

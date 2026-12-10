@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 464" width="1200" height="464" role="img" aria-labelledby="title desc">
+  <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">Placement Automation Tool: an agent run</title>
   <desc id="desc">An animated terminal runs a 20-day pan-India placement sprint in seven steps: spot companies hiring freshers, look up the right recruiters, draft outreach with free LLMs (Groq, then Gemini, then NVIDIA), ask a human to approve, sort the replies, match students to job descriptions and put interviews on the calendar. A robot narrates each step and cheers when a human stamps APPROVED. Humans decide. Agents do the busywork.</desc>
   <defs>
