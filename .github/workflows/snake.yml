@@ -33,7 +33,11 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
 
       - name: Collect the 3D city
-        run: cp profile-3d-contrib/*.svg dist/ 2>/dev/null || echo "No 3D city this run"
+        # dist/ is created by the snake step's container and owned by root
+        run: |
+          ls -la profile-3d-contrib || true
+          sudo cp profile-3d-contrib/*.svg dist/ || echo "No 3D city this run"
+          ls -la dist
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
