@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-labelledby="title desc">
+  <title id="title">Jeril Joy Joseph</title>
+  <desc id="desc">Senior Manager, AI/ML and Program Lead at Quest | CareerTiQ, Kerala, India. Agentic AI, automation and electronics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#060B18"/>
+      <stop offset=".55" stop-color="#0B1B35"/>
+      <stop offset="1" stop-color="#10284C"/>
+    </linearGradient>
+    <radialGradient id="glowOrange" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#3B82F6" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF8A2A"/>
+      <stop offset="1" stop-color="#FFC56E"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="380" rx="26"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .kicker { font-size: 14px; letter-spacing: 3px; fill: #FF9A3D; font-weight: 600; }
+    .name { font-size: 66px; font-weight: 800; fill: #FFFFFF; letter-spacing: -1px; }
+    .role { font-size: 22px; font-weight: 600; fill: #DCE7F5; }
+    .meta { font-size: 17px; fill: #8EA5C3; }
+    .tag { font-size: 22px; font-weight: 600; fill: url(#accent); opacity: 0; animation: cycle 16s infinite; }
+    .t2 { animation-delay: 4s; } .t3 { animation-delay: 8s; } .t4 { animation-delay: 12s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(10px); }
+      4%, 22% { opacity: 1; transform: translateY(0); }
+      26%, 100% { opacity: 0; transform: translateY(-10px); }
+    }
+    .orbA { animation: driftA 16s ease-in-out infinite alternate; }
+    .orbB { animation: driftB 19s ease-in-out infinite alternate; }
+    @keyframes driftA { to { transform: translate(-70px, 40px); } }
+    @keyframes driftB { to { transform: translate(80px, -30px); } }
+    .wire { fill: none; stroke: #6E95CC; stroke-opacity: .16; stroke-width: 1.4; }
+    .trace { fill: none; stroke: #5F86BF; stroke-opacity: .45; stroke-width: 2; }
+    .signal { fill: none; stroke: #FF8A2A; stroke-width: 2.2; stroke-linecap: round; stroke-dasharray: 10 190; animation: flow 3.6s linear infinite; }
+    .s2 { animation-delay: -.9s; } .s3 { animation-delay: -1.8s; } .s4 { animation-delay: -2.7s; }
+    @keyframes flow { from { stroke-dashoffset: 200; } to { stroke-dashoffset: 0; } }
+    .node { fill: #0C1F3D; stroke: #6E95CC; stroke-width: 2; }
+    .hot { fill: #FF8A2A; stroke: #FFC56E; animation: pulse 2.8s ease-in-out infinite; }
+    .h2 { animation-delay: -.7s; } .h3 { animation-delay: -1.4s; }
+    @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    .pad { fill: #0C1F3D; stroke: #5F86BF; stroke-width: 2; }
+    @media (prefers-reduced-motion: reduce) {
+      .tag, .orbA, .orbB, .signal, .hot { animation: none; }
+      .t1 { opacity: 1; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#dots)"/>
+    <circle class="orbA" cx="1010" cy="70" r="260" fill="url(#glowOrange)"/>
+    <circle class="orbB" cx="160" cy="360" r="240" fill="url(#glowBlue)"/>
+
+    <!-- electronics: circuit traces feeding a small neural network -->
+    <g>
+      <path class="trace" d="M712 120 H760 L790 150 H830"/>
+      <path class="trace" d="M700 190 H830"/>
+      <path class="trace" d="M712 260 H760 L790 230 H830"/>
+      <rect class="pad" x="698" y="113" width="14" height="14" rx="3"/>
+      <rect class="pad" x="686" y="183" width="14" height="14" rx="3"/>
+      <rect class="pad" x="698" y="253" width="14" height="14" rx="3"/>
+
+      <path class="wire" d="M838 150 L960 90 M838 150 L960 160 M838 150 L960 230 M838 150 L960 300
+                            M838 190 L960 90 M838 190 L960 160 M838 190 L960 230 M838 190 L960 300
+                            M838 230 L960 90 M838 230 L960 160 M838 230 L960 230 M838 230 L960 300
+                            M960 90 L1090 150 M960 160 L1090 150 M960 230 L1090 150 M960 300 L1090 150
+                            M960 90 L1090 240 M960 160 L1090 240 M960 230 L1090 240 M960 300 L1090 240"/>
+
+      <path class="signal" d="M712 120 H760 L790 150 H838 L960 160 L1090 240"/>
+      <path class="signal s2" d="M700 190 H838 L960 90 L1090 150"/>
+      <path class="signal s3" d="M712 260 H760 L790 230 H838 L960 300 L1090 240"/>
+      <path class="signal s4" d="M700 190 H838 L960 230 L1090 150"/>
+
+      <circle class="node" cx="838" cy="150" r="8"/>
+      <circle class="node" cx="838" cy="190" r="8"/>
+      <circle class="node" cx="838" cy="230" r="8"/>
+      <circle class="node" cx="960" cy="90" r="9"/>
+      <circle class="node hot" cx="960" cy="160" r="9"/>
+      <circle class="node" cx="960" cy="230" r="9"/>
+      <circle class="node hot h2" cx="960" cy="300" r="9"/>
+      <circle class="node hot h3" cx="1090" cy="150" r="12"/>
+      <circle class="node" cx="1090" cy="240" r="12"/>
+    </g>
+
+    <!-- copy -->
+    <text class="mono kicker" x="72" y="96">AGENTIC AI · AUTOMATION · ELECTRONICS</text>
+    <text class="sans name" x="68" y="166">Jeril Joy Joseph</text>
+    <text class="sans role" x="72" y="208">Senior Manager – AI/ML &amp; Program Lead</text>
+    <text class="sans meta" x="72" y="238">Quest | CareerTiQ  ·  Kerala, India</text>
+    <rect x="72" y="262" width="56" height="4" rx="2" fill="url(#accent)"/>
+    <text class="sans tag t1" x="72" y="310">I build agentic AI that does real work.</text>
+    <text class="sans tag t2" x="72" y="310">Automating a 20-day, pan-India placement sprint.</text>
+    <text class="sans tag t3" x="72" y="310">Electronics engineer, turned AI builder.</text>
+    <text class="sans tag t4" x="72" y="310">5,000+ learners trained in AI and ML.</text>
+  </g>
+</svg>

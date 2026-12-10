@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Achievement unlocked: 65 repositories, 40+ product repositories</title>
+  <desc id="desc">A cartoon robot plants a flag reading 65 on top of a pile of colourful repository boxes. A gold seal reads 40+ product repos. 65 repositories and counting: 21 public and 44 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081227"/>
+      <stop offset=".6" stop-color="#0D2142"/>
+      <stop offset="1" stop-color="#132E57"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF8A2A"/>
+      <stop offset="1" stop-color="#FFC56E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFC56E" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#FFC56E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="26"/></clipPath>
+    <!-- one repo box: a cube with a lighter lid -->
+    <symbol id="box" viewBox="0 0 80 80" overflow="visible">
+      <rect x="2" y="14" width="76" height="64" rx="10" stroke="#0B1B35" stroke-width="4"/>
+      <path d="M2 26 a12 12 0 0 1 12 -12 h52 a12 12 0 0 1 12 12 v4 h-76 z" fill="#FFFFFF" fill-opacity=".35"/>
+    </symbol>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .ink { stroke: #0B1B35; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+    .pop { transform-box: fill-box; transform-origin: 50% 100%; animation: pop 7s cubic-bezier(.34,1.56,.64,1) infinite both; }
+    .d1 { animation-delay: .15s; } .d2 { animation-delay: .3s; } .d3 { animation-delay: .45s; } .d4 { animation-delay: .6s; }
+    .d5 { animation-delay: .75s; } .d6 { animation-delay: .9s; } .d7 { animation-delay: 1.05s; } .d8 { animation-delay: 1.2s; } .d9 { animation-delay: 1.35s; }
+    @keyframes pop { 0% { transform: scale(0); } 8%, 92% { transform: scale(1); } 100% { transform: scale(1); } }
+    .flag { transform-box: fill-box; transform-origin: 0% 50%; animation: flap 1.2s ease-in-out infinite alternate; }
+    @keyframes flap { from { transform: skewY(-6deg) scaleX(.96); } to { transform: skewY(5deg) scaleX(1); } }
+    .cheer { transform-origin: 286px 104px; animation: cheer 1.4s ease-in-out infinite; }
+    @keyframes cheer { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+    .eye { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    .conf { animation: fall 5s linear infinite; }
+    .c2 { animation-delay: -1s; } .c3 { animation-delay: -2s; } .c4 { animation-delay: -3s; } .c5 { animation-delay: -4s; }
+    .c6 { animation-delay: -.5s; } .c7 { animation-delay: -2.5s; } .c8 { animation-delay: -3.5s; }
+    @keyframes fall { from { transform: translateY(-40px) rotate(0deg); } to { transform: translateY(340px) rotate(360deg); } }
+    .twinkle { transform-box: fill-box; transform-origin: center; animation: twinkle 2.2s ease-in-out infinite; }
+    .t2 { animation-delay: -.7s; } .t3 { animation-delay: -1.4s; }
+    @keyframes twinkle { 0%, 100% { opacity: .25; transform: scale(.6); } 50% { opacity: 1; transform: scale(1); } }
+    .shine { animation: shine 3.5s ease-in-out infinite; }
+    @keyframes shine { 0%, 60% { transform: translateX(-160px); } 100% { transform: translateX(560px); } }
+    .spin { transform-origin: 1116px 98px; animation: spin 24s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .wob { transform-origin: 1116px 98px; animation: wob 2.6s ease-in-out infinite alternate; }
+    @keyframes wob { from { transform: rotate(-7deg); } to { transform: rotate(5deg) scale(1.04); } }
+    @media (prefers-reduced-motion: reduce) {
+      .pop, .flag, .cheer, .eye, .conf, .twinkle, .shine, .spin, .wob { animation: none; }
+      .conf { display: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <circle cx="270" cy="150" r="230" fill="url(#glow)"/>
+
+    <!-- confetti -->
+    <g>
+      <rect class="conf" x="70" y="0" width="10" height="16" rx="2" fill="#FF8A2A"/>
+      <rect class="conf c2" x="150" y="0" width="8" height="14" rx="2" fill="#5EEAD4"/>
+      <circle class="conf c3" cx="230" cy="0" r="6" fill="#F9A8D4"/>
+      <rect class="conf c4" x="330" y="0" width="10" height="16" rx="2" fill="#93C5FD"/>
+      <circle class="conf c5" cx="410" cy="0" r="6" fill="#FFC56E"/>
+      <rect class="conf c6" x="470" y="0" width="8" height="14" rx="2" fill="#F9A8D4"/>
+      <circle class="conf c7" cx="110" cy="0" r="5" fill="#FFC56E"/>
+      <rect class="conf c8" x="380" y="0" width="8" height="14" rx="2" fill="#5EEAD4"/>
+    </g>
+
+    <!-- pile of repo boxes -->
+    <g>
+      <use class="pop" href="#box" x="110" y="222" width="80" height="80" fill="#FF8A2A"/>
+      <use class="pop d1" href="#box" x="196" y="222" width="80" height="80" fill="#3B82F6"/>
+      <use class="pop d2" href="#box" x="282" y="222" width="80" height="80" fill="#2DD4BF"/>
+      <use class="pop d3" href="#box" x="368" y="222" width="80" height="80" fill="#F472B6"/>
+      <use class="pop d4" href="#box" x="153" y="150" width="80" height="80" fill="#A78BFA"/>
+      <use class="pop d5" href="#box" x="239" y="150" width="80" height="80" fill="#FFC56E"/>
+      <use class="pop d6" href="#box" x="325" y="150" width="80" height="80" fill="#60A5FA"/>
+      <g class="mono" font-size="17" font-weight="800" fill="#0B1B35" text-anchor="middle">
+        <text class="pop d1" x="150" y="274">AI</text>
+        <text class="pop d2" x="236" y="274">&lt;/&gt;</text>
+        <text class="pop d3" x="322" y="274">IoT</text>
+        <text class="pop d4" x="408" y="274">ERP</text>
+        <text class="pop d5" x="193" y="202">API</text>
+        <text class="pop d6" x="279" y="202">{ }</text>
+        <text class="pop d7" x="365" y="202">UI</text>
+      </g>
+    </g>
+
+    <!-- robot on top, planting the flag -->
+    <g class="pop d8">
+      <line x1="279" y1="58" x2="279" y2="70" stroke="#CBD9EE" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="279" cy="54" r="6" fill="#FF8A2A" stroke="#0B1B35" stroke-width="3"/>
+      <rect class="ink" x="250" y="70" width="58" height="46" rx="15" fill="#EAF1FB"/>
+      <rect x="258" y="79" width="42" height="28" rx="9" fill="#0B1B35"/>
+      <ellipse class="eye" cx="270" cy="92" rx="4" ry="5.5" fill="#5EEAD4"/>
+      <ellipse class="eye" cx="288" cy="92" rx="4" ry="5.5" fill="#5EEAD4"/>
+      <path d="M272 100 q7 6 14 0" fill="none" stroke="#5EEAD4" stroke-width="2.5" stroke-linecap="round"/>
+      <rect class="ink" x="256" y="116" width="46" height="36" rx="12" fill="#EAF1FB"/>
+      <circle cx="279" cy="132" r="5" fill="#FF8A2A"/>
+      <!-- cheering arm -->
+      <g class="cheer">
+        <path d="M256 124 L234 104" stroke="#0B1B35" stroke-width="14" stroke-linecap="round"/>
+        <path d="M256 124 L234 104" stroke="#EAF1FB" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="231" cy="101" r="7.5" fill="#EAF1FB" stroke="#0B1B35" stroke-width="3"/>
+      </g>
+      <!-- flag pole held by the other arm -->
+      <path d="M302 126 L318 112" stroke="#0B1B35" stroke-width="14" stroke-linecap="round"/>
+      <path d="M302 126 L318 112" stroke="#EAF1FB" stroke-width="8" stroke-linecap="round"/>
+      <line x1="322" y1="150" x2="322" y2="18" stroke="#CBD9EE" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="320" cy="111" r="7.5" fill="#EAF1FB" stroke="#0B1B35" stroke-width="3"/>
+      <g class="flag">
+        <path class="ink" d="M324 20 H404 L392 42 L404 64 H324 Z" fill="url(#gold)" stroke-width="3.5"/>
+        <text class="sans" x="358" y="52" text-anchor="middle" font-size="26" font-weight="900" fill="#0B1B35">65</text>
+      </g>
+    </g>
+
+    <path class="twinkle" d="M96 120 l5 12 l12 5 l-12 5 l-5 12 l-5 -12 l-12 -5 l12 -5 z" fill="#FFC56E"/>
+    <path class="twinkle t2" d="M450 96 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z" fill="#93C5FD"/>
+    <path class="twinkle t3" d="M470 196 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#F9A8D4"/>
+
+    <!-- copy -->
+    <g>
+      <rect x="600" y="58" width="290" height="34" rx="17" fill="#FFFFFF" fill-opacity=".06" stroke="#FF9A3D" stroke-opacity=".6"/>
+      <path d="M622 66 h16 v6 a8 8 0 0 1 -16 0 z M618 68 h4 v4 a3 3 0 0 1 -4 -2 z M638 68 h4 v2 a3 3 0 0 1 -4 2 z M627 80 h6 v4 h4 v3 h-14 v-3 h4 z" fill="#FFC56E"/>
+      <text class="mono" x="652" y="81" font-size="14" font-weight="700" letter-spacing="2.5" fill="#FF9A3D">ACHIEVEMENT UNLOCKED</text>
+    </g>
+    <text class="sans" x="598" y="166"><tspan font-size="76" font-weight="900" letter-spacing="-2" fill="url(#gold)">65</tspan><tspan dx="16" font-size="56" font-weight="800" letter-spacing="-1" fill="#FFFFFF">repositories</tspan></text>
+    <text class="sans" x="600" y="206" font-size="20" fill="#AFC1D8">and counting, from circuits to AI agents</text>
+    <g class="sans" font-size="15" font-weight="700">
+      <rect x="600" y="230" width="96" height="32" rx="16" fill="#FF8A2A" fill-opacity=".16" stroke="#FF8A2A" stroke-opacity=".7"/>
+      <text x="648" y="251" text-anchor="middle" fill="#FFB27A">AI agents</text>
+      <rect x="706" y="230" width="128" height="32" rx="16" fill="#3B82F6" fill-opacity=".16" stroke="#60A5FA" stroke-opacity=".7"/>
+      <text x="770" y="251" text-anchor="middle" fill="#A5C8FF">Web platforms</text>
+      <rect x="844" y="230" width="112" height="32" rx="16" fill="#2DD4BF" fill-opacity=".14" stroke="#2DD4BF" stroke-opacity=".7"/>
+      <text x="900" y="251" text-anchor="middle" fill="#99F6E4">Automation</text>
+      <rect x="966" y="230" width="104" height="32" rx="16" fill="#A78BFA" fill-opacity=".16" stroke="#A78BFA" stroke-opacity=".7"/>
+      <text x="1018" y="251" text-anchor="middle" fill="#D4C6FF">ERP &amp; SaaS</text>
+      <rect x="1080" y="230" width="96" height="32" rx="16" fill="#F472B6" fill-opacity=".14" stroke="#F472B6" stroke-opacity=".7"/>
+      <text x="1128" y="251" text-anchor="middle" fill="#FBCFE8">IoT &amp; HW</text>
+    </g>
+    <text class="mono" x="600" y="292" font-size="14" letter-spacing="1.5" fill="#6E8AB3">40+ PRODUCT REPOS  ·  21 PUBLIC  ·  44 PRIVATE</text>
+
+    <!-- 40+ product repos seal -->
+    <g class="pop d9">
+      <g class="wob">
+        <circle cx="1116" cy="104" r="68" fill="#000000" fill-opacity=".28"/>
+        <path class="spin" d="M1116.0 32.0 L1125.9 41.9 L1138.6 36.0 L1144.5 48.6 L1158.4 47.4 L1159.7 61.4 L1173.2 65.0 L1169.6 78.5 L1181.0 86.5 L1173.0 98.0 L1181.0 109.5 L1169.6 117.5 L1173.2 131.0 L1159.7 134.6 L1158.4 148.6 L1144.5 147.4 L1138.6 160.0 L1125.9 154.1 L1116.0 164.0 L1106.1 154.1 L1093.4 160.0 L1087.5 147.4 L1073.6 148.6 L1072.3 134.6 L1058.8 131.0 L1062.4 117.5 L1051.0 109.5 L1059.0 98.0 L1051.0 86.5 L1062.4 78.5 L1058.8 65.0 L1072.3 61.4 L1073.6 47.4 L1087.5 48.6 L1093.4 36.0 L1106.1 41.9 Z" fill="url(#gold)" stroke="#0B1B35" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="1116" cy="98" r="48" fill="none" stroke="#0B1B35" stroke-width="2" stroke-dasharray="4 4" stroke-opacity=".55"/>
+        <text class="sans" x="1116" y="101" text-anchor="middle" font-size="38" font-weight="900" letter-spacing="-1" fill="#0B1B35">40+</text>
+        <g class="mono" font-size="12" font-weight="800" letter-spacing="1" fill="#0B1B35" text-anchor="middle">
+          <text x="1116" y="118">PRODUCT</text>
+          <text x="1116" y="132">REPOS</text>
+        </g>
+      </g>
+    </g>
+    <path class="twinkle t2" d="M1046 40 l4 9 l9 4 l-9 4 l-4 9 l-4 -9 l-9 -4 l9 -4 z" fill="#FFC56E"/>
+    <path class="twinkle" d="M1172 160 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#5EEAD4"/>
+  </g>
+</svg>

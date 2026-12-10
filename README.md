@@ -1,94 +1,211 @@
-<h1 align="center">Hi 👋, I'm Jeril Joy Joseph</h1>
-<h3 align="center">Senior Manager | AI/ML Engineer | Agentic AI Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-jeriljoyjoseph2000@gmail.com-red?style=flat&logo=gmail" /></a>
-  <a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-Visit-green?style=flat&logo=githubpages" /></a>
-</p>
+<img src="assets/banner.svg" width="100%" alt="Jeril Joy Joseph, Senior Manager – AI/ML and Program Lead at Quest | CareerTiQ. Agentic AI, automation and electronics.">
 
----
+<br>
 
-### 🚀 About Me
-- B.Tech (Honours) in Electronics & Communication | Minor in Machine Learning  
-- Senior Manager – Tech & Operations @ Quest |CareerTiQ  
-- Passionate about AI, DevOps, Agentic AI, and solving real-world problems  
-- Focused on building intelligent applications in education, healthcare, travel, and finance  
-- Kerala, India | [Portfolio](https://jeriljoyjoseph.com)
+<a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-jeriljoyjoseph.com-FF7A1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: jeriljoyjoseph.com"></a>
+<a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-Jeril%20Joy%20Joseph-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Jeril Joy Joseph"></a>
+<a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jeriljoyjoseph2000@gmail.com"></a>
 
----
+</div>
 
-### 💻 Core Technical Skills
+<br>
 
-**Languages:** Python, SQL, JavaScript, C++, HTML5, CSS3, Shell  
-**AI/ML Frameworks:** Scikit-learn, TensorFlow, LangChain, HuggingFace, XGBoost, SHAP  
-**Agentic AI Stack:** Sentence Transformers, FAISS, Pinecone, OpenAI APIs, Streamlit, LangChain  
-**Big Data & ETL:** PySpark, Apache Airflow, AWS S3, Snowflake, MySQL, Azure Data Factory  
-**Visualization:** Power BI, Plotly, Tableau, Grafana, Kibana  
-**Web & API Development:** FastAPI, Flask, React.js, Node.js, REST APIs  
-**DevOps & Cloud:** Docker, GitHub Actions, Firebase, Azure, AWS Lambda  
-**Automation Tools:** Microsoft Graph API, VBA, Git, MLflow, Jenkins
+## 👋 About me
 
----
+<img align="right" width="300" src="assets/hello.svg" alt="A cartoon robot waves hello while typing code on a laptop next to a cup of coffee.">
 
-### 🔍 Featured Agentic AI Projects
+I'm an electronics engineer who builds AI that does real work. As **Senior Manager – AI/ML & Program Lead at Quest | CareerTiQ**, I run technology and operations for programs delivered with **Google Cloud** and **Microsoft**, and I build the tools those programs run on: placement automation, admissions sites and LLM apps.
 
-#### 🧠 CiteMate – Agentic Research Assistant  
-Ask questions and retrieve cited answers from real research papers using OpenAI, FAISS & LangChain.  
-[Code ➜](https://github.com/JerilJoy1310/CiteMate)
+- 🎓 B.Tech (Honours) in Electronics & Communication, minor in Machine Learning
+- 🧠 Agentic AI, LLM apps, data pipelines, and the DevOps to ship them
+- 📦 65 repositories and counting, 40+ of them product repositories
+- 👨‍🏫 Trained 5,000+ students across India in AI, ML and AR/VR
+- 🏛️ Recognised by IIST, SCTIMST and the Microsoft Azure Build Challenge
+- 📍 Kerala, India
 
-#### 📊 Agentic Financial Advisor  
-Real-time financial dashboard powered by OpenAI and yFinance APIs to analyze stock performance and budget.  
-[Code ➜](https://github.com/JerilJoy1310/Agentic-Financial-Advisor)
+<img src="assets/impact.svg" width="100%" alt="5,000+ students trained in AI, ML and AR/VR. 2× Best Employee of the Month at CareerTiQ. Assistant Manager in under 8 months, now Senior Manager. 10+ dashboards, IoT devices and LLM apps built.">
 
-#### 🌍 WanderMate v2 – AI Travel Planner  
-Smart trip planner using OpenAI, live maps, hotel/flight APIs, budget visualization, and destination suggestions.  
-[Code ➜](https://github.com/JerilJoy1310/WanderMate-AI)
+## 🚀 What I'm building now
 
----
+**🎯 [Placement Automation Tool](https://github.com/JerilJoy1310/Placement-Automation-Tool)**: the engine behind CareerTiQ's 20-day, pan-India placement sprint. Google Sheets, Gmail and free LLMs (Groq, with Gemini and NVIDIA as fallbacks) find companies hiring freshers, look up recruiters, draft outreach for a person to approve, sort the replies, match students to job descriptions and put interviews on the calendar. Written in Apps Script with clasp, unit-tested in Node on GitHub Actions.
 
-### 📦 Other Notable Projects
+**🌐 [GenAI Nexus Fellowship – Cohort 2](https://genainexusfellowship.careertiq.com/)**: the admissions site for CareerTiQ's GCC-led GenAI fellowship, anchored by IIIT Hyderabad. Lead capture, GA4 event tracking, search and social previews, and smooth scrolling on phones.
 
-- **smart-meter-iot** – IoT-based multiparameter voltage monitoring system using ESP8266  
-  [Repo ➜](https://github.com/JerilJoy1310/MultiparameterVoltageSensingDevice)
+**🤝 [BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)**: an AI talent-discovery platform where students build proof of work and get discovered by industry experts, with a Gemini resume checker, a career chatbot grounded in Google Search, and multimodal media analysis.
 
-- **language-detector-nlp** – Language detection from 22+ languages using SVM & Naive Bayes  
-  [Repo ➜](https://github.com/JerilJoy1310/MultipleLanguageDetectionTool)
+<img src="assets/repos.svg" width="100%" alt="Achievement unlocked: 65 repositories and counting, including 40+ product repositories, from circuits to AI agents. 21 public and 44 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.">
 
-- **gc-monitoring-system** – Arduino biosensor to detect Glucose, Creatinine, and Urea in <60 sec  
-  [Repo ➜](https://github.com/JerilJoy1310/A-Multiparameter-Glucose-Monitoring-System)
+## 🧩 Featured projects
 
-- **teams-automation-suite** – Integrated tools & bots for Microsoft Teams (Graph API + Node.js)  
-  [Repo ➜](https://github.com/JerilJoy1310)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **velvetvueevents.com** – Frontend for event ticketing and UI interface  
-  [Repo ➜](https://github.com/JerilJoy1310/velvetvueevents.com)
+### [🎯 Placement Automation](https://github.com/JerilJoy1310/Placement-Automation-Tool)
 
----
+Hiring signals, recruiter lookup, AI-drafted outreach, reply triage and interview scheduling, all run from one Google Sheet.
 
-### 🏆 Achievements
+`Google Apps Script` `Gmail` `Groq` `Gemini` `GitHub Actions`
 
-- 🏅 2× Best Employee of the Month – CareerTiQ
-- 🚀 Promoted to Senior Manager - TechOps, Clients Handling - Google & Microsoft  
-- 🚀 Promoted to Assistant Manager in under 8 months  
-- 👨‍🏫 Trained 5000+ students in AI, ML, AR/VR across India  
-- 🛠️ Designed 10+ dashboards, IoT devices, and LLM apps  
-- 🏛️ Recognized by IIST, SCTIMST & Microsoft Azure Build Challenge  
+</td>
+<td width="50%" valign="top">
 
----
+### [🤝 BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)
 
-### 📘 GitHub Activity Snapshot
+Students show proof of work and AI helps experts find them: resume checker, grounded career chatbot, media analysis.
 
-| Metric               | Value               |
-|----------------------|---------------------|
-| Total Contributions | 3,133+              |
-| Current Streak      | 15 Days (Jun–Jul)   |
-| Longest Streak      | 196 Days (Apr–Oct)  |
+`React` `TypeScript` `Express` `Firebase` `Gemini`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 📬 Let's Connect
-If you're building with AI, DevOps, Agentic AI, or Education Tech — let’s collaborate.  
-📧 jeriljoyjoseph2000@gmail.com | [LinkedIn](https://linkedin.com/in/jeril-joy-joseph)
+### [🏝️ 3D Island Portfolio](https://github.com/JerilJoy1310/Personal-Portfolio-V2)
 
----
+Drive a car around a small 3D island to explore my work, projects and certifications.
+
+`WebGL2` `JavaScript` `Docker` `nginx`
+
+</td>
+<td width="50%" valign="top">
+
+### [📚 CiteMate](https://github.com/JerilJoy1310/CiteMate)
+
+Ask a research question and get the answer with the paragraph it came from.
+
+`LangChain` `FAISS` `Sentence Transformers` `OpenAI` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [🌍 WanderMate v2](https://github.com/JerilJoy1310/WanderMate-Version-2)
+
+AI travel planner with OpenAI itineraries, interactive maps, live currency conversion and budget charts.
+
+`OpenAI` `Folium` `geopy` `Plotly` `Streamlit`
+
+</td>
+<td width="50%" valign="top">
+
+### [🗣️ Language Detection](https://github.com/JerilJoy1310/MultipleLanguageDetectionTool)
+
+Identifies text in 22+ languages with SVM and Naive Bayes classifiers.
+
+`Python` `scikit-learn` `NLP` `Jupyter`
+
+</td>
+</tr>
+</table>
+
+## 🛠️ Tech stack
+
+<table>
+<tr>
+<td><b>AI &amp; GenAI</b></td>
+<td>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+</td>
+</tr>
+<tr>
+<td><b>Web &amp; APIs</b></td>
+<td>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" alt="WebGL">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS">
+</td>
+</tr>
+<tr>
+<td><b>Data &amp; BI</b></td>
+<td>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="PySpark">
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow">
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" alt="Snowflake">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
+</td>
+</tr>
+<tr>
+<td><b>Cloud &amp; DevOps</b></td>
+<td>
+<img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud">
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square" alt="Microsoft Azure">
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS">
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
+<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins">
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white" alt="MLflow">
+</td>
+</tr>
+<tr>
+<td><b>Automation</b></td>
+<td>
+<img src="https://img.shields.io/badge/Apps%20Script-4285F4?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script">
+<img src="https://img.shields.io/badge/Microsoft%20Graph-0078D4?style=flat-square" alt="Microsoft Graph">
+<img src="https://img.shields.io/badge/Gmail%20API-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail API">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</td>
+</tr>
+<tr>
+<td><b>Hardware</b></td>
+<td>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+<img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP8266">
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=flat-square" alt="MATLAB">
+</td>
+</tr>
+</table>
+
+## 🗺️ From circuits to AI agents
+
+<img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 5,000+ learners trained; Assistant Manager in under 8 months; Senior Manager, AI/ML and Program Lead.">
+
+Where it started, in electronics:
+
+- **[Smart meter](https://github.com/JerilJoy1310/MultiparameterVoltageSensingDevice)**: IoT multiparameter voltage monitoring on an ESP8266.
+- **Glucose, creatinine and urea biosensor**: an Arduino device that reads all three in under 60 seconds (my B.Tech main project).
+- **[velvetvueevents.com](https://github.com/JerilJoy1310/velvetvueevents.com)**: the front end for an event-ticketing site.
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JerilJoy1310/JerilJoy1310/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JerilJoy1310/JerilJoy1310/output/snake.svg">
+  <img alt="A snake eating my GitHub contribution grid" src="https://raw.githubusercontent.com/JerilJoy1310/JerilJoy1310/output/snake.svg">
+</picture>
+
+## 🤝 Let's build something
+
+Working on agentic AI, automation or ed-tech? I'd love to hear about it.
+
+<div align="center">
+
+<a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-FF7A1A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+
+</div>
