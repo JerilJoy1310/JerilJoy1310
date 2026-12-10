@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-labelledby="title desc">
   <title id="title">Impact</title>
-  <desc id="desc">5,000+ students trained in AI, ML and AR/VR. 2 times Best Employee of the Month. Promoted to Assistant Manager in under 8 months, now Senior Manager. 10+ dashboards, IoT devices and LLM apps built.</desc>
+  <desc id="desc">30,000+ students taught in AI, ML and AR/VR. 4 times award winner, including Employee of the Month. Promoted to Assistant Manager in under 8 months, now Senior Manager. 100+ dashboards delivered with Power BI and SQL.</desc>
   <defs>
     <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FF8A2A"/>
@@ -23,16 +23,16 @@
   <g class="t t1">
     <rect x="1" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="26" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
-    <text class="sans num" x="24" y="92">5,000+</text>
-    <text class="sans lbl" x="26" y="126">students trained in</text>
+    <text class="sans num" x="24" y="92">30,000+</text>
+    <text class="sans lbl" x="26" y="126">students taught in</text>
     <text class="sans lbl" x="26" y="149">AI, ML and AR/VR</text>
   </g>
   <g class="t t2">
     <rect x="306" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="331" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
-    <text class="sans num" x="329" y="92">2×</text>
-    <text class="sans lbl" x="331" y="126">Best Employee of the</text>
-    <text class="sans lbl" x="331" y="149">Month at CareerTiQ</text>
+    <text class="sans num" x="329" y="92">4×</text>
+    <text class="sans lbl" x="331" y="126">award winner, incl.</text>
+    <text class="sans lbl" x="331" y="149">Employee of the Month</text>
   </g>
   <g class="t t3">
     <rect x="611" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
@@ -44,8 +44,8 @@
   <g class="t t4">
     <rect x="916" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="941" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
-    <text class="sans num" x="939" y="92">10+</text>
-    <text class="sans lbl" x="941" y="126">dashboards, IoT devices</text>
-    <text class="sans lbl" x="941" y="149">and LLM apps built</text>
+    <text class="sans num" x="939" y="92">100+</text>
+    <text class="sans lbl" x="941" y="126">dashboards delivered</text>
+    <text class="sans lbl" x="941" y="149">with Power BI and SQL</text>
   </g>
 </svg>

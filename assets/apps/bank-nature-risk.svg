@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180" width="160" height="180" role="img" aria-labelledby="t">
+  <title id="t">Nature-risk and ESG credit dashboard for a lending portfolio: live app</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="160" height="180" rx="26"/></clipPath>
+  </defs>
+  <style>
+    .bob { animation: bob 2.8s ease-in-out infinite alternate; animation-delay: -2.05s; }
+    @keyframes bob { from { transform: translateY(2px); } to { transform: translateY(-3px); } }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 1.8s ease-out infinite; animation-delay: -2.05s; }
+    @keyframes ring { from { opacity: .9; transform: scale(1); } to { opacity: 0; transform: scale(2.2); } }
+    @media (prefers-reduced-motion: reduce) { .bob, .ring { animation: none; } .ring { opacity: 0; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="160" height="180" fill="url(#bg)"/>
+    <g class="bob">
+      <rect x="32" y="16" width="96" height="96" rx="26" fill="url(#ic)" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M46 30 h68 a14 14 0 0 1 0 0 q-34 22 -68 10 z" fill="#FFFFFF" fill-opacity=".18"/>
+      <g transform="translate(80 64)"><path d="M-26 -8 L0 -24 L26 -8 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-18 -6 V16 M-6 -6 V16 M6 -6 V16 M18 -6 V16" stroke="#FFFFFF" stroke-width="6"/><path d="M-18 -6 V16 M-6 -6 V16 M6 -6 V16 M18 -6 V16" stroke="#0B1B35" stroke-width="1.5"/><rect x="-28" y="16" width="56" height="8" rx="2" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
+    </g>
+    <circle class="ring" cx="128" cy="20" r="8" fill="none" stroke="#34D399" stroke-width="2.5"/>
+    <circle cx="128" cy="20" r="7" fill="#34D399" stroke="#0B1B35" stroke-width="2.5"/>
+    <text x="80" y="140" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Bank</text><text x="80" y="158" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Nature Risk</text>
+  </g>
+</svg>

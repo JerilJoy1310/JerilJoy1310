@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title desc">
   <title id="title">From circuits to AI agents</title>
-  <desc id="desc">A cartoon road with six stops: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 5,000+ learners trained; Assistant Manager in under 8 months; and Senior Manager, AI/ML and Program Lead. A small robot drives along the road to a flag marked Now.</desc>
+  <desc id="desc">A cartoon road with six stops: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 30,000+ students taught; Assistant Manager in under 8 months; and Senior Manager, AI/ML and Program Lead. A small robot drives along the road to a flag marked Now.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -82,7 +82,7 @@
       <circle cx="552" cy="56" r="6" fill="#2DD4BF" stroke="#0B1B35" stroke-width="2.5"/>
       <circle cx="540" cy="78" r="6" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5"/>
     </g>
-    <!-- 4. CareerTiQ, 5,000+ learners: a graduation cap -->
+    <!-- 4. CareerTiQ, 30,000+ students: a graduation cap -->
     <g class="bob b4">
       <circle class="ink" cx="720" cy="66" r="28" fill="#EAF1FB"/>
       <path d="M706 68 v8 q14 9 28 0 v-8" fill="#0B1B35"/>
@@ -111,7 +111,7 @@
       <text class="title" x="180" y="122">B.Tech (Hons)</text><text class="sub" x="180" y="141">Electronics &amp; Comm.</text>
       <text class="title" x="360" y="122">IoT &amp; biosensors</text><text class="sub" x="360" y="141">smart meter, glucose</text>
       <text class="title" x="540" y="122">Minor in ML</text><text class="sub" x="540" y="141">NLP &amp; first models</text>
-      <text class="title" x="720" y="122">CareerTiQ</text><text class="sub" x="720" y="141">5,000+ learners trained</text>
+      <text class="title" x="720" y="122">CareerTiQ</text><text class="sub" x="720" y="141">30,000+ students taught</text>
       <text class="title" x="900" y="122">Assistant Manager</text><text class="sub" x="900" y="141">in under 8 months</text>
       <text class="title" x="1080" y="122">Senior Manager</text><text class="sub" x="1080" y="141">AI/ML &amp; Program Lead</text>
     </g>
