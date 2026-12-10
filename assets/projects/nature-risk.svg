@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">Nature-Risk and ESG Credit Intelligence</title>
+  <desc id="d">A radar sweeps a map of forest, river and a protected area dotted with lending assets marked green, amber and red. Beside it, a bank and a risk gauge whose needle swings up, raising a red flag when an asset crosses the escalation threshold.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#34D399" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4" stop-opacity="0"/>
+      <stop offset="1" stop-color="#5EEAD4" stop-opacity=".45"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="3" height="8" fill="#34D399" fill-opacity=".45"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <clipPath id="map"><rect x="40" y="26" width="290" height="168" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .radar { transform-origin: 185px 110px; animation: radar 4s linear infinite; }
+    @keyframes radar { to { transform: rotate(360deg); } }
+    .needle { transform-origin: 530px 150px; animation: needle 4s ease-in-out infinite; }
+    @keyframes needle { 0%, 15% { transform: rotate(-70deg); } 45% { transform: rotate(-10deg); } 60%, 80% { transform: rotate(62deg); } 100% { transform: rotate(-70deg); } }
+    .flag { transform-box: fill-box; transform-origin: 0% 100%; animation: flag 4s ease-out infinite; }
+    @keyframes flag { 0%, 58% { transform: scaleY(0); } 64%, 86% { transform: scaleY(1); } 94%, 100% { transform: scaleY(0); } }
+    .ping { transform-box: fill-box; transform-origin: center; animation: ping 2s ease-out infinite; }
+    .g2 { animation-delay: -.7s; } .g3 { animation-delay: -1.4s; }
+    @keyframes ping { from { opacity: .9; transform: scale(.6); } to { opacity: 0; transform: scale(2.2); } }
+    .river { animation: river 2.5s linear infinite; }
+    @keyframes river { to { stroke-dashoffset: -24; } }
+    .sway { transform-box: fill-box; transform-origin: 50% 100%; animation: sway 3s ease-in-out infinite alternate; }
+    @keyframes sway { from { transform: rotate(-6deg); } to { transform: rotate(6deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      .radar, .needle, .flag, .ping, .river, .sway { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#bg)"/>
+    <rect width="600" height="220" fill="url(#dots)"/>
+    <circle cx="300" cy="110" r="200" fill="url(#glow)"/>
+
+    <!-- map -->
+    <g clip-path="url(#map)">
+      <rect x="40" y="26" width="290" height="168" fill="#E9F5E1"/>
+      <path d="M40 60 q40 -10 70 10 q30 22 10 46 q-20 22 -60 12 q-16 -4 -20 -8 z" fill="#4ADE80" fill-opacity=".55"/>
+      <path d="M220 30 q50 -4 90 14 q20 30 -6 48 q-40 14 -70 -4 q-28 -26 -14 -58 z" fill="#4ADE80" fill-opacity=".55"/>
+      <path d="M150 140 q40 -20 80 4 q24 20 4 40 q-34 18 -70 6 q-26 -16 -14 -50 z" fill="url(#hatch)" stroke="#16A34A" stroke-width="2" stroke-dasharray="5 4"/>
+      <path d="M40 160 C100 150 120 110 170 104 S250 70 330 82" fill="none" stroke="#60A5FA" stroke-width="10" stroke-linecap="round"/>
+      <path class="river" d="M40 160 C100 150 120 110 170 104 S250 70 330 82" fill="none" stroke="#DBEAFE" stroke-width="2.5" stroke-dasharray="8 4" stroke-linecap="round"/>
+      <path class="radar" d="M185 110 L345 110 A160 160 0 0 0 333 50 Z" fill="url(#sweep)"/>
+      <g stroke="#0B1B35" stroke-width="2.5">
+        <circle class="ping" cx="96" cy="88" r="7" fill="none" stroke="#22C55E"/>
+        <rect x="90" y="82" width="12" height="12" rx="3" fill="#22C55E"/>
+        <circle class="ping g2" cx="262" cy="62" r="7" fill="none" stroke="#F59E0B"/>
+        <rect x="256" y="56" width="12" height="12" rx="3" fill="#F59E0B"/>
+        <circle class="ping g3" cx="196" cy="160" r="7" fill="none" stroke="#EF4444"/>
+        <rect x="190" y="154" width="12" height="12" rx="3" fill="#EF4444"/>
+        <rect x="290" y="140" width="12" height="12" rx="3" fill="#22C55E"/>
+        <rect x="130" y="64" width="12" height="12" rx="3" fill="#F59E0B"/>
+      </g>
+      <g class="flag"><path d="M202 154 V122" stroke="#0B1B35" stroke-width="3"/><path d="M203 122 l20 6 l-20 6 z" fill="#EF4444" stroke="#0B1B35" stroke-width="2" stroke-linejoin="round"/></g>
+      <g class="sway"><path d="M68 186 l10 -26 l10 26 z" fill="#16A34A" stroke="#0B1B35" stroke-width="2" stroke-linejoin="round"/></g>
+      <g class="sway"><path d="M290 190 l9 -24 l9 24 z" fill="#16A34A" stroke="#0B1B35" stroke-width="2" stroke-linejoin="round"/></g>
+    </g>
+    <rect x="40" y="26" width="290" height="168" rx="14" fill="none" stroke="#0B1B35" stroke-width="4"/>
+
+    <!-- bank -->
+    <path d="M360 84 L418 56 L476 84 Z" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="366" y="84" width="104" height="10" fill="#CBD5E1" stroke="#0B1B35" stroke-width="3"/>
+    <g fill="#F8FAFC" stroke="#0B1B35" stroke-width="3">
+      <rect x="374" y="96" width="14" height="56"/><rect x="398" y="96" width="14" height="56"/><rect x="424" y="96" width="14" height="56"/><rect x="448" y="96" width="14" height="56"/>
+    </g>
+    <rect x="360" y="152" width="116" height="14" fill="#CBD5E1" stroke="#0B1B35" stroke-width="3"/>
+    <path d="M410 74 q8 -10 16 0 q-8 6 -16 0 z" fill="#34D399" stroke="#0B1B35" stroke-width="2"/>
+
+    <!-- risk gauge -->
+    <path d="M482 150 A48 48 0 0 1 498 114" fill="none" stroke="#22C55E" stroke-width="12"/>
+    <path d="M498 114 A48 48 0 0 1 562 114" fill="none" stroke="#F59E0B" stroke-width="12"/>
+    <path d="M562 114 A48 48 0 0 1 578 150" fill="none" stroke="#EF4444" stroke-width="12"/>
+    <path d="M482 150 A48 48 0 0 1 578 150" fill="none" stroke="#0B1B35" stroke-width="2"/>
+    <g class="needle"><path d="M530 150 L530 110" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round"/></g>
+    <circle cx="530" cy="150" r="7" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+    <text x="530" y="180" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="2" fill="#99F6E4">RISK</text>
+  </g>
+</svg>

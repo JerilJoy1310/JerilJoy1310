@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">100 Days of RTL</title>
+  <desc id="d">A chip labelled RTL drives an oscilloscope showing a scrolling clock and data waveform, a line of Verilog, and a day counter that ticks up to 100 as a progress bar fills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FFC56E" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#FFC56E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0 H0 V20" fill="none" stroke="#2DD4BF" stroke-opacity=".15" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <clipPath id="scope"><rect x="224" y="30" width="336" height="118" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .wave { animation: wave 2s linear infinite; }
+    @keyframes wave { to { transform: translateX(-80px); } }
+    .sig { stroke-dasharray: 5 9; animation: sig .8s linear infinite; }
+    @keyframes sig { to { stroke-dashoffset: -14; } }
+    .bar { transform-box: fill-box; transform-origin: 0% 50%; animation: bar 8s linear infinite; }
+    @keyframes bar { from { transform: scaleX(.01); } to { transform: scaleX(1); } }
+    .d1 { animation: d1 8s steps(1, end) infinite; } .d2 { animation: d2 8s steps(1, end) infinite; }
+    .d3 { animation: d3 8s steps(1, end) infinite; } .d4 { animation: d4 8s steps(1, end) infinite; }
+    @keyframes d1 { 0% { opacity: 1; } 25%, 100% { opacity: 0; } }
+    @keyframes d2 { 0% { opacity: 0; } 25% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes d3 { 0%, 25% { opacity: 0; } 50% { opacity: 1; } 75%, 100% { opacity: 0; } }
+    @keyframes d4 { 0%, 50% { opacity: 0; } 75%, 100% { opacity: 1; } }
+    .led { animation: led 1s steps(1, end) infinite; }
+    @keyframes led { 50% { opacity: .2; } }
+    @media (prefers-reduced-motion: reduce) {
+      .wave, .sig, .bar, .d1, .d2, .d3, .d4, .led { animation: none; }
+      .d1, .d2, .d3 { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#bg)"/>
+    <rect width="600" height="220" fill="url(#dots)"/>
+    <circle cx="200" cy="110" r="190" fill="url(#glow)"/>
+
+    <!-- chip -->
+    <g stroke="#0B1B35" stroke-width="2.5" fill="#CBD5E1">
+      <rect x="54" y="54" width="10" height="8" rx="2"/><rect x="54" y="74" width="10" height="8" rx="2"/><rect x="54" y="94" width="10" height="8" rx="2"/><rect x="54" y="114" width="10" height="8" rx="2"/><rect x="54" y="134" width="10" height="8" rx="2"/><rect x="54" y="154" width="10" height="8" rx="2"/>
+      <rect x="170" y="54" width="10" height="8" rx="2"/><rect x="170" y="74" width="10" height="8" rx="2"/><rect x="170" y="94" width="10" height="8" rx="2"/><rect x="170" y="114" width="10" height="8" rx="2"/><rect x="170" y="134" width="10" height="8" rx="2"/><rect x="170" y="154" width="10" height="8" rx="2"/>
+    </g>
+    <rect x="62" y="44" width="110" height="128" rx="12" fill="#1E293B" stroke="#0B1B35" stroke-width="4"/>
+    <rect x="84" y="70" width="66" height="66" rx="8" fill="#FFC56E" stroke="#0B1B35" stroke-width="3"/>
+    <text class="mono" x="117" y="110" text-anchor="middle" font-size="18" font-weight="900" fill="#0B1B35">RTL</text>
+    <circle cx="76" cy="58" r="4" fill="#94A3B8"/>
+    <circle class="led" cx="150" cy="156" r="5" fill="#34D399"/>
+    <path class="sig" d="M180 78 H224 M180 118 H224" stroke="#FFC56E" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- oscilloscope -->
+    <rect x="218" y="24" width="348" height="130" rx="14" fill="#0B1B35" stroke="#CBD9EE" stroke-width="3"/>
+    <g clip-path="url(#scope)">
+      <rect x="224" y="30" width="336" height="118" fill="#062A26"/>
+      <rect x="224" y="30" width="336" height="118" fill="url(#grid)"/>
+      <g class="wave" fill="none" stroke-linejoin="round">
+        <path d="M224 88 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30 h20 v-30 h20 v30" stroke="#5EEAD4" stroke-width="3"/>
+        <path d="M224 136 h40 l6 -24 h74 l6 24 h34 l6 -24 h34 l6 24 h74 l6 -24 h34 l6 24 h40 l6 -24 h74 l6 24 h60" stroke="#FFC56E" stroke-width="3"/>
+      </g>
+    </g>
+    <text class="mono" x="232" y="46" font-size="11" font-weight="700" fill="#5EEAD4">clk</text>
+    <text class="mono" x="232" y="108" font-size="11" font-weight="700" fill="#FFC56E">data</text>
+
+    <!-- verilog and day counter -->
+    <text class="mono" x="218" y="182" font-size="15" font-weight="700" fill="#CFE0F5">always @(posedge clk)</text>
+    <g class="mono" font-size="15" font-weight="900" fill="#FFC56E" text-anchor="end">
+      <text class="d1" x="566" y="182">DAY 001</text>
+      <text class="d2" x="566" y="182">DAY 033</text>
+      <text class="d3" x="566" y="182">DAY 067</text>
+      <text class="d4" x="566" y="182">DAY 100</text>
+    </g>
+    <rect x="218" y="192" width="348" height="8" rx="4" fill="#1E3354"/>
+    <rect class="bar" x="218" y="192" width="348" height="8" rx="4" fill="#FFC56E"/>
+  </g>
+</svg>

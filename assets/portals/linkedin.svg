@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
+  <title id="t">LinkedIn: let's connect</title>
+  <desc id="d">A phone showing my LinkedIn profile card, with the robot as the avatar, my name, and a Connect button that pulses while a plus one floats up.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A66C2"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="400" height="300" rx="22"/></clipPath>
+    <clipPath id="screen"><rect x="144" y="30" width="112" height="206" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 1.8s ease-out infinite; }
+    @keyframes ring { from { opacity: .8; transform: scale(1); } to { opacity: 0; transform: scale(1.4); } }
+    .plus { animation: plus 1.8s ease-out infinite; }
+    @keyframes plus { 0% { opacity: 0; transform: translateY(0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translateY(-34px); } }
+    .eye { transform-box: fill-box; transform-origin: center; animation: eye 3.4s infinite; }
+    @keyframes eye { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+    .float { animation: float 3s ease-in-out infinite alternate; }
+    @keyframes float { to { transform: translateY(-5px); } }
+    @media (prefers-reduced-motion: reduce) { .ring, .plus, .eye, .float { animation: none; } .plus { opacity: 0; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="400" height="300" fill="url(#bg)"/>
+    <circle cx="200" cy="124" r="170" fill="url(#glow)"/>
+    <g class="float">
+      <rect x="136" y="16" width="128" height="234" rx="22" fill="#0B1B35" stroke="#CBD9EE" stroke-width="3"/>
+      <g clip-path="url(#screen)">
+        <rect x="144" y="30" width="112" height="206" fill="#F8FAFC"/>
+        <rect x="144" y="30" width="112" height="46" fill="url(#cover)"/>
+        <circle cx="200" cy="78" r="23" fill="#EAF1FB" stroke="#FFFFFF" stroke-width="4"/>
+        <rect x="187" y="66" width="26" height="20" rx="7" fill="#0B1B35"/>
+        <ellipse class="eye" cx="194" cy="75" rx="2.6" ry="3.4" fill="#5EEAD4"/><ellipse class="eye" cx="206" cy="75" rx="2.6" ry="3.4" fill="#5EEAD4"/>
+        <path d="M195 81 q5 4 10 0" fill="none" stroke="#5EEAD4" stroke-width="1.8" stroke-linecap="round"/>
+        <line x1="200" y1="55" x2="200" y2="61" stroke="#94A3B8" stroke-width="2"/>
+        <circle cx="200" cy="54" r="3" fill="#FF8A2A"/>
+        <text class="sans" x="200" y="118" text-anchor="middle" font-size="10.5" font-weight="800" fill="#0B1B35">Jeril Joy Joseph</text>
+        <rect x="160" y="126" width="80" height="5" rx="2.5" fill="#94A3B8"/>
+        <rect x="170" y="135" width="60" height="5" rx="2.5" fill="#CBD5E1"/>
+        <rect class="ring" x="160" y="150" width="80" height="22" rx="11" fill="none" stroke="#0A66C2" stroke-width="2"/>
+        <rect x="160" y="150" width="80" height="22" rx="11" fill="#0A66C2"/>
+        <text class="sans" x="200" y="165" text-anchor="middle" font-size="11" font-weight="800" fill="#FFFFFF">Connect</text>
+        <rect x="154" y="186" width="92" height="38" rx="8" fill="#E2E8F0"/>
+        <rect x="162" y="194" width="50" height="5" rx="2.5" fill="#94A3B8"/><rect x="162" y="204" width="70" height="5" rx="2.5" fill="#CBD5E1"/><rect x="162" y="214" width="40" height="5" rx="2.5" fill="#CBD5E1"/>
+      </g>
+      <rect x="182" y="22" width="36" height="6" rx="3" fill="#1E293B"/>
+      <text class="sans plus" x="252" y="152" font-size="18" font-weight="900" fill="#34D399">+1</text>
+    </g>
+    <text class="sans" x="200" y="272" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">LinkedIn</text>
+    <text class="sans" x="200" y="292" text-anchor="middle" font-size="14" fill="#AFC1D8">Let's connect</text>
+  </g>
+</svg>

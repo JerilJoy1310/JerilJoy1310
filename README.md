@@ -4,7 +4,8 @@
 
 <br>
 
-<a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-jeriljoyjoseph.com-FF7A1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: jeriljoyjoseph.com"></a>
+<a href="https://www.jeriljoyjoseph.com/"><img src="https://img.shields.io/badge/Website-jeriljoyjoseph.com-FF7A1A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: jeriljoyjoseph.com"></a>
+<a href="https://portfolio-taupe-omega-mtkin7e04v.vercel.app/"><img src="https://img.shields.io/badge/3D%20Portfolio-Drive%20around-2DD4BF?style=for-the-badge&logo=vercel&logoColor=white" alt="3D Portfolio: drive around my work"></a>
 <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-Jeril%20Joy%20Joseph-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn: Jeril Joy Joseph"></a>
 <a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: jeriljoyjoseph2000@gmail.com"></a>
 
@@ -16,16 +17,37 @@
 
 <img align="right" width="300" src="assets/hello.svg" alt="A cartoon robot waves hello while typing code on a laptop next to a cup of coffee.">
 
-I'm an electronics engineer who builds AI that does real work. As **Senior Manager – AI/ML & Program Lead at Quest | CareerTiQ**, I run technology and operations for programs delivered with **Google Cloud** and **Microsoft**, and I build the tools those programs run on: placement automation, admissions sites and LLM apps.
+I'm an electronics engineer who builds AI that does real work. As **Senior Manager – AI/ML & Program Lead at Quest | CareerTiQ**, I run technology and operations for programs delivered with **Google Cloud** and **Microsoft**, and I build the tools those programs run on: placement automation, admissions sites and LLM apps. On the side, I'm a project engineer for the Science Excursion program of India's Department of Science & Technology, and I'm building something new in stealth mode.
 
-- 🎓 B.Tech (Honours) in Electronics & Communication, minor in Machine Learning
+- 🎓 B.Tech (Honours) in Electronics & Communication, Minor in Machine Learning, Amal Jyothi College of Engineering
 - 🧠 Agentic AI, LLM apps, data pipelines, and the DevOps to ship them
 - 📦 65 repositories and counting, 40+ of them product repositories
 - 👨‍🏫 Trained 5,000+ students across India in AI, ML and AR/VR
 - 🏛️ Recognised by IIST, SCTIMST and the Microsoft Azure Build Challenge
-- 📍 Kerala, India
+- 🗣️ Malayalam, English and Hindi, plus a little Arabic
+- 📍 Kottayam, Kerala, India
 
 <img src="assets/impact.svg" width="100%" alt="5,000+ students trained in AI, ML and AR/VR. 2× Best Employee of the Month at CareerTiQ. Assistant Manager in under 8 months, now Senior Manager. 10+ dashboards, IoT devices and LLM apps built.">
+
+## 🏢 Career tower
+
+<img src="assets/career.svg" width="100%" alt="My career as floors of a tower, with a robot riding a glass elevator to each floor. Floor 1: Freelance since January 2020, software, VLSI (ASIC and FPGA) and project engineering. Floor 2: Amazon, Software Engineer Intern on an inventory management app, August 2021 to January 2022. Floor 3: Department of Science and Technology, Government of India, Project Engineer for the Science Excursion program, since August 2023. Floor 4: CareerTiQ, Senior Manager – AI/ML and Program Lead, client Google Cloud, since February 2024. Roof: Stealth Mode, building something unique since March 2026.">
+
+<details>
+<summary><b>Internships and early roles</b></summary>
+<br>
+
+| When | Where | What I did |
+|---|---|---|
+| Dec 2022 – May 2023 | TECHMAGHI (remote) | Student intern: electric-vehicle research, charging infrastructure and testing |
+| Jul – Aug 2022 | KELTRON Advanced Studies, Ernakulam | Student intern: network administration, subnetting, DNS, firewalls |
+| May – Jun 2022 | Dept of ECE, AJCE | PCB design intern in Altium: schematics, routing and design rule checks |
+| Aug 2021 – Jan 2022 | Amazon (remote) | Software Engineer Intern: inventory management app with React, Node.js, AWS, Docker and Kubernetes |
+| Jul – Aug 2020 | Dept of ECE, AJCE | Student intern in advanced Python and the Proteus simulator |
+| Jun – Jul 2020 | The Climber, Bengaluru | Business analyst: market research, reports and dashboards |
+| Jun – Jul 2020 | MyCaptain | Campus ambassador: events, webinars and outreach |
+
+</details>
 
 ## 🚀 What I'm building now
 
@@ -36,6 +58,8 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 **🌐 [GenAI Nexus Fellowship – Cohort 2](https://genainexusfellowship.careertiq.com/)**: the admissions site for CareerTiQ's GCC-led GenAI fellowship, anchored by IIIT Hyderabad. Lead capture, GA4 event tracking, search and social previews, and smooth scrolling on phones.
 
 **🤝 [BridgeLyn](https://github.com/JerilJoy1310/BridgeLyn)**: an AI talent-discovery platform where students build proof of work and get discovered by industry experts, with a Gemini resume checker, a career chatbot grounded in Google Search, and multimodal media analysis.
+
+**🌍 [World Startup Atlas](https://www.worldstartupatlas.com/)**: a global map of startups, founders, investors, accelerators and GCCs, by country, city, industry and funding stage, in map, list and wall views.
 
 <img src="assets/repos.svg" width="100%" alt="Achievement unlocked: 65 repositories and counting, including 40+ product repositories, from circuits to AI agents. 21 public and 44 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.">
 
@@ -114,7 +138,102 @@ Identifies text in 22+ languages with SVM and Naive Bayes classifiers.
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://www.worldstartupatlas.com/"><img src="assets/projects/startup-atlas.svg" width="100%" alt="An app window switches between Map, List and Wall views of startups, with pins popping up across a world map."></a>
+
+### [🌍 World Startup Atlas](https://www.worldstartupatlas.com/)
+
+Discover the world's startup ecosystems: startups, founders, investors, accelerators and GCCs, in map, list and wall views.
+
+`AI` `Maps` `Web`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/projects/nature-risk.svg" width="100%" alt="A radar sweeps a map of forest, river and a protected area dotted with green, amber and red assets, beside a bank and a risk gauge that raises a red flag.">
+
+### 🌿 Nature-Risk & ESG Credit Intelligence
+
+For BIDV, the Bank for Investment and Development of Vietnam: maps lending exposure against biodiversity, protected-area, freshwater and habitat risk, and flags borrowers that cross escalation thresholds.
+
+`AI` `Geospatial` `ESG`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/projects/rtl.svg" width="100%" alt="A chip labelled RTL drives an oscilloscope with a scrolling clock and data waveform, while a day counter ticks up to 100.">
+
+### 🔌 100 Days of RTL
+
+100 Verilog modules and test benches in 100 days, each simulated and verified in ModelSim: a reusable digital-design library.
+
+`Verilog` `ModelSim` `VLSI`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/projects/irrigation.svg" width="100%" alt="Under the sun, a soil sensor wired to an Arduino board triggers a drip that waters a potted plant until the moisture meter turns blue.">
+
+### 🌱 Auto Irrigation System
+
+An Arduino Uno waters plants only in daylight, and only when the soil moisture sensor reads dry.
+
+`Arduino` `Sensors` `C++`
+
+</td>
+</tr>
 </table>
+
+## 🎤 Community & leadership
+
+<img src="assets/community.svg" width="100%" alt="Seven conference badges swinging on lanyards: HPAIR delegate and speaker 2026, GrowthX member 2026, McKinsey Forward learner 2026, Rewriting the Code mentor 2026, Google Developer Groups India 2026, President of the ECE Association at AJCE 2022 to 2023, and Chair of the TARANG 2.0 tech fest 2023 with 1,000+ participants.">
+
+Delegate and speaker at **HPAIR 2026** (Harvard Project for Asian and International Relations), member of **GrowthX**, learner in **McKinsey Forward**, mentor at **Rewriting the Code** and part of **Google Developer Groups India**. At college I was President of the ECE Association, chaired the **TARANG 2.0** tech fest for 1,000+ participants, and represented my batch on the Department Advisory Committee.
+
+## 🏆 Honors & certifications
+
+<img src="assets/cabinet.svg" width="100%" alt="A trophy cabinet. Honors: Rank 1 (batch top) in KTU semester 5 and semester 4 exams, Rank 3 in semester 3, 2nd prize in an Arduino contest, Best Employee of the Month twice, and the S3 Managers Honors Award. Below, 26 certifications as medals by issuer: Google, IBM, HackerRank and Forage 3 each; Anthropic, IIRS ISRO and MyCaptain 2 each; Databricks, Commonwealth Bank, Fortinet, Udemy, Coursera, Cisco, NPTEL and AJCE 1 each.">
+
+Batch top in KTU university exams (Rank 1 in semesters 4 and 5, Rank 3 in semester 3), 2nd prize at the ENYA PERIDENTZIA Arduino contest at Saintgits College of Engineering, Best Employee of the Month twice at CareerTiQ, and the S3 Managers Honors Award.
+
+<details>
+<summary><b>All 26 certifications</b></summary>
+<br>
+
+| Issuer | Certification | Issued |
+|---|---|---|
+| Google | Google Cloud Computing | Oct 2026 |
+| Google | Google Gen AI | Oct 2026 |
+| Google | Google Cloud Certificate Engineer | |
+| Anthropic | Claude Academy: Introduction to Claude Cowork | Aug 2026 |
+| Anthropic | AI Fluency Framework & Foundation | Jun 2026 |
+| IBM | AI for Educators | Jun 2026 |
+| IBM | Generative AI | Jun 2026 |
+| Commonwealth Bank | You x CommBank Job Simulation | May 2026 |
+| Databricks | Generative AI | Jul 2025 (valid to Jul 2027) |
+| Forage | AWS APAC – Solutions Architecture Job Simulation | Feb 2025 |
+| HackerRank | JavaScript Specialist | Jun 2024 |
+| HackerRank | Certified Software Engineer | May 2024 |
+| HackerRank | SQL | May 2024 |
+| Fortinet | Fortinet Certified Associate, Cybersecurity | May 2024 (expired May 2026) |
+| IBM | Robotic Process Automation – Basic | Oct 2023 |
+| IIRS, ISRO | Geoprocessing using Python | Jul 2023 |
+| IIRS, ISRO | Applications of Machine Learning in Urban Studies | Jun 2023 |
+| Udemy | Salesforce Certified Administrator (SCA) | Apr 2023 |
+| Coursera | Foundations of Project Management | Mar 2023 |
+| Forage | Accenture Nordics Developer | Dec 2022 |
+| Forage | Accenture Consultant Virtual Experience Program | Dec 2022 |
+| Cisco | Introduction to Cybersecurity | Nov 2022 |
+| AJCE | LaTeX | Sep 2022 |
+| IIT Kharagpur, NPTEL | Plastic Waste Management | Aug 2022 |
+| MyCaptain | Android App Development | Aug 2020 |
+| MyCaptain | Ethical Hacking | Jul 2020 |
+
+</details>
 
 ## 🧪 Tech stack
 
@@ -206,10 +325,14 @@ Identifies text in 22+ languages with SVM and Naive Bayes classifiers.
 
 <img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 5,000+ learners trained; Assistant Manager in under 8 months; Senior Manager, AI/ML and Program Lead.">
 
+🎓 **B.Tech (Honours) in Electronics & Communication Engineering, Minor in Machine Learning**, Amal Jyothi College of Engineering, 2019–2023. Before that, Plus Two (PCMB) at Placid Vidya Vihar.
+
 Where it started, in electronics:
 
+- **Arduino robots**: line-following robots at a 2017 workshop, my first build.
+- **LED chaser PCB**: a 555-timer circuit laid out in Altium Designer.
 - **[Smart meter](https://github.com/JerilJoy1310/MultiparameterVoltageSensingDevice)**: IoT multiparameter voltage monitoring on an ESP8266.
-- **Glucose, creatinine and urea biosensor**: an Arduino device that reads all three in under 60 seconds (my B.Tech main project).
+- **Glucose, creatinine and urea biosensor (G.Cr Meter)**: an Arduino device that reads all three in under 60 seconds, supported by SCTIMST and IIST Trivandrum (my B.Tech main project).
 - **[velvetvueevents.com](https://github.com/JerilJoy1310/velvetvueevents.com)**: the front end for an event-ticketing site.
 
 ## 📈 Contributions
@@ -228,9 +351,18 @@ Working on agentic AI, automation or ed-tech? I'd love to hear about it.
 
 <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="assets/arcade.svg" width="100%" alt="8-bit arcade screen: 1UP 65 repos, hi-score 5000+ learners. Player 2 wanted! Press start to build something: agentic AI, automation and ed-tech. Click to connect on LinkedIn."></a>
 
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://portfolio-taupe-omega-mtkin7e04v.vercel.app/"><img src="assets/portals/portfolio-3d.svg" width="100%" alt="3D Portfolio: a laptop showing my island portfolio, where a car drives around my work. Click to open it."></a></td>
+<td width="33%" align="center"><a href="https://www.jeriljoyjoseph.com/"><img src="assets/portals/website.svg" width="100%" alt="jeriljoyjoseph.com: a monitor showing my website. Click to open it."></a></td>
+<td width="33%" align="center"><a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="assets/portals/linkedin.svg" width="100%" alt="LinkedIn: a phone showing my profile with a Connect button. Click to connect."></a></td>
+</tr>
+</table>
+
 <div align="center">
 
-<a href="https://jeriljoyjoseph.com"><img src="https://img.shields.io/badge/Portfolio-FF7A1A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.jeriljoyjoseph.com/"><img src="https://img.shields.io/badge/Website-FF7A1A?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://portfolio-taupe-omega-mtkin7e04v.vercel.app/"><img src="https://img.shields.io/badge/3D%20Portfolio-2DD4BF?style=flat-square&logo=vercel&logoColor=white" alt="3D Portfolio"></a>
 <a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:jeriljoyjoseph2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <img src="https://komarev.com/ghpvc/?username=JerilJoy1310&label=Profile%20views&color=FF7A1A&style=flat-square" alt="Profile views">

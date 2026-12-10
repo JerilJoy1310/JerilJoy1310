@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">Auto Irrigation System</title>
+  <desc id="d">Under the daytime sun, a soil moisture sensor wired to an Arduino board reads dry soil, and a drip nozzle fed from a water tank waters a potted plant until the moisture meter turns from red to blue.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B4F8A"/>
+      <stop offset="1" stop-color="#3B82C4"/>
+    </linearGradient>
+    <radialGradient id="sunglow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FDE68A" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <clipPath id="tank"><rect x="52" y="74" width="66" height="96" rx="10"/></clipPath>
+  </defs>
+  <style>
+    .rays { transform-origin: 520px 48px; animation: rays 12s linear infinite; }
+    @keyframes rays { to { transform: rotate(360deg); } }
+    .drop { animation: drop 1.2s ease-in infinite; }
+    .dr2 { animation-delay: -.4s; } .dr3 { animation-delay: -.8s; }
+    @keyframes drop { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(58px); opacity: 0; } }
+    .grow { transform-box: fill-box; transform-origin: 50% 100%; animation: grow 3s ease-in-out infinite alternate; }
+    @keyframes grow { from { transform: scale(.94) rotate(-2deg); } to { transform: scale(1.04) rotate(2deg); } }
+    .meter { transform-box: fill-box; transform-origin: 0% 50%; animation: meter 6s ease-in-out infinite; }
+    @keyframes meter { 0% { transform: scaleX(.15); fill: #EF4444; } 60%, 85% { transform: scaleX(1); fill: #3B82F6; } 100% { transform: scaleX(.15); fill: #EF4444; } }
+    .water { animation: water 6s ease-in-out infinite; }
+    @keyframes water { 0% { transform: translateY(0); } 85% { transform: translateY(14px); } 100% { transform: translateY(0); } }
+    .led { animation: led .9s steps(1, end) infinite; }
+    .l2 { animation-delay: -.45s; }
+    @keyframes led { 50% { opacity: .2; } }
+    .cloud { animation: cloud 14s ease-in-out infinite alternate; }
+    @keyframes cloud { to { transform: translateX(80px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .rays, .drop, .grow, .meter, .water, .led, .cloud { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#sky)"/>
+    <circle cx="520" cy="48" r="70" fill="url(#sunglow)"/>
+    <g class="rays" stroke="#FDE68A" stroke-width="4" stroke-linecap="round">
+      <path d="M520 8 v10 M520 78 v10 M480 48 h10 M550 48 h10 M492 20 l7 7 M541 69 l7 7 M492 76 l7 -7 M541 27 l7 -7"/>
+    </g>
+    <circle cx="520" cy="48" r="20" fill="#FDE68A" stroke="#0B1B35" stroke-width="3"/>
+    <g class="cloud" fill="#FFFFFF" fill-opacity=".85">
+      <ellipse cx="200" cy="34" rx="34" ry="12"/><ellipse cx="222" cy="26" rx="22" ry="12"/>
+    </g>
+    <rect y="196" width="600" height="24" fill="#5B8A3A"/>
+    <rect y="192" width="600" height="6" fill="#7BB34A"/>
+
+    <!-- water tank and pipe -->
+    <rect x="52" y="74" width="66" height="96" rx="10" fill="#E2E8F0"/>
+    <g clip-path="url(#tank)"><rect class="water" x="52" y="96" width="66" height="80" fill="#60A5FA"/></g>
+    <rect x="52" y="74" width="66" height="96" rx="10" fill="none" stroke="#0B1B35" stroke-width="3.5"/>
+    <rect x="62" y="170" width="8" height="24" fill="#94A3B8" stroke="#0B1B35" stroke-width="2.5"/>
+    <rect x="100" y="170" width="8" height="24" fill="#94A3B8" stroke="#0B1B35" stroke-width="2.5"/>
+    <path d="M86 74 V54 H262 V74" fill="none" stroke="#0B1B35" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M86 74 V54 H262 V74" fill="none" stroke="#94A3B8" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M254 74 h16 l-4 10 h-8 z" fill="#475569" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+    <g fill="#60A5FA" stroke="#0B1B35" stroke-width="1.5">
+      <path class="drop" d="M262 88 q4 6 0 9 q-4 -3 0 -9 z"/>
+      <path class="drop dr2" d="M262 88 q4 6 0 9 q-4 -3 0 -9 z"/>
+      <path class="drop dr3" d="M262 88 q4 6 0 9 q-4 -3 0 -9 z"/>
+    </g>
+
+    <!-- plant -->
+    <g class="grow">
+      <path d="M262 150 C262 130 260 116 262 96" fill="none" stroke="#16A34A" stroke-width="5" stroke-linecap="round"/>
+      <path d="M262 132 q-30 -4 -36 -26 q24 0 36 26 z" fill="#22C55E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M262 118 q28 -6 34 -28 q-24 2 -34 28 z" fill="#4ADE80" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M262 104 q-18 -10 -14 -28 q16 8 14 28 z" fill="#22C55E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+    <path d="M226 150 h72 l-8 44 h-56 z" fill="#C2410C" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="220" y="144" width="84" height="12" rx="4" fill="#EA580C" stroke="#0B1B35" stroke-width="3"/>
+    <ellipse cx="262" cy="146" rx="36" ry="4" fill="#5B3A1F"/>
+
+    <!-- moisture sensor and wire -->
+    <path d="M286 146 v22 M294 146 v22" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+    <rect x="282" y="122" width="16" height="24" rx="3" fill="#1D4ED8" stroke="#0B1B35" stroke-width="2.5"/>
+    <path d="M290 122 C300 92 360 90 400 128" fill="none" stroke="#F472B6" stroke-width="3" stroke-linecap="round"/>
+    <path d="M294 122 C306 100 360 104 400 136" fill="none" stroke="#FFC56E" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- arduino-style board -->
+    <rect x="396" y="112" width="160" height="80" rx="8" fill="#0E7490" stroke="#0B1B35" stroke-width="3.5"/>
+    <rect x="408" y="120" width="104" height="10" rx="2" fill="#0B1B35"/>
+    <rect x="452" y="146" width="50" height="22" rx="3" fill="#1E293B" stroke="#0B1B35" stroke-width="2"/>
+    <rect x="404" y="150" width="30" height="26" rx="3" fill="#CBD5E1" stroke="#0B1B35" stroke-width="2"/>
+    <circle class="led" cx="522" cy="148" r="5" fill="#34D399"/>
+    <circle class="led l2" cx="538" cy="148" r="5" fill="#FDE68A"/>
+    <text x="514" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="800" fill="#CFFAFE">UNO</text>
+
+    <!-- moisture meter -->
+    <rect x="330" y="30" width="120" height="44" rx="10" fill="#0B1B35" stroke="#CBD9EE" stroke-width="2.5"/>
+    <text x="342" y="47" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="800" letter-spacing="1.5" fill="#99F6E4">SOIL</text>
+    <rect x="342" y="54" width="96" height="10" rx="5" fill="#1E3354"/>
+    <rect class="meter" x="342" y="54" width="96" height="10" rx="5" fill="#EF4444"/>
+  </g>
+</svg>

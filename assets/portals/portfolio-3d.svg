@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
+  <title id="t">3D Portfolio: drive around my work</title>
+  <desc id="d">A laptop showing my 3D island portfolio at night: a little car drives laps around an island with a palm tree, a house and a lighthouse.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#081227"/>
+      <stop offset="1" stop-color="#173A68"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FDE68A" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FDE68A" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="400" height="300" rx="22"/></clipPath>
+    <clipPath id="screen"><rect x="74" y="44" width="252" height="150" rx="6"/></clipPath>
+    <path id="track" d="M154 152 a46 9 0 1 0 92 0 a46 9 0 1 0 -92 0"/>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .sweep { transform-origin: 266px 126px; animation: sweep 3.5s ease-in-out infinite alternate; }
+    @keyframes sweep { from { transform: rotate(-18deg); } to { transform: rotate(14deg); } }
+    .sway { transform-origin: 182px 150px; animation: sway 3s ease-in-out infinite alternate; }
+    @keyframes sway { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+    .tw { animation: tw 2.2s ease-in-out infinite; }
+    .t2 { animation-delay: -1.1s; }
+    @keyframes tw { 50% { opacity: .2; } }
+    .float { animation: float 3s ease-in-out infinite alternate; }
+    @keyframes float { to { transform: translateY(-5px); } }
+    @media (prefers-reduced-motion: reduce) { .sweep, .sway, .tw, .float { animation: none; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="400" height="300" fill="url(#bg)"/>
+    <circle cx="200" cy="130" r="170" fill="url(#glow)"/>
+    <g class="float">
+      <rect x="64" y="34" width="272" height="170" rx="12" fill="#0B1B35" stroke="#CBD9EE" stroke-width="3"/>
+      <g clip-path="url(#screen)">
+        <rect x="74" y="44" width="252" height="150" fill="url(#sky)"/>
+        <circle cx="296" cy="64" r="9" fill="#FDE68A"/>
+        <circle class="tw" cx="110" cy="62" r="1.6" fill="#FFFFFF"/><circle class="tw t2" cx="160" cy="54" r="1.4" fill="#FFFFFF"/><circle class="tw" cx="240" cy="70" r="1.4" fill="#FFFFFF"/>
+        <path class="sweep" d="M266 126 L340 108 L340 144 Z" fill="url(#beam)"/>
+        <rect x="74" y="140" width="252" height="54" fill="#145290"/>
+        <path d="M90 176 q5 -3 10 0 t10 0 M290 182 q5 -3 10 0 t10 0 M110 188 q5 -3 10 0 t10 0" fill="none" stroke="#7CC0F5" stroke-opacity=".6" stroke-width="1.5"/>
+        <ellipse cx="200" cy="160" rx="76" ry="18" fill="#F4D58D" stroke="#0B1B35" stroke-width="2.5"/>
+        <ellipse cx="200" cy="153" rx="62" ry="12" fill="#34D399" stroke="#0B1B35" stroke-width="2.5"/>
+        <use href="#track" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.2" stroke-dasharray="3 4"/>
+        <g>
+          <rect x="-6" y="-3.5" width="12" height="7" rx="2.5" fill="#FF8A2A" stroke="#0B1B35" stroke-width="1.5"/>
+          <animateMotion dur="5s" repeatCount="indefinite" rotate="auto"><mpath href="#track"/></animateMotion>
+        </g>
+        <g class="sway">
+          <path d="M182 150 Q178 134 188 118" fill="none" stroke="#A0662F" stroke-width="4" stroke-linecap="round"/>
+          <path d="M188 118 q-14 -9 -26 0 q14 -4 26 0 z M188 118 q14 -10 27 -1 q-14 -3 -27 1 z M188 118 q-6 -12 -17 -15 q10 7 17 15 z M188 118 q7 -12 18 -13 q-11 6 -18 13 z" fill="#22C55E" stroke="#0B1B35" stroke-width="1.5" stroke-linejoin="round"/>
+        </g>
+        <rect x="206" y="136" width="16" height="12" fill="#FFC56E" stroke="#0B1B35" stroke-width="1.8"/>
+        <path d="M203 137 L214 127 L225 137 Z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M261 150 L263 128 H269 L271 150 Z" fill="#F8FAFC" stroke="#0B1B35" stroke-width="1.8"/>
+        <rect x="262" y="122" width="8" height="6" fill="#FDE68A" stroke="#0B1B35" stroke-width="1.5"/>
+      </g>
+      <path d="M40 204 H360 L344 224 H56 Z" fill="#CBD5E1" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="176" y="204" width="48" height="6" rx="3" fill="#94A3B8"/>
+    </g>
+    <text class="sans" x="200" y="262" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF">3D Portfolio</text>
+    <text class="sans" x="200" y="284" text-anchor="middle" font-size="14" fill="#AFC1D8">Drive around my work</text>
+  </g>
+</svg>

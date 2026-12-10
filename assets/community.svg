@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Community and leadership badges</title>
+  <desc id="desc">Seven conference badges swinging on lanyards. HPAIR (Harvard Project for Asian and International Relations): Delegate and Speaker, 2026. GrowthX: Member, 2026. McKinsey Forward: Forward Learner, 2026. Rewriting the Code: Mentor, 2026. Google Developer Groups India: community member, 2026. ECE Association at AJCE: President, 2022 to 2023. TARANG 2.0 Tech Fest: Chair, 1,000+ participants, 2023.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081227"/>
+      <stop offset=".6" stop-color="#0D2142"/>
+      <stop offset="1" stop-color="#132E57"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="340" rx="26"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    @keyframes sw { from { transform: rotate(-3deg); } to { transform: rotate(3deg); } }
+    .sw0 { transform-origin: 108px 28px; animation: sw 3.00s ease-in-out infinite alternate; animation-delay: -0.0s; }
+    .sw1 { transform-origin: 272px 28px; animation: sw 3.45s ease-in-out infinite alternate; animation-delay: -0.7s; }
+    .sw2 { transform-origin: 436px 28px; animation: sw 3.90s ease-in-out infinite alternate; animation-delay: -1.4s; }
+    .sw3 { transform-origin: 600px 28px; animation: sw 3.00s ease-in-out infinite alternate; animation-delay: -2.1s; }
+    .sw4 { transform-origin: 764px 28px; animation: sw 3.45s ease-in-out infinite alternate; animation-delay: -2.8s; }
+    .sw5 { transform-origin: 928px 28px; animation: sw 3.90s ease-in-out infinite alternate; animation-delay: -3.5s; }
+    .sw6 { transform-origin: 1092px 28px; animation: sw 3.00s ease-in-out infinite alternate; animation-delay: -4.2s; }
+    .spot { animation: spot 6s ease-in-out infinite alternate; }
+    .s2 { animation-delay: -3s; }
+    @keyframes spot { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+    @media (prefers-reduced-motion: reduce) {
+      [class^="sw"], .spot { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <path class="spot" d="M330 0 L250 340 H470 L390 0 Z" fill="url(#beam)"/>
+    <path class="spot s2" d="M820 0 L740 340 H960 L880 0 Z" fill="url(#beam)"/>
+    <rect x="18" y="20" width="1164" height="14" rx="7" fill="#6E8AB3" stroke="#0B1B35" stroke-width="3"/>
+    <rect x="18" y="20" width="1164" height="5" rx="2.5" fill="#FFFFFF" fill-opacity=".35"/>
+    
+    <g class="sw0">
+      <path d="M84 28 L103 96 M132 28 L113 96" stroke="#F87171" stroke-width="7" stroke-linecap="round"/>
+      <path d="M84 28 L103 96 M132 28 L113 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="99" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="32" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="30" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M30 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#F87171"/>
+      <rect x="94" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="30" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="108" cy="154" r="24" fill="#FFFFFF" stroke="#F87171" stroke-width="4"/>
+      <rect x="102.0" y="140" width="12" height="18" rx="6" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M97.0 152 a11 11 0 0 0 22 0 M108.0 163 v6 M102.0 169 h12" fill="none" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="108" y="208" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">HPAIR</text>
+      <text class="sans" x="108" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Delegate &amp; Speaker</text>
+      <text class="sans" x="108" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3">Harvard project</text>
+      <rect x="81" y="270" width="54" height="20" rx="10" fill="#F87171" fill-opacity=".2" stroke="#F87171" stroke-width="1.5"/>
+      <text class="mono" x="108" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>
+    </g>
+    <g class="sw1">
+      <path d="M248 28 L267 96 M296 28 L277 96" stroke="#FF8A2A" stroke-width="7" stroke-linecap="round"/>
+      <path d="M248 28 L267 96 M296 28 L277 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="263" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="196" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="194" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M194 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#FF8A2A"/>
+      <rect x="258" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="194" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="272" cy="154" r="24" fill="#FFFFFF" stroke="#FF8A2A" stroke-width="4"/>
+      <path d="M259.0 163 l8 -8 l6 5 l12 -14 M278.0 146 h7 v7" fill="none" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="272" y="208" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">GrowthX</text>
+      <text class="sans" x="272" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Member</text>
+      <text class="sans" x="272" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3">Bengaluru</text>
+      <rect x="245" y="270" width="54" height="20" rx="10" fill="#FF8A2A" fill-opacity=".2" stroke="#FF8A2A" stroke-width="1.5"/>
+      <text class="mono" x="272" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>
+    </g>
+    <g class="sw2">
+      <path d="M412 28 L431 96 M460 28 L441 96" stroke="#60A5FA" stroke-width="7" stroke-linecap="round"/>
+      <path d="M412 28 L431 96 M460 28 L441 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="427" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="360" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="358" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M358 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#60A5FA"/>
+      <rect x="422" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="358" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="436" cy="154" r="24" fill="#FFFFFF" stroke="#60A5FA" stroke-width="4"/>
+      <path d="M436.0 139 a10 10 0 0 1 6 18 v4 h-12 v-4 a10 10 0 0 1 6 -18 z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M432.0 166 h8" fill="none" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="436" y="199" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">McKinsey</text><text class="sans" x="436" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">Forward</text>
+      <text class="sans" x="436" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Forward Learner</text>
+      <text class="sans" x="436" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3"></text>
+      <rect x="409" y="270" width="54" height="20" rx="10" fill="#60A5FA" fill-opacity=".2" stroke="#60A5FA" stroke-width="1.5"/>
+      <text class="mono" x="436" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>
+    </g>
+    <g class="sw3">
+      <path d="M576 28 L595 96 M624 28 L605 96" stroke="#F472B6" stroke-width="7" stroke-linecap="round"/>
+      <path d="M576 28 L595 96 M624 28 L605 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="591" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="524" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="522" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M522 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#F472B6"/>
+      <rect x="586" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="522" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="600" cy="154" r="24" fill="#FFFFFF" stroke="#F472B6" stroke-width="4"/>
+      <path d="M600.0 165 c-16 -10 -16 -24 -6 -24 c3 0 5 2 6 4 c1 -2 3 -4 6 -4 c10 0 10 14 -6 24 z" fill="#F472B6" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="600" y="199" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">Rewriting</text><text class="sans" x="600" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">the Code</text>
+      <text class="sans" x="600" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Mentor</text>
+      <text class="sans" x="600" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3"></text>
+      <rect x="573" y="270" width="54" height="20" rx="10" fill="#F472B6" fill-opacity=".2" stroke="#F472B6" stroke-width="1.5"/>
+      <text class="mono" x="600" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>
+    </g>
+    <g class="sw4">
+      <path d="M740 28 L759 96 M788 28 L769 96" stroke="#34D399" stroke-width="7" stroke-linecap="round"/>
+      <path d="M740 28 L759 96 M788 28 L769 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="755" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="688" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="686" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M686 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#34D399"/>
+      <rect x="750" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="686" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="764" cy="154" r="24" fill="#FFFFFF" stroke="#34D399" stroke-width="4"/>
+      <text class="mono" x="764.0" y="160" text-anchor="middle" font-size="17" font-weight="900" fill="#0B1B35">&lt;/&gt;</text>
+      <text class="sans" x="764" y="208" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">GDG India</text>
+      <text class="sans" x="764" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Community member</text>
+      <text class="sans" x="764" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3">Google developer groups</text>
+      <rect x="737" y="270" width="54" height="20" rx="10" fill="#34D399" fill-opacity=".2" stroke="#34D399" stroke-width="1.5"/>
+      <text class="mono" x="764" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>
+    </g>
+    <g class="sw5">
+      <path d="M904 28 L923 96 M952 28 L933 96" stroke="#A78BFA" stroke-width="7" stroke-linecap="round"/>
+      <path d="M904 28 L923 96 M952 28 L933 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="919" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="852" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="850" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M850 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#A78BFA"/>
+      <rect x="914" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="850" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="928" cy="154" r="24" fill="#FFFFFF" stroke="#A78BFA" stroke-width="4"/>
+      <path d="M915.0 162 l-2 -16 l8 7 l7 -11 l7 11 l8 -7 l-2 16 z" fill="#A78BFA" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="928" y="199" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">ECE</text><text class="sans" x="928" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">Association</text>
+      <text class="sans" x="928" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">President</text>
+      <text class="sans" x="928" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3">AJCE</text>
+      <rect x="881" y="270" width="94" height="20" rx="10" fill="#A78BFA" fill-opacity=".2" stroke="#A78BFA" stroke-width="1.5"/>
+      <text class="mono" x="928" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2022 – 23</text>
+    </g>
+    <g class="sw6">
+      <path d="M1068 28 L1087 96 M1116 28 L1097 96" stroke="#FFC56E" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1068 28 L1087 96 M1116 28 L1097 96" stroke="#0B1B35" stroke-opacity=".25" stroke-width="2" stroke-dasharray="2 5"/>
+      <rect x="1083" y="90" width="18" height="18" rx="4" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5"/>
+      <rect x="1016" y="108" width="152" height="196" rx="16" fill="#000000" fill-opacity=".25"/>
+      <rect x="1014" y="104" width="156" height="196" rx="16" fill="#F8FAFC" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M1014 120 a16 16 0 0 1 16 -16 h124 a16 16 0 0 1 16 16 v32 h-156 z" fill="#FFC56E"/>
+      <rect x="1078" y="113" width="28" height="8" rx="4" fill="#0B1B35" fill-opacity=".55"/>
+      <rect x="1014" y="104" width="156" height="196" rx="16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="1092" cy="154" r="24" fill="#FFFFFF" stroke="#FFC56E" stroke-width="4"/>
+      <path d="M1092.0 140 l4.2 8.6 l9.4 1.4 l-6.8 6.6 l1.6 9.4 l-8.4 -4.4 l-8.4 4.4 l1.6 -9.4 l-6.8 -6.6 l9.4 -1.4 z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="sans" x="1092" y="199" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">TARANG 2.0</text><text class="sans" x="1092" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">Tech Fest</text>
+      <text class="sans" x="1092" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Chair</text>
+      <text class="sans" x="1092" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3">1,000+ participants</text>
+      <rect x="1065" y="270" width="54" height="20" rx="10" fill="#FFC56E" fill-opacity=".2" stroke="#FFC56E" stroke-width="1.5"/>
+      <text class="mono" x="1092" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2023</text>
+    </g>
+  </g>
+</svg>

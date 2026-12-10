@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-labelledby="t d">
+  <title id="t">jeriljoyjoseph.com: my website</title>
+  <desc id="d">A desktop monitor showing my website, with a hero section, a glowing neural network and a pulsing button.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FF8A2A" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#FF8A2A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="400" height="300" rx="22"/></clipPath>
+    <clipPath id="screen"><rect x="60" y="36" width="280" height="164" rx="6"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .node { animation: node 2.4s ease-in-out infinite; }
+    .n2 { animation-delay: -.8s; } .n3 { animation-delay: -1.6s; }
+    @keyframes node { 50% { opacity: .35; } }
+    .edge { stroke-dasharray: 4 6; animation: edge 1.2s linear infinite; }
+    @keyframes edge { to { stroke-dashoffset: -20; } }
+    .btn { transform-box: fill-box; transform-origin: center; animation: btn 1.8s ease-in-out infinite; }
+    @keyframes btn { 50% { transform: scale(1.08); } }
+    .type { transform-box: fill-box; transform-origin: 0% 50%; animation: type 4s steps(12, end) infinite; }
+    @keyframes type { 0% { transform: scaleX(0); } 50%, 100% { transform: scaleX(1); } }
+    .float { animation: float 3s ease-in-out infinite alternate; }
+    @keyframes float { to { transform: translateY(-5px); } }
+    @media (prefers-reduced-motion: reduce) { .node, .edge, .btn, .type, .float { animation: none; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="400" height="300" fill="url(#bg)"/>
+    <circle cx="200" cy="120" r="170" fill="url(#glow)"/>
+    <g class="float">
+      <rect x="50" y="26" width="300" height="184" rx="12" fill="#0B1B35" stroke="#CBD9EE" stroke-width="3"/>
+      <g clip-path="url(#screen)">
+        <rect x="60" y="36" width="280" height="164" fill="#0A1224"/>
+        <rect x="60" y="36" width="280" height="20" fill="#13294D"/>
+        <circle cx="72" cy="46" r="4" fill="#FF8A2A"/>
+        <rect x="236" y="43" width="22" height="5" rx="2.5" fill="#6E8AB3"/><rect x="264" y="43" width="22" height="5" rx="2.5" fill="#6E8AB3"/><rect x="292" y="43" width="34" height="5" rx="2.5" fill="#FF8A2A"/>
+        <rect x="76" y="70" width="70" height="5" rx="2.5" fill="#FF9A3D"/>
+        <rect class="type" x="76" y="82" width="132" height="12" rx="3" fill="#FFFFFF"/>
+        <rect x="76" y="100" width="104" height="12" rx="3" fill="#FFFFFF"/>
+        <rect x="76" y="120" width="120" height="5" rx="2.5" fill="#6E8AB3"/>
+        <rect x="76" y="130" width="96" height="5" rx="2.5" fill="#6E8AB3"/>
+        <g class="btn"><rect x="76" y="144" width="62" height="18" rx="9" fill="#FF8A2A"/><rect x="88" y="151" width="38" height="4" rx="2" fill="#FFFFFF"/></g>
+        <g stroke="#FFB27A" stroke-width="1.5" fill="none">
+          <path class="edge" d="M240 84 L280 70 M240 84 L280 104 M240 124 L280 104 M240 124 L280 138 M240 84 L280 138 M280 70 L318 96 M280 104 L318 96 M280 104 L318 124 M280 138 L318 124"/>
+        </g>
+        <g stroke="#0B1B35" stroke-width="2">
+          <circle class="node" cx="240" cy="84" r="7" fill="#FF8A2A"/><circle class="node n2" cx="240" cy="124" r="7" fill="#FFC56E"/>
+          <circle class="node n3" cx="280" cy="70" r="7" fill="#5EEAD4"/><circle class="node" cx="280" cy="104" r="7" fill="#FF8A2A"/><circle class="node n2" cx="280" cy="138" r="7" fill="#5EEAD4"/>
+          <circle class="node n3" cx="318" cy="96" r="7" fill="#FFC56E"/><circle class="node" cx="318" cy="124" r="7" fill="#FF8A2A"/>
+        </g>
+        <rect x="76" y="174" width="74" height="20" rx="5" fill="#13294D"/><rect x="160" y="174" width="74" height="20" rx="5" fill="#13294D"/><rect x="244" y="174" width="80" height="20" rx="5" fill="#13294D"/>
+      </g>
+      <rect x="186" y="210" width="28" height="22" fill="#94A3B8" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="146" y="230" width="108" height="10" rx="5" fill="#CBD5E1" stroke="#0B1B35" stroke-width="3"/>
+    </g>
+    <text class="sans" x="200" y="268" text-anchor="middle" font-size="21" font-weight="800" fill="#FFFFFF">jeriljoyjoseph.com</text>
+    <text class="sans" x="200" y="289" text-anchor="middle" font-size="14" fill="#AFC1D8">My website</text>
+  </g>
+</svg>

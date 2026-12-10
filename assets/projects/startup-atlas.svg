@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" width="600" height="220" role="img" aria-labelledby="t d">
+  <title id="t">World Startup Atlas</title>
+  <desc id="d">An app window with Map, List and Wall tabs. The map view pops up startup pins across a world map, the list view shows startup rows, and the wall view shows a grid of startup cards.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1730"/>
+      <stop offset="1" stop-color="#16325C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#FFFFFF" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="600" height="220" rx="20"/></clipPath>
+    <clipPath id="view"><rect x="58" y="76" width="484" height="112" rx="8"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .tab { animation: tab 9s ease-in-out infinite; }
+    @keyframes tab { 0%, 30% { transform: translateX(0); } 36%, 63% { transform: translateX(86px); } 69%, 96% { transform: translateX(172px); } 100% { transform: translateX(0); } }
+    .v1 { animation: v1 9s ease-in-out infinite; }
+    .v2 { animation: v2 9s ease-in-out infinite; }
+    .v3 { animation: v3 9s ease-in-out infinite; }
+    @keyframes v1 { 0%, 30% { opacity: 1; } 34%, 96% { opacity: 0; } 100% { opacity: 1; } }
+    @keyframes v2 { 0%, 31% { opacity: 0; } 36%, 63% { opacity: 1; } 67%, 100% { opacity: 0; } }
+    @keyframes v3 { 0%, 64% { opacity: 0; } 69%, 96% { opacity: 1; } 99%, 100% { opacity: 0; } }
+    .pin { transform-box: fill-box; transform-origin: 50% 100%; animation: pin 3s ease-out infinite both; }
+    .p2 { animation-delay: .25s; } .p3 { animation-delay: .5s; } .p4 { animation-delay: .75s; } .p5 { animation-delay: 1s; } .p6 { animation-delay: 1.25s; }
+    @keyframes pin { 0% { transform: scale(0) translateY(-10px); } 12%, 100% { transform: scale(1) translateY(0); } }
+    .row { animation: row 3s ease-out infinite both; }
+    .r2 { animation-delay: .2s; } .r3 { animation-delay: .4s; }
+    @keyframes row { 0% { opacity: 0; transform: translateX(-14px); } 14%, 100% { opacity: 1; transform: translateX(0); } }
+    .tile { transform-box: fill-box; transform-origin: center; animation: tile 3s ease-out infinite both; }
+    .w2 { animation-delay: .12s; } .w3 { animation-delay: .24s; } .w4 { animation-delay: .36s; } .w5 { animation-delay: .48s; } .w6 { animation-delay: .6s; }
+    @keyframes tile { 0% { transform: scale(.4); opacity: 0; } 14%, 100% { transform: scale(1); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .tab, .v1, .v2, .v3, .pin, .row, .tile { animation: none; }
+      .v2, .v3 { opacity: 0; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="600" height="220" fill="url(#bg)"/>
+    <rect width="600" height="220" fill="url(#dots)"/>
+    <circle cx="300" cy="110" r="200" fill="url(#glow)"/>
+
+    <!-- app window -->
+    <rect x="40" y="22" width="520" height="182" rx="16" fill="#0B1B35" stroke="#CBD9EE" stroke-width="3"/>
+    <circle cx="60" cy="40" r="5" fill="#FF5F57"/><circle cx="76" cy="40" r="5" fill="#FEBC2E"/><circle cx="92" cy="40" r="5" fill="#28C840"/>
+    <rect class="tab" x="294" y="30" width="80" height="26" rx="13" fill="#2DD4BF"/>
+    <g class="sans" font-size="13" font-weight="800" text-anchor="middle" fill="#FFFFFF">
+      <text x="334" y="48">Map</text><text x="420" y="48">List</text><text x="506" y="48">Wall</text>
+    </g>
+    <text class="sans" x="112" y="47" font-size="13" font-weight="800" fill="#CFE0F5">startup atlas</text>
+
+    <g clip-path="url(#view)">
+      <rect x="58" y="76" width="484" height="112" fill="#13294D"/>
+      <!-- map view -->
+      <g class="v1">
+        <g fill="#1F4A7A">
+          <path d="M84 96 q30 -16 64 -6 q16 10 6 26 q-12 16 -34 12 q-26 6 -36 -10 q-10 -14 0 -22 z"/>
+          <path d="M150 140 q18 -6 28 6 q8 16 -4 34 q-12 10 -20 -6 q-12 -18 -4 -34 z"/>
+          <path d="M250 92 q24 -12 46 -2 q10 10 -2 20 q-16 8 -30 4 q-18 -6 -14 -22 z"/>
+          <path d="M262 124 q20 -6 30 8 q6 18 -8 32 q-14 6 -20 -10 q-8 -18 -2 -30 z"/>
+          <path d="M320 90 q50 -16 100 -2 q20 12 6 28 q-30 14 -64 6 q-40 -4 -42 -32 z"/>
+          <path d="M430 150 q20 -8 34 4 q8 12 -6 20 q-20 6 -28 -6 q-6 -10 0 -18 z"/>
+        </g>
+        <g stroke="#0B1B35" stroke-width="2">
+          <path class="pin" d="M118 108 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#FF8A2A"/>
+          <path class="pin p2" d="M168 156 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#2DD4BF"/>
+          <path class="pin p3" d="M276 104 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#F472B6"/>
+          <path class="pin p4" d="M372 104 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#FFC56E"/>
+          <path class="pin p5" d="M402 110 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#A78BFA"/>
+          <path class="pin p6" d="M448 162 c-8 -8 -9 -12 -9 -15 a9 9 0 0 1 18 0 c0 3 -1 7 -9 15 z" fill="#60A5FA"/>
+        </g>
+      </g>
+      <!-- list view -->
+      <g class="v2">
+        <g class="row"><circle cx="86" cy="96" r="10" fill="#FF8A2A"/><rect x="106" y="88" width="150" height="7" rx="3.5" fill="#CFE0F5"/><rect x="106" y="99" width="96" height="6" rx="3" fill="#6E8AB3"/><rect x="460" y="88" width="62" height="16" rx="8" fill="#2DD4BF" fill-opacity=".3"/></g>
+        <g class="row r2"><circle cx="86" cy="130" r="10" fill="#F472B6"/><rect x="106" y="122" width="190" height="7" rx="3.5" fill="#CFE0F5"/><rect x="106" y="133" width="120" height="6" rx="3" fill="#6E8AB3"/><rect x="460" y="122" width="62" height="16" rx="8" fill="#FFC56E" fill-opacity=".3"/></g>
+        <g class="row r3"><circle cx="86" cy="164" r="10" fill="#60A5FA"/><rect x="106" y="156" width="130" height="7" rx="3.5" fill="#CFE0F5"/><rect x="106" y="167" width="84" height="6" rx="3" fill="#6E8AB3"/><rect x="460" y="156" width="62" height="16" rx="8" fill="#A78BFA" fill-opacity=".3"/></g>
+      </g>
+      <!-- wall view -->
+      <g class="v3">
+        <rect class="tile" x="74" y="86" width="140" height="42" rx="8" fill="#FF8A2A" fill-opacity=".8"/>
+        <rect class="tile w2" x="230" y="86" width="140" height="42" rx="8" fill="#2DD4BF" fill-opacity=".8"/>
+        <rect class="tile w3" x="386" y="86" width="140" height="42" rx="8" fill="#A78BFA" fill-opacity=".8"/>
+        <rect class="tile w4" x="74" y="136" width="140" height="42" rx="8" fill="#60A5FA" fill-opacity=".8"/>
+        <rect class="tile w5" x="230" y="136" width="140" height="42" rx="8" fill="#F472B6" fill-opacity=".8"/>
+        <rect class="tile w6" x="386" y="136" width="140" height="42" rx="8" fill="#FFC56E" fill-opacity=".8"/>
+      </g>
+    </g>
+    <rect x="58" y="76" width="484" height="112" rx="8" fill="none" stroke="#23426F" stroke-width="2"/>
+  </g>
+</svg>
