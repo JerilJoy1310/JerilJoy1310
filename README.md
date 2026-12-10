@@ -116,7 +116,13 @@ Identifies text in 22+ languages with SVM and Naive Bayes classifiers.
 </tr>
 </table>
 
-## 🛠️ Tech stack
+## 🧪 Tech stack
+
+<img src="assets/periodic.svg" width="100%" alt="My tech stack as a periodic table of 45 elements. AI and GenAI: Agentic AI (my focus), Python, OpenAI, Gemini, LangChain, Hugging Face, scikit-learn, TensorFlow, FAISS. Web and APIs: JavaScript, TypeScript, React, Node.js, Express, FastAPI, Flask, WebGL, Streamlit, HTML5, CSS. Data and BI: PySpark, Airflow, Snowflake, MySQL, Power BI, Tableau, Plotly. Cloud and DevOps: Google Cloud, Azure, AWS, Firebase, Docker, GitHub Actions, Vercel, Jenkins, MLflow. Automation: Apps Script, Microsoft Graph, Gmail API, Git. Hardware: C++, Arduino, ESP8266, MATLAB. Element 45: your idea.">
+
+<details>
+<summary><b>Prefer badges?</b> Open the full list</summary>
+<br>
 
 <table>
 <tr>
@@ -194,6 +200,8 @@ Identifies text in 22+ languages with SVM and Naive Bayes classifiers.
 </tr>
 </table>
 
+</details>
+
 ## 🗺️ From circuits to AI agents
 
 <img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 5,000+ learners trained; Assistant Manager in under 8 months; Senior Manager, AI/ML and Program Lead.">
@@ -204,7 +212,9 @@ Where it started, in electronics:
 - **Glucose, creatinine and urea biosensor**: an Arduino device that reads all three in under 60 seconds (my B.Tech main project).
 - **[velvetvueevents.com](https://github.com/JerilJoy1310/velvetvueevents.com)**: the front end for an event-ticketing site.
 
-## 🐍 Contributions
+## 📈 Contributions
+
+<img src="https://raw.githubusercontent.com/JerilJoy1310/JerilJoy1310/output/profile-night-rainbow.svg" width="100%" alt="My GitHub contributions as a 3D city of glowing towers, with language and activity stats. Rebuilt every day by a GitHub Action.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JerilJoy1310/JerilJoy1310/output/snake-dark.svg">
@@ -215,6 +225,8 @@ Where it started, in electronics:
 ## 🤝 Let's build something
 
 Working on agentic AI, automation or ed-tech? I'd love to hear about it.
+
+<a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="assets/arcade.svg" width="100%" alt="8-bit arcade screen: 1UP 65 repos, hi-score 5000+ learners. Player 2 wanted! Press start to build something: agentic AI, automation and ed-tech. Click to connect on LinkedIn."></a>
 
 <div align="center">
 
