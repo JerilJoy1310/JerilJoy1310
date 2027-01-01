@@ -17,19 +17,19 @@
 
 <img align="right" width="38%" src="assets/hello.svg" alt="A cartoon robot waves hello while typing code on a laptop next to a cup of coffee.">
 
-I'm an electronics engineer who builds AI that does real work. As **Senior Manager – Tech & Operations at CareerTiQ**, I run a **Google Gen AI** college programme across 17 colleges and 23,000+ students, lead a 13+ member team, and build the AI tools that the work runs on. I'm the primary contact for enterprise clients including IBM, JPMorgan Chase, TCS and Fortinet. My latest build is **[First Read](https://first-read-pi.vercel.app/)**: AI agents prepare an insurance file in under a minute, and a person makes every decision.
+I'm an electronics engineer who builds AI that does real work. As **Senior Manager – Tech & Operations at CareerTiQ**, I run a **Google Gen AI** college programme across 17 colleges, lead a 13+ member team, and build the AI tools that the work runs on. I'm the primary contact for enterprise clients including IBM, JPMorgan Chase, TCS and Fortinet. My latest build is **[First Read](https://first-read-pi.vercel.app/)**: AI agents prepare an insurance file in under a minute, and a person makes every decision.
 
 - 🎓 B.Tech (Honours) in Electronics & Communication, Minor in Machine Learning, Amal Jyothi College of Engineering, CGPA 9.03/10
 - 🧠 AI agents, LLM apps, RAG and automation, built with AI coding tools such as Claude Code
 - 📦 66 repositories and counting, 40+ of them product repositories
-- 👨‍🏫 Led a statewide Generative AI bootcamp for 1,800 engineering students
+- 👨‍🏫 Taught 35,000+ students across India in AI, ML and AR/VR, and led a statewide Generative AI bootcamp for 1,800 engineering students
 - 🚀 Startup advisor: hands-on help building early-stage ventures
 - 🏛️ Top 11 nationwide in the Microsoft Azure Build Challenge, and award-winning research with SCTIMST and IIST
 - 📜 41 certifications, including Oracle Cloud Architect Associate, 8 Google Cloud skill badges and Claude Code in Action
 - 🗣️ Malayalam, English and Hindi, plus a little Arabic
 - 📍 Kottayam, Kerala, India
 
-<img src="assets/impact.svg" width="100%" alt="23,000+ students in the Google Gen AI college programme. 4× award winner, including Employee of the Month at CareerTiQ. Top 11 nationwide in the Microsoft Azure Build Challenge. 100+ dashboards and trackers built for management and clients.">
+<img src="assets/impact.svg" width="100%" alt="35,000+ students taught in AI, ML and AR/VR. 4× award winner, including Employee of the Month at CareerTiQ. Top 11 nationwide in the Microsoft Azure Build Challenge. 100+ dashboards and trackers built for management and clients.">
 
 ## 🏢 Career tower
 
@@ -419,7 +419,7 @@ Top 11 nationwide in the Microsoft Azure Build Challenge, award-winning blood di
 
 ## 🗺️ From circuits to AI agents
 
-<img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with a Google Gen AI programme across 17 colleges and 23,000+ students; Senior Manager – Tech and Operations; and AI agents, with First Read and Bridgelyn. A small robot drives along the road to a flag marked Now.">
+<img src="assets/journey.svg" width="100%" alt="My journey: B.Tech (Honours) in Electronics and Communication; IoT and biosensors; a minor in machine learning; CareerTiQ, with 35,000+ students taught; Senior Manager – Tech and Operations; and AI agents, with First Read and Bridgelyn. A small robot drives along the road to a flag marked Now.">
 
 🎓 **B.Tech (Honours) in Electronics & Communication Engineering, Minor in Machine Learning**, Amal Jyothi College of Engineering, 2019–2023. Before that, Plus Two (PCMB) at Placid Vidya Vihar.
 
@@ -445,7 +445,7 @@ Where it started, in electronics:
 
 Working on agentic AI, automation or ed-tech? I'd love to hear about it.
 
-<a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="assets/arcade.svg" width="100%" alt="8-bit arcade screen: 1UP 66 repos, hi-score 23,000+ learners. Player 2 wanted! Press start to build something: agentic AI, automation and ed-tech. Click to connect on LinkedIn."></a>
+<a href="https://www.linkedin.com/in/jeril-joy-joseph/"><img src="assets/arcade.svg" width="100%" alt="8-bit arcade screen: 1UP 66 repos, hi-score 35,000+ learners. Player 2 wanted! Press start to build something: agentic AI, automation and ed-tech. Click to connect on LinkedIn."></a>
 
 <table>
 <tr>
