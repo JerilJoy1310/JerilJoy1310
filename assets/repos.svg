@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">Achievement unlocked: 66 repositories, 40+ product repositories</title>
-  <desc id="desc">A cartoon robot plants a flag reading 66 on top of a pile of colourful repository boxes. A gold seal reads 40+ product repos. 66 repositories and counting: 20 public and 46 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.</desc>
+  <desc id="desc">A cartoon robot plants a flag reading 66 on top of a pile of colourful repository boxes. A gold seal reads 40+ product repos. 66 repositories and counting: 19 public and 47 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -148,7 +148,7 @@
       <rect x="1080" y="230" width="96" height="32" rx="16" fill="#F472B6" fill-opacity=".14" stroke="#F472B6" stroke-opacity=".7"/>
       <text x="1128" y="251" text-anchor="middle" fill="#FBCFE8">IoT &amp; HW</text>
     </g>
-    <text class="mono" x="600" y="292" font-size="14" letter-spacing="1.5" fill="#6E8AB3">40+ PRODUCT REPOS  ·  20 PUBLIC  ·  46 PRIVATE</text>
+    <text class="mono" x="600" y="292" font-size="14" letter-spacing="1.5" fill="#6E8AB3">40+ PRODUCT REPOS  ·  19 PUBLIC  ·  47 PRIVATE</text>
 
     <!-- 40+ product repos seal -->
     <g class="pop d9">

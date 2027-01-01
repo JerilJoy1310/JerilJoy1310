@@ -67,7 +67,7 @@ I'm an electronics engineer who builds AI that does real work. As **Senior Manag
 
 **🌐 [GenAI Nexus Fellowship – Cohort 2](https://gnf.careertiq.com/)**: the admissions site for CareerTiQ's GCC-led GenAI fellowship, anchored by IIIT Hyderabad, with lead capture and GA4 event tracking.
 
-<img src="assets/repos.svg" width="100%" alt="Achievement unlocked: 66 repositories and counting, including 40+ product repositories, from circuits to AI agents. 20 public and 46 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.">
+<img src="assets/repos.svg" width="100%" alt="Achievement unlocked: 66 repositories and counting, including 40+ product repositories, from circuits to AI agents. 19 public and 47 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.">
 
 ## 🧩 Featured projects
 
@@ -136,7 +136,7 @@ A 3D viewer for CT, MRI, PET, ultrasound and X-ray scans that runs in the browse
 
 <a href="https://www.jeriljoyjoseph.com/"><img src="assets/projects/island.svg" width="100%" alt="A car drives laps around a small island with a palm tree, a house and a lighthouse."></a>
 
-### [🏝️ 3D Island Portfolio](https://github.com/JerilJoy1310/Personal-Portfolio-V2)
+### [🏝️ 3D Island Portfolio](https://www.jeriljoyjoseph.com/)
 
 Drive a car around a 3D island to explore my work, with wet roads and neon after dark. Plain WebGL2, no game engine.
 
