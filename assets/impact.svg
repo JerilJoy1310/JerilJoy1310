@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">Impact</title>
-  <desc id="desc">30,000+ students taught in AI, ML and AR/VR. 4 times award winner, including Employee of the Month. Promoted to Assistant Manager in under 8 months, now Senior Manager. 100+ dashboards delivered with Power BI and SQL.</desc>
+  <desc id="desc">23,000+ students in the Google Gen AI college programme. 4 times award winner, including Employee of the Month. Top 11 nationwide in the Microsoft Azure Build Challenge. 100+ dashboards and trackers built for management and clients.</desc>
   <defs>
     <linearGradient id="num" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FF8A2A"/>
@@ -24,9 +24,9 @@
   <g class="t t1">
     <rect x="1" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="26" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
-    <text class="sans num" x="24" y="92">30,000+</text>
-    <text class="sans lbl" x="26" y="126">students taught in</text>
-    <text class="sans lbl" x="26" y="149">AI, ML and AR/VR</text>
+    <text class="sans num" x="24" y="92">23,000+</text>
+    <text class="sans lbl" x="26" y="126">students in the Google</text>
+    <text class="sans lbl" x="26" y="149">Gen AI programme</text>
   </g>
   <g class="t t2">
     <rect x="306" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
@@ -38,15 +38,15 @@
   <g class="t t3">
     <rect x="611" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="636" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
-    <text class="sans num" x="634" y="92">&lt;8 mo</text>
-    <text class="sans lbl" x="636" y="126">to Assistant Manager,</text>
-    <text class="sans lbl" x="636" y="149">now Senior Manager</text>
+    <text class="sans num" x="634" y="92">Top 11</text>
+    <text class="sans lbl" x="636" y="126">nationwide, Microsoft</text>
+    <text class="sans lbl" x="636" y="149">Azure Build Challenge</text>
   </g>
   <g class="t t4">
     <rect x="916" y="1" width="283" height="174" rx="18" fill="url(#tile)" stroke="#223A60"/>
     <rect x="941" y="26" width="36" height="4" rx="2" fill="url(#num)"/>
     <text class="sans num" x="939" y="92">100+</text>
-    <text class="sans lbl" x="941" y="126">dashboards delivered</text>
-    <text class="sans lbl" x="941" y="149">with Power BI and SQL</text>
+    <text class="sans lbl" x="941" y="126">dashboards and trackers</text>
+    <text class="sans lbl" x="941" y="149">for management and clients</text>
   </g>
 </svg>

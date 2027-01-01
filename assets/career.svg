@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" width="1200" height="650" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">Career tower</title>
-  <desc id="desc">My career as floors of a tower, with a robot riding a glass elevator from the lobby to the roof. Lobby: Career Tower, established 2020. Floor 1: Freelance since January 2020, software, VLSI (ASIC and FPGA) and project engineering. Floor 2: Amazon, Software Engineer Intern on an inventory management app, August 2021 to January 2022. Floor 3: Department of Science and Technology, Government of India, Project Engineer for the Science Excursion program, since August 2023. Floor 4: CareerTiQ, Senior Manager – AI/ML and Program Lead, client Google Cloud, since February 2024. Roof: Stealth Mode, building something unique since March 2026, with a rocket waiting to launch.</desc>
+  <desc id="desc">My career as floors of a tower, with a robot riding a glass elevator from the lobby to the roof. Lobby: Career Tower, established 2020. Floor 1: Freelance since January 2020, software, VLSI (ASIC and FPGA) and project engineering. Floor 2: Amazon, Software Development Engineer Intern on a warehouse inventory app, August 2021 to January 2022. Floor 3: Startups Valley TBI, Amal Jyothi College of Engineering, Project Engineer on Science Ride, supported by the Department of Science and Technology, Government of India, September 2023 to February 2024. Floor 4: CareerTiQ, Senior Manager – Tech and Operations, since February 2024. Roof: Bridgelyn, my AI student operating system, since 2026, with a rocket waiting to launch.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -125,7 +125,7 @@
     <rect x="436" y="214" width="10" height="52" fill="#FF8A2A"/>
     <rect x="436" y="214" width="508" height="52" rx="12" fill="none" stroke="#0B1B35" stroke-width="3"/>
     <text class="sans" x="460" y="237" font-size="19" font-weight="800" fill="#0B1B35">CareerTiQ</text>
-    <text class="sans" x="460" y="257" font-size="13.5" font-weight="600" fill="#34506E">Senior Manager – AI/ML &amp; Program Lead, client Google Cloud</text>
+    <text class="sans" x="460" y="257" font-size="13.5" font-weight="600" fill="#34506E">Senior Manager – Tech &amp; Operations: AI products and programmes</text>
     <rect x="804" y="222" width="128" height="20" rx="10" fill="#FF8A2A" fill-opacity=".18" stroke="#FF8A2A" stroke-width="1.5"/>
     <text class="mono" x="868" y="236" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">FEB 2024 – NOW</text>
     <rect x="318" y="280" width="646" height="80" fill="#21416F" stroke="#0B1B35" stroke-width="3"/>
@@ -140,10 +140,10 @@
     <path d="M436 306 a12 12 0 0 1 12 -12 h0 v52 h0 a12 12 0 0 1 -12 -12 z" fill="#2DD4BF"/>
     <rect x="436" y="294" width="10" height="52" fill="#2DD4BF"/>
     <rect x="436" y="294" width="508" height="52" rx="12" fill="none" stroke="#0B1B35" stroke-width="3"/>
-    <text class="sans" x="460" y="317" font-size="19" font-weight="800" fill="#0B1B35">DST, Government of India</text>
-    <text class="sans" x="460" y="337" font-size="13.5" font-weight="600" fill="#34506E">Project Engineer, Science Excursion program</text>
-    <rect x="804" y="302" width="128" height="20" rx="10" fill="#2DD4BF" fill-opacity=".18" stroke="#2DD4BF" stroke-width="1.5"/>
-    <text class="mono" x="868" y="316" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">AUG 2023 – NOW</text>
+    <text class="sans" x="460" y="317" font-size="19" font-weight="800" fill="#0B1B35">Startups Valley TBI, AJCE</text>
+    <text class="sans" x="460" y="337" font-size="13.5" font-weight="600" fill="#34506E">Project Engineer, Science Ride: supported by DST, Govt of India</text>
+    <rect x="766" y="302" width="166" height="20" rx="10" fill="#2DD4BF" fill-opacity=".18" stroke="#2DD4BF" stroke-width="1.5"/>
+    <text class="mono" x="849" y="316" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">SEP 2023 – FEB 2024</text>
     <rect x="318" y="360" width="646" height="80" fill="#1E3A66" stroke="#0B1B35" stroke-width="3"/>
     <rect x="336" y="378" width="34" height="44" rx="4" fill="#13294D" stroke="#0B1B35" stroke-width="2.5"/>
     <rect x="380" y="378" width="34" height="44" rx="4" fill="#13294D" stroke="#0B1B35" stroke-width="2.5"/>
@@ -157,7 +157,7 @@
     <rect x="436" y="374" width="10" height="52" fill="#FFC56E"/>
     <rect x="436" y="374" width="508" height="52" rx="12" fill="none" stroke="#0B1B35" stroke-width="3"/>
     <text class="sans" x="460" y="397" font-size="19" font-weight="800" fill="#0B1B35">Amazon</text>
-    <text class="sans" x="460" y="417" font-size="13.5" font-weight="600" fill="#34506E">Software Engineer Intern: inventory management app</text>
+    <text class="sans" x="460" y="417" font-size="13.5" font-weight="600" fill="#34506E">Software Development Engineer Intern: warehouse inventory app</text>
     <rect x="766" y="382" width="166" height="20" rx="10" fill="#FFC56E" fill-opacity=".18" stroke="#FFC56E" stroke-width="1.5"/>
     <text class="mono" x="849" y="396" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">AUG 2021 – JAN 2022</text>
     <rect x="318" y="440" width="646" height="80" fill="#21416F" stroke="#0B1B35" stroke-width="3"/>
@@ -183,8 +183,8 @@
     <path d="M470 176 V188 M750 176 V188" stroke="#0B1B35" stroke-width="6"/>
     <rect x="420" y="104" width="380" height="72" rx="14" fill="#0B1B35"/>
     <rect class="neon" x="426" y="110" width="368" height="60" rx="10" fill="none" stroke="#F472B6" stroke-width="3"/>
-    <text class="mono" x="610" y="140" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="5" fill="#F9A8D4">STEALTH MODE</text>
-    <text class="sans" x="610" y="160" text-anchor="middle" font-size="13" fill="#FBCFE8">Building something unique · since Mar 2026</text>
+    <text class="mono" x="610" y="140" text-anchor="middle" font-size="22" font-weight="800" letter-spacing="5" fill="#F9A8D4">BRIDGELYN</text>
+    <text class="sans" x="610" y="160" text-anchor="middle" font-size="13" fill="#FBCFE8">My AI student operating system · since 2026</text>
     <!-- rocket -->
     <rect x="852" y="170" width="70" height="10" rx="3" fill="#6E8AB3" stroke="#0B1B35" stroke-width="2.5"/>
     <g fill="#CBD9EE">

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
   <title id="title">Community and leadership badges</title>
-  <desc id="desc">Seven conference badges swinging on lanyards. HPAIR (Harvard Project for Asian and International Relations): Delegate and Speaker, 2026. GrowthX: Member, 2026. McKinsey Forward: Forward Learner, 2026. Rewriting the Code: Mentor, 2026. Google Developer Groups India: community member, 2026. ECE Association at AJCE: President, 2022 to 2023. TARANG 2.0 Tech Fest: Chair, 1,000+ participants, 2023.</desc>
+  <desc id="desc">Seven conference badges swinging on lanyards. HPAIR (Harvard Project for Asian and International Relations): Delegate and Speaker, 2026. GrowthX: Member, 2026. McKinsey Forward: completed, 2026. Rewriting the Code: Mentor, 2026. Google Developer Groups India: community member, 2026. ECE Association at AJCE: President, 2022 to 2023. TARANG 2.0 Tech Fest: Chair, 1,000+ participants, 2023.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -90,7 +90,7 @@
       <circle cx="436" cy="154" r="24" fill="#FFFFFF" stroke="#60A5FA" stroke-width="4"/>
       <path d="M436.0 139 a10 10 0 0 1 6 18 v4 h-12 v-4 a10 10 0 0 1 6 -18 z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M432.0 166 h8" fill="none" stroke="#0B1B35" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       <text class="sans" x="436" y="199" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">McKinsey</text><text class="sans" x="436" y="218" text-anchor="middle" font-size="16" font-weight="800" fill="#0B1B35">Forward</text>
-      <text class="sans" x="436" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Forward Learner</text>
+      <text class="sans" x="436" y="244" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34506E">Completed</text>
       <text class="sans" x="436" y="261" text-anchor="middle" font-size="11" fill="#6E8AB3"></text>
       <rect x="409" y="270" width="54" height="20" rx="10" fill="#60A5FA" fill-opacity=".2" stroke="#60A5FA" stroke-width="1.5"/>
       <text class="mono" x="436" y="284" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0B1B35">2026</text>

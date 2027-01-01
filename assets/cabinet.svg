@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
-  <title id="title">Trophy cabinet: 6 honors and 28 certifications</title>
-  <desc id="desc">A wooden trophy cabinet. Top shelf, honors: Rank 1 (batch top) in the KTU semester 5 exam, 2021; Rank 1 in semester 4, 2021; Rank 3 in semester 3, 2020; 2nd prize in the ENYA PERIDENTZIA Arduino contest at Saintgits, 2022; 4 times award winner at CareerTiQ, including Employee of the Month; S3 Managers Honors Award. Lower shelves, 28 certifications as medals by issuer: Google 3, IBM 3, HackerRank 3, Forage 3, Anthropic 2, IIRS ISRO 2, MyCaptain 2, and one each from NVIDIA, McKinsey, Databricks, Commonwealth Bank, Fortinet, Udemy, Coursera, Cisco, NPTEL and AJCE.</desc>
+  <title id="title">Trophy cabinet: 9 honors and 41 certifications</title>
+  <desc id="desc">A wooden trophy cabinet. Top shelf, honors: Top 11 nationwide in the Microsoft Azure Build Challenge; award-winning blood diagnostic meter research with SCTIMST and IIST; Best Outgoing Student, ECE; Rank 1 (batch top) in the KTU semester 4 and 5 exams, 2021; Rank 3 in semester 3, 2020; 2nd prize in the ENYA PERIDENTZIA Arduino contest at Saintgits, 2022; 4 times award winner at CareerTiQ, including Employee of the Month; S3 Managers Honors Award. Lower shelves, 41 certifications as medals by issuer: Google Cloud 8, Oracle 6, Anthropic 4, IBM 3, HackerRank 3, Forage 3, IIRS ISRO 2, MyCaptain 2, and one each from McKinsey, NVIDIA, Databricks, Commonwealth Bank, Fortinet, Udemy, Coursera, Cisco, NPTEL and AJCE.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -66,144 +66,161 @@
     <rect x="530" y="236" width="140" height="18" rx="4" fill="#E0A100" stroke="#0B1B35" stroke-width="2"/>
     <text class="mono" x="600" y="249" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="3" fill="#0B1B35">HONORS</text>
     <rect x="490" y="414" width="220" height="18" rx="4" fill="#E0A100" stroke="#0B1B35" stroke-width="2"/>
-    <text class="mono" x="600" y="427" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="3" fill="#0B1B35">28 CERTIFICATIONS</text>
+    <text class="mono" x="600" y="427" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="3" fill="#0B1B35">41 CERTIFICATIONS</text>
     <!-- title plate on the crown -->
     <rect x="430" y="8" width="340" height="34" rx="10" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
-    <text class="mono" x="600" y="31" text-anchor="middle" font-size="15" font-weight="900" letter-spacing="2" fill="#0B1B35">6 HONORS · 28 CERTIFICATIONS</text>
+    <text class="mono" x="600" y="31" text-anchor="middle" font-size="15" font-weight="900" letter-spacing="2" fill="#0B1B35">9 HONORS · 41 CERTIFICATIONS</text>
 
     <g class="bob" style="animation-delay:-0.0s">
-      <path d="M140 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M140 134 q-18 0 -18 14 q0 14 20 16 M200 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
-      <path d="M140 134 q-14 0 -14 14 q0 12 16 14 M200 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <path d="M152 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
-      <rect x="164" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
-      <rect x="150" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M118 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M118 134 q-18 0 -18 14 q0 14 20 16 M178 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M118 134 q-14 0 -14 14 q0 12 16 14 M178 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
+      <path d="M130 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+      <rect x="142" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="128" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
     </g>
-    <rect x="94" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="170" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">RANK 1</text>
-    <text class="sans" x="170" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">KTU · Sem 5 · 2021</text>
+    <rect x="87" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="148" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">TOP 11</text>
+    <text class="sans" x="148" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Azure Build Challenge</text>
     <g class="bob" style="animation-delay:-0.5s">
-      <path d="M312 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M312 134 q-18 0 -18 14 q0 14 20 16 M372 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
-      <path d="M312 134 q-14 0 -14 14 q0 12 16 14 M372 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <path d="M324 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
-      <rect x="336" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
-      <rect x="322" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M257 120 L273 160 L283 156 L269 120 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M297 120 L281 160 L271 156 L285 120 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="277" cy="174" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="277" cy="174" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
     </g>
-    <rect x="266" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="342" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">RANK 1</text>
-    <text class="sans" x="342" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">KTU · Sem 4 · 2021</text>
+    <rect x="216" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="277" y="214" text-anchor="middle" font-size="11" font-weight="900" letter-spacing=".4" fill="#FFE2A8">RESEARCH AWARD</text>
+    <text class="sans" x="277" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">with SCTIMST and IIST</text>
     <g class="bob" style="animation-delay:-1.0s">
-      <path d="M484 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M484 134 q-18 0 -18 14 q0 14 20 16 M544 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
-      <path d="M484 134 q-14 0 -14 14 q0 12 16 14 M544 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
-      <path d="M496 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
-      <rect x="508" y="179" width="12" height="14" fill="#9FB3CF" stroke="#0B1B35" stroke-width="3"/>
-      <rect x="494" y="191" width="40" height="8" rx="2" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="372" y="122" width="68" height="74" rx="8" fill="#8B5A2B" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="382" y="132" width="48" height="54" rx="5" fill="#E8A66B" stroke="#0B1B35" stroke-width="2.5"/>
+      <path d="M406 142 l4.2 8.6 l9.4 1.4 l-6.8 6.6 l1.6 9.4 l-8.4 -4.4 l-8.4 4.4 l1.6 -9.4 l-6.8 -6.6 l9.4 -1.4 z" fill="#B4692C"/>
     </g>
-    <rect x="438" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="514" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">RANK 3</text>
-    <text class="sans" x="514" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">KTU · Sem 3 · 2020</text>
+    <rect x="345" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="406" y="214" text-anchor="middle" font-size="11" font-weight="900" letter-spacing=".4" fill="#FFE2A8">BEST OUTGOING</text>
+    <text class="sans" x="406" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Student, ECE</text>
     <g class="bob" style="animation-delay:-1.5s">
-      <path d="M666 120 L682 160 L692 156 L678 120 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M706 120 L690 160 L680 156 L694 120 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="686" cy="174" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="686" cy="174" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
+      <path d="M505 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M505 134 q-18 0 -18 14 q0 14 20 16 M565 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M505 134 q-14 0 -14 14 q0 12 16 14 M565 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
+      <path d="M517 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+      <rect x="529" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="515" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
     </g>
-    <rect x="610" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="686" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">2ND PRIZE</text>
-    <text class="sans" x="686" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Arduino contest · 2022</text>
+    <rect x="474" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="535" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">2× RANK 1</text>
+    <text class="sans" x="535" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">KTU · Sem 4 &amp; 5 · 2021</text>
     <g class="bob" style="animation-delay:-2.0s">
-      <path d="M828 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
-      <path d="M828 134 q-18 0 -18 14 q0 14 20 16 M888 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
-      <path d="M828 134 q-14 0 -14 14 q0 12 16 14 M888 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <path d="M840 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
-      <rect x="852" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
-      <rect x="838" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M634 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M634 134 q-18 0 -18 14 q0 14 20 16 M694 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M634 134 q-14 0 -14 14 q0 12 16 14 M694 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
+      <path d="M646 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+      <rect x="658" y="179" width="12" height="14" fill="#9FB3CF" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="644" y="191" width="40" height="8" rx="2" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
     </g>
-    <rect x="782" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="858" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">4× WINNER</text>
-    <text class="sans" x="858" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Employee of the Month</text>
+    <rect x="603" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="664" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">RANK 3</text>
+    <text class="sans" x="664" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">KTU · Sem 3 · 2020</text>
     <g class="bob" style="animation-delay:-2.5s">
-      <rect x="996" y="122" width="68" height="74" rx="8" fill="#8B5A2B" stroke="#0B1B35" stroke-width="3"/>
-      <rect x="1006" y="132" width="48" height="54" rx="5" fill="#E8A66B" stroke="#0B1B35" stroke-width="2.5"/>
-      <path d="M1030 142 l4.2 8.6 l9.4 1.4 l-6.8 6.6 l1.6 9.4 l-8.4 -4.4 l-8.4 4.4 l1.6 -9.4 l-6.8 -6.6 l9.4 -1.4 z" fill="#B4692C"/>
+      <path d="M773 120 L789 160 L799 156 L785 120 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M813 120 L797 160 L787 156 L801 120 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="793" cy="174" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="793" cy="174" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
     </g>
-    <rect x="954" y="202" width="152" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="1030" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">S3 MANAGERS</text>
-    <text class="sans" x="1030" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Honors Award</text>
+    <rect x="732" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="793" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">2ND PRIZE</text>
+    <text class="sans" x="793" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Arduino contest · 2022</text>
+    <g class="bob" style="animation-delay:-3.0s">
+      <path d="M892 126 h60 v14 q0 34 -30 40 q-30 -6 -30 -40 z" fill="#FFD66B" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M892 134 q-18 0 -18 14 q0 14 20 16 M952 134 q18 0 18 14 q0 14 -20 16" fill="none" stroke="#0B1B35" stroke-width="3"/>
+      <path d="M892 134 q-14 0 -14 14 q0 12 16 14 M952 134 q14 0 14 14 q0 12 -16 14" fill="none" stroke="#E0A100" stroke-width="3"/>
+      <path d="M904 132 q2 24 12 32" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>
+      <rect x="916" y="179" width="12" height="14" fill="#E0A100" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="902" y="191" width="40" height="8" rx="2" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+    </g>
+    <rect x="861" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="922" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">4× WINNER</text>
+    <text class="sans" x="922" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Employee of the Month</text>
+    <g class="bob" style="animation-delay:-3.5s">
+      <rect x="1017" y="122" width="68" height="74" rx="8" fill="#8B5A2B" stroke="#0B1B35" stroke-width="3"/>
+      <rect x="1027" y="132" width="48" height="54" rx="5" fill="#E8A66B" stroke="#0B1B35" stroke-width="2.5"/>
+      <path d="M1051 142 l4.2 8.6 l9.4 1.4 l-6.8 6.6 l1.6 9.4 l-8.4 -4.4 l-8.4 4.4 l1.6 -9.4 l-6.8 -6.6 l9.4 -1.4 z" fill="#B4692C"/>
+    </g>
+    <rect x="990" y="202" width="122" height="28" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="1051" y="214" text-anchor="middle" font-size="12" font-weight="900" letter-spacing="1" fill="#FFE2A8">S3 MANAGERS</text>
+    <text class="sans" x="1051" y="226" text-anchor="middle" font-size="10.5" fill="#E8D5B5">Honors Award</text>
     <g class="bob" style="animation-delay:-0.00s">
       <path d="M121 310 L137 350 L147 346 L133 310 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <path d="M161 310 L145 350 L135 346 L149 310 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <circle cx="141" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
       <circle cx="141" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <text class="sans" x="141" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
+      <text class="sans" x="141" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×8</text>
     </g>
     <rect x="88" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="141" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Google</text>
+    <text class="sans" x="141" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Google Cloud</text>
     <g class="bob" style="animation-delay:-0.37s">
-      <path d="M236 310 L252 350 L262 346 L248 310 Z" fill="#3B82F6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M276 310 L260 350 L250 346 L264 310 Z" fill="#93C5FD" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M236 310 L252 350 L262 346 L248 310 Z" fill="#EF4444" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M276 310 L260 350 L250 346 L264 310 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <circle cx="256" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
       <circle cx="256" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <text class="sans" x="256" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
+      <text class="sans" x="256" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×6</text>
     </g>
     <rect x="203" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="256" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">IBM</text>
+    <text class="sans" x="256" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Oracle</text>
     <g class="bob" style="animation-delay:-0.74s">
-      <path d="M351 310 L367 350 L377 346 L363 310 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M391 310 L375 350 L365 346 L379 310 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M351 310 L367 350 L377 346 L363 310 Z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M391 310 L375 350 L365 346 L379 310 Z" fill="#FFE2A8" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <circle cx="371" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
       <circle cx="371" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
-      <text class="sans" x="371" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
+      <text class="sans" x="371" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×4</text>
     </g>
     <rect x="318" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="371" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">HackerRank</text>
+    <text class="sans" x="371" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Anthropic</text>
     <g class="bob" style="animation-delay:-1.11s">
-      <path d="M465 310 L481 350 L491 346 L477 310 Z" fill="#A78BFA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M505 310 L489 350 L479 346 L493 310 Z" fill="#F472B6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M465 310 L481 350 L491 346 L477 310 Z" fill="#3B82F6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M505 310 L489 350 L479 346 L493 310 Z" fill="#93C5FD" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <circle cx="485" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
       <circle cx="485" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
       <text class="sans" x="485" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
     </g>
     <rect x="432" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="485" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Forage</text>
+    <text class="sans" x="485" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">IBM</text>
     <g class="bob" style="animation-delay:-1.48s">
-      <path d="M580 310 L596 350 L606 346 L592 310 Z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M620 310 L604 350 L594 346 L608 310 Z" fill="#FFE2A8" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="600" cy="364" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="600" cy="364" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
-      <text class="sans" x="600" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×2</text>
+      <path d="M580 310 L596 350 L606 346 L592 310 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M620 310 L604 350 L594 346 L608 310 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="600" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="600" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
+      <text class="sans" x="600" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
     </g>
     <rect x="547" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="600" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Anthropic</text>
+    <text class="sans" x="600" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">HackerRank</text>
     <g class="bob" style="animation-delay:-1.85s">
-      <path d="M695 310 L711 350 L721 346 L707 310 Z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M735 310 L719 350 L709 346 L723 310 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="715" cy="364" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="715" cy="364" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
-      <text class="sans" x="715" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×2</text>
+      <path d="M695 310 L711 350 L721 346 L707 310 Z" fill="#A78BFA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M735 310 L719 350 L709 346 L723 310 Z" fill="#F472B6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="715" cy="364" r="22" fill="#FFD66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="715" cy="364" r="14" fill="none" stroke="#E0A100" stroke-width="3"/>
+      <text class="sans" x="715" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×3</text>
     </g>
     <rect x="662" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="715" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">IIRS · ISRO</text>
+    <text class="sans" x="715" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Forage</text>
     <g class="bob" style="animation-delay:-2.22s">
-      <path d="M809 310 L825 350 L835 346 L821 310 Z" fill="#F472B6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M849 310 L833 350 L823 346 L837 310 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M809 310 L825 350 L835 346 L821 310 Z" fill="#FF8A2A" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M849 310 L833 350 L823 346 L837 310 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <circle cx="829" cy="364" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
       <circle cx="829" cy="364" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
       <text class="sans" x="829" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×2</text>
     </g>
     <rect x="776" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="829" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">MyCaptain</text>
+    <text class="sans" x="829" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">IIRS · ISRO</text>
     <g class="bob" style="animation-delay:-2.59s">
-      <path d="M924 310 L940 350 L950 346 L936 310 Z" fill="#84CC16" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M964 310 L948 350 L938 346 L952 310 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="944" cy="364" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="944" cy="364" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="944" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M924 310 L940 350 L950 346 L936 310 Z" fill="#F472B6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M964 310 L948 350 L938 346 L952 310 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="944" cy="364" r="22" fill="#E5EDF7" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="944" cy="364" r="14" fill="none" stroke="#9FB3CF" stroke-width="3"/>
+      <text class="sans" x="944" y="370" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">×2</text>
     </g>
     <rect x="891" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="944" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">NVIDIA</text>
+    <text class="sans" x="944" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">MyCaptain</text>
     <g class="bob" style="animation-delay:-2.96s">
       <path d="M1039 310 L1055 350 L1065 346 L1051 310 Z" fill="#3B82F6" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
       <path d="M1079 310 L1063 350 L1053 346 L1067 310 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
@@ -214,77 +231,86 @@
     <rect x="1006" y="386" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
     <text class="sans" x="1059" y="402" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">McKinsey</text>
     <g class="bob" style="animation-delay:-1.11s">
-      <path d="M128 466 L144 506 L154 502 L140 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M168 466 L152 506 L142 502 L156 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="148" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="148" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="148" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M121 466 L137 506 L147 502 L133 466 Z" fill="#84CC16" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M161 466 L145 506 L135 502 L149 466 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="141" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="141" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="141" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="95" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="148" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Databricks</text>
+    <rect x="88" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="141" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">NVIDIA</text>
     <g class="bob" style="animation-delay:-1.48s">
-      <path d="M258 466 L274 506 L284 502 L270 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M298 466 L282 506 L272 502 L286 466 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="278" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="278" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="278" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M236 466 L252 506 L262 502 L248 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M276 466 L260 506 L250 502 L264 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="256" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="256" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="256" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="225" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="278" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">CommBank</text>
+    <rect x="203" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="256" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Databricks</text>
     <g class="bob" style="animation-delay:-1.85s">
-      <path d="M386 466 L402 506 L412 502 L398 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M426 466 L410 506 L400 502 L414 466 Z" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="406" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="406" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="406" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M351 466 L367 506 L377 502 L363 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M391 466 L375 506 L365 502 L379 466 Z" fill="#0B1B35" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="371" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="371" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="371" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="353" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="406" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Fortinet</text>
+    <rect x="318" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="371" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">CommBank</text>
     <g class="bob" style="animation-delay:-2.22s">
-      <path d="M516 466 L532 506 L542 502 L528 466 Z" fill="#A78BFA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M556 466 L540 506 L530 502 L544 466 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="536" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="536" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="536" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M465 466 L481 506 L491 502 L477 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M505 466 L489 506 L479 502 L493 466 Z" fill="#CBD9EE" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="485" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="485" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="485" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="483" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="536" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Udemy</text>
+    <rect x="432" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="485" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Fortinet</text>
     <g class="bob" style="animation-delay:-2.59s">
-      <path d="M644 466 L660 506 L670 502 L656 466 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M684 466 L668 506 L658 502 L672 466 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="664" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="664" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="664" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M580 466 L596 506 L606 502 L592 466 Z" fill="#A78BFA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M620 466 L604 506 L594 502 L608 466 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="600" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="600" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="600" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="611" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="664" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Coursera</text>
+    <rect x="547" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="600" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Udemy</text>
     <g class="bob" style="animation-delay:-2.96s">
-      <path d="M774 466 L790 506 L800 502 L786 466 Z" fill="#2DD4BF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M814 466 L798 506 L788 502 L802 466 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="794" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="794" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="794" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M695 466 L711 506 L721 502 L707 466 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M735 466 L719 506 L709 502 L723 466 Z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="715" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="715" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="715" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="741" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="794" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Cisco</text>
+    <rect x="662" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="715" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Coursera</text>
     <g class="bob" style="animation-delay:-3.33s">
-      <path d="M902 466 L918 506 L928 502 L914 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M942 466 L926 506 L916 502 L930 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="922" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="922" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="922" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M809 466 L825 506 L835 502 L821 466 Z" fill="#2DD4BF" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M849 466 L833 506 L823 502 L837 466 Z" fill="#60A5FA" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="829" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="829" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="829" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="869" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="922" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">NPTEL</text>
+    <rect x="776" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="829" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">Cisco</text>
     <g class="bob" style="animation-delay:-3.70s">
-      <path d="M1032 466 L1048 506 L1058 502 L1044 466 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M1072 466 L1056 506 L1046 502 L1060 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
-      <circle cx="1052" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
-      <circle cx="1052" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
-      <text class="sans" x="1052" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+      <path d="M924 466 L940 506 L950 502 L936 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M964 466 L948 506 L938 502 L952 466 Z" fill="#F87171" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="944" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="944" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="944" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
     </g>
-    <rect x="999" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
-    <text class="sans" x="1052" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">AJCE</text>
+    <rect x="891" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="944" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">NPTEL</text>
+    <g class="bob" style="animation-delay:-4.07s">
+      <path d="M1039 466 L1055 506 L1065 502 L1051 466 Z" fill="#34D399" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M1079 466 L1063 506 L1053 502 L1067 466 Z" fill="#FFC56E" stroke="#0B1B35" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="1059" cy="520" r="22" fill="#E8A66B" stroke="#0B1B35" stroke-width="3"/>
+      <circle cx="1059" cy="520" r="14" fill="none" stroke="#B4692C" stroke-width="3"/>
+      <text class="sans" x="1059" y="526" text-anchor="middle" font-size="16" font-weight="900" fill="#0B1B35">✓</text>
+    </g>
+    <rect x="1006" y="542" width="106" height="22" rx="6" fill="#2A1A10" stroke="#C99A57" stroke-width="1.5"/>
+    <text class="sans" x="1059" y="558" text-anchor="middle" font-size="12" font-weight="800" fill="#FFE2A8">AJCE</text>
     <path class="tw" d="M180 96 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw t2" d="M372 120 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw" d="M720 104 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw t2" d="M1000 92 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw" d="M300 288 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw t2" d="M820 300 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw" d="M560 452 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/><path class="tw t2" d="M1050 456 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#FFF1B8"/>
 
     <!-- glass doors -->

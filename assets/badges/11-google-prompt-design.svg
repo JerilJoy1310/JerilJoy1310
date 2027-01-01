@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320" width="300" height="320" role="img" aria-labelledby="t d">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
-  <title id="t">Google Cloud Certificate Engineer</title>
-  <desc id="d">Google Cloud Certificate Engineer, Google, Certified.</desc>
+  <title id="t">Prompt Design in Agent Platform (Vertex AI)</title>
+  <desc id="d">Prompt Design in Agent Platform (Vertex AI), Google Cloud, Oct 2026. Verified credential.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0A1730"/>
@@ -23,11 +23,11 @@
     <clipPath id="card"><rect width="300" height="320" rx="24"/></clipPath>
   </defs>
   <style>
-    .float { animation: float 3s ease-in-out infinite alternate; animation-delay: -1.48s; }
+    .float { animation: float 3s ease-in-out infinite alternate; animation-delay: -4.07s; }
     @keyframes float { from { transform: translateY(2px); } to { transform: translateY(-4px); } }
-    .shine { animation: shine 6s ease-in-out infinite; animation-delay: -1.48s; transform: translateX(-120px) skewX(-20deg); }
+    .shine { animation: shine 6s ease-in-out infinite; animation-delay: -4.07s; transform: translateX(-120px) skewX(-20deg); }
     @keyframes shine { 0%, 60% { transform: translateX(-120px) skewX(-20deg); } 85%, 100% { transform: translateX(420px) skewX(-20deg); } }
-    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.4s ease-in-out infinite; animation-delay: -1.48s; }
+    .tw { transform-box: fill-box; transform-origin: center; animation: tw 2.4s ease-in-out infinite; animation-delay: -4.07s; }
     .tw2 { animation-delay: -1.2s; }
     @keyframes tw { 0%, 100% { opacity: .2; transform: scale(.5); } 50% { opacity: 1; transform: scale(1); } }
     .tick { transform-box: fill-box; transform-origin: center; animation: tick 2.6s ease-in-out infinite; }
@@ -40,16 +40,16 @@
     <g class="float">
       <polygon points="150.0,40.0 202.0,70.0 202.0,130.0 150.0,160.0 98.0,130.0 98.0,70.0" fill="url(#em)" stroke="#0B1B35" stroke-width="4" stroke-linejoin="round"/>
       <circle cx="150" cy="100" r="38" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="2"/>
-      <g transform="translate(150 96)"><rect x="-22" y="-20" width="44" height="16" rx="4" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="-22" y="0" width="44" height="16" rx="4" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="12" cy="-12" r="2.6" fill="#22C55E"/><circle cx="12" cy="8" r="2.6" fill="#22C55E"/><path d="M-14 -12 h12 M-14 8 h12" stroke="#0B1B35" stroke-width="2.5"/></g>
+      <g transform="translate(150 96)"><path d="M-24 -20 h48 a5 5 0 0 1 5 5 v24 a5 5 0 0 1 -5 5 h-26 l-11 10 v-10 h-11 a5 5 0 0 1 -5 -5 v-24 a5 5 0 0 1 5 -5 z" fill="#FFFFFF" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-17 -10 l6 6 l-6 6" fill="none" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M-5 3 h13" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></g>
       <path d="M44 150 H256 L244 166 L256 182 H44 L56 166 Z" fill="#1D4ED8" stroke="#0B1B35" stroke-width="3" stroke-linejoin="round"/>
-      <text x="150" y="171" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800" letter-spacing="1" fill="#FFFFFF">GOOGLE</text>
+      <text x="150" y="171" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="800" letter-spacing="1" fill="#FFFFFF">GOOGLE CLOUD</text>
     </g>
     <path class="tw" d="M46 64 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 l7 -3 z" fill="#60A5FA"/>
     <path class="tw tw2" d="M246 118 l3 6 l6 3 l-6 3 l-3 6 l-3 -6 l-6 -3 l6 -3 z" fill="#FFFFFF"/>
-    <text x="150" y="226" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF">Google Cloud</text><text x="150" y="250" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" fill="#FFFFFF">Certificate Engineer</text>
-    <rect x="101" y="280" width="98" height="24" rx="12" fill="#60A5FA" fill-opacity=".18" stroke="#60A5FA" stroke-width="1.5"/>
-    <text x="150" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1" fill="#FFFFFF">CERTIFIED</text>
-    
+    <text x="150" y="216" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Prompt Design in</text><text x="150" y="238" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">Agent Platform</text><text x="150" y="260" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">(Vertex AI)</text>
+    <rect x="105" y="280" width="90" height="24" rx="12" fill="#60A5FA" fill-opacity=".18" stroke="#60A5FA" stroke-width="1.5"/>
+    <text x="150" y="296" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800" letter-spacing="1" fill="#FFFFFF">OCT 2026</text>
+    <g class="tick"><circle cx="266" cy="30" r="14" fill="#34D399" stroke="#0B1B35" stroke-width="3"/><path d="M259 30 l5 5 l9 -10" fill="none" stroke="#0B1B35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
     <rect class="shine" x="0" y="0" width="60" height="320" fill="url(#shine)"/>
   </g>
 </svg>

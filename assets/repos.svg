@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
   <!-- © 2026 Jeril Joy Joseph. All rights reserved. Do not copy or reuse without written permission. See LICENSE in github.com/JerilJoy1310/JerilJoy1310 -->
-  <title id="title">Achievement unlocked: 65 repositories, 40+ product repositories</title>
-  <desc id="desc">A cartoon robot plants a flag reading 65 on top of a pile of colourful repository boxes. A gold seal reads 40+ product repos. 65 repositories and counting: 21 public and 44 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.</desc>
+  <title id="title">Achievement unlocked: 66 repositories, 40+ product repositories</title>
+  <desc id="desc">A cartoon robot plants a flag reading 66 on top of a pile of colourful repository boxes. A gold seal reads 40+ product repos. 66 repositories and counting: 20 public and 46 private, across AI agents, web platforms, automation, ERP and SaaS, and IoT and hardware.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#081227"/>
@@ -120,7 +120,7 @@
       <circle cx="320" cy="111" r="7.5" fill="#EAF1FB" stroke="#0B1B35" stroke-width="3"/>
       <g class="flag">
         <path class="ink" d="M324 20 H404 L392 42 L404 64 H324 Z" fill="url(#gold)" stroke-width="3.5"/>
-        <text class="sans" x="358" y="52" text-anchor="middle" font-size="26" font-weight="900" fill="#0B1B35">65</text>
+        <text class="sans" x="358" y="52" text-anchor="middle" font-size="26" font-weight="900" fill="#0B1B35">66</text>
       </g>
     </g>
 
@@ -134,7 +134,7 @@
       <path d="M622 66 h16 v6 a8 8 0 0 1 -16 0 z M618 68 h4 v4 a3 3 0 0 1 -4 -2 z M638 68 h4 v2 a3 3 0 0 1 -4 2 z M627 80 h6 v4 h4 v3 h-14 v-3 h4 z" fill="#FFC56E"/>
       <text class="mono" x="652" y="81" font-size="14" font-weight="700" letter-spacing="2.5" fill="#FF9A3D">ACHIEVEMENT UNLOCKED</text>
     </g>
-    <text class="sans" x="598" y="166"><tspan font-size="76" font-weight="900" letter-spacing="-2" fill="url(#gold)">65</tspan><tspan dx="16" font-size="56" font-weight="800" letter-spacing="-1" fill="#FFFFFF">repositories</tspan></text>
+    <text class="sans" x="598" y="166"><tspan font-size="76" font-weight="900" letter-spacing="-2" fill="url(#gold)">66</tspan><tspan dx="16" font-size="56" font-weight="800" letter-spacing="-1" fill="#FFFFFF">repositories</tspan></text>
     <text class="sans" x="600" y="206" font-size="20" fill="#AFC1D8">and counting, from circuits to AI agents</text>
     <g class="sans" font-size="15" font-weight="700">
       <rect x="600" y="230" width="96" height="32" rx="16" fill="#FF8A2A" fill-opacity=".16" stroke="#FF8A2A" stroke-opacity=".7"/>
@@ -148,7 +148,7 @@
       <rect x="1080" y="230" width="96" height="32" rx="16" fill="#F472B6" fill-opacity=".14" stroke="#F472B6" stroke-opacity=".7"/>
       <text x="1128" y="251" text-anchor="middle" fill="#FBCFE8">IoT &amp; HW</text>
     </g>
-    <text class="mono" x="600" y="292" font-size="14" letter-spacing="1.5" fill="#6E8AB3">40+ PRODUCT REPOS  ·  21 PUBLIC  ·  44 PRIVATE</text>
+    <text class="mono" x="600" y="292" font-size="14" letter-spacing="1.5" fill="#6E8AB3">40+ PRODUCT REPOS  ·  20 PUBLIC  ·  46 PRIVATE</text>
 
     <!-- 40+ product repos seal -->
     <g class="pop d9">
